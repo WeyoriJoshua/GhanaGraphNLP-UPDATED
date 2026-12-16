@@ -11,3 +11,24 @@ __pycache__/
 *.ckpt
 *.safetensors
 ~$*
+
+# GhanaGraphNLP local exclusions
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.cache/
+node_modules/
+raw_data/
+restricted_data/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
