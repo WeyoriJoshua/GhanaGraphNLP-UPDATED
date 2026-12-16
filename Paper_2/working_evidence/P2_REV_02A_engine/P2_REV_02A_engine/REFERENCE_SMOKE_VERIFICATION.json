@@ -1,0 +1,30 @@
+{
+  "scope": "SMOKE_ONLY_NOT_RESEARCH",
+  "checks": {
+    "config_hash": true,
+    "task_inventory": true,
+    "receipt_and_inventory_hashes": true,
+    "candidate_and_relevance_schema": true,
+    "chunk_hashes_and_coverage": true,
+    "score_shapes_dtype_finiteness": true,
+    "normalized_score_ranges": true,
+    "permutation_invariant": true,
+    "raw_flattening_tolerance": true,
+    "rewire_receipts": true,
+    "summary_reconciliation": true
+  },
+  "passed": 11,
+  "total": 11,
+  "tasks": 90,
+  "chunks": 90,
+  "all_query_rows": 2076,
+  "outer_query_rows": 692,
+  "raw_max_abs_error": 0.0,
+  "normalized_max_abs_error": 0.0,
+  "raw_top1_disagreements": 0,
+  "fixed_example_fused_top1_disagreements": 0,
+  "nonzero_graph_scores": 49398,
+  "rewire_receipts": 180,
+  "run_status_sha256": "413aedae7f39845cec20f6ef26fb877e980f82dd25cb1de8c3999695481c630a",
+  "note": "Independent saved-score integrity and numerical QA; not full E5 reproduction or validation of all graph null properties."
+}

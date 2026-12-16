@@ -1,0 +1,131 @@
+{
+  "artifacts": {
+    "CONFIG.json": "02c4669c7da97e1276bfac67ee3756cdfcc47a4f8d1c0fe943c69d5b6c8a62ca",
+    "contrasts.csv": "d40f7b49a1a3fedb50f87ed8d545f7002edab00f6afa9ac9505ac3e3bd3c4da0",
+    "query_ranks.csv": "979044228139e835d4f7bf77a06803f53cc4844e76f676bc722323eb910027a7",
+    "rewiring_diagnostics.csv": "ab71bb78693c9724e350bb05879a3596c50407ea6b34c63c4cde6e824d65c2e5",
+    "task_inventory.csv": "06d7664d25efad0a9e118e8b7e980c6954b82448084f9030c4c1dcf3d509c776",
+    "task_metrics.csv": "159bcfe63157c1205a88f4ed5ecd062a1683519115ddb4adb5e9c8e8b2122fde"
+  },
+  "config": {
+    "alpha": 0.06,
+    "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+    "beta": 0.03,
+    "bootstrap": 2000,
+    "candidate_test_scored": false,
+    "engine_sha256": "a6524bd0d7f22a979a03673fb7d7653ef9da01b8d14d82a80424a3c7195a16ba",
+    "evidence_sha256": "8de88c6b0b9b44ad2af7ed92ef80fd67de275aab30643e2192d13990fbaef055",
+    "fit_pairs": 18561,
+    "gamma": 0.0,
+    "normalization": "N1",
+    "null_replicates": 20,
+    "probe_gamma": 0.01,
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "scope": "EXTERNAL_DIAGNOSTIC_NOT_CONFIRMATORY",
+    "seed": 20261209,
+    "source_sha256": "d9497df2e8888d0b5d471c2afeb8b96d26bf0c6f33ef0836c9b93104d008fca0",
+    "versions": {
+      "huggingface-hub": "2.4.0",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.11.0+cu126",
+      "transformers": "5.22.2"
+    }
+  },
+  "flat_rank_disagreements": 0,
+  "flat_raw_max_abs_error": 0.0,
+  "flat_top1_disagreements": 0,
+  "limitations": [
+    "No candidate test scoring. FLORES+ prior Paper 1 evaluation and unresolved semantic review.",
+    "Training-only fitting, fixed development-derived N1 coefficients; R2 is identical to R1 by construction. Active probe is descriptive, not a tuned deployment policy.",
+    "Mean normalized control scores over 20 draws before ranking; not a uniform null.",
+    "Cohorts overlap; report separately; 95% group bootstrap intervals are pointwise, conditional, exploratory. No cross-cohort independence assumption.",
+    "Observed translations as positives; candidate pools differ between cohorts; no pure domain-shift attribution."
+  ],
+  "macro": {
+    "conservative_sensitivity/EG_probe": {
+      "hit10": 0.9670502092050208,
+      "mrr": 0.91319922107279,
+      "success": 0.884152719665272
+    },
+    "conservative_sensitivity/R0": {
+      "hit10": 0.9673117154811715,
+      "mrr": 0.9128094244479601,
+      "success": 0.8825836820083682
+    },
+    "conservative_sensitivity/R1": {
+      "hit10": 0.968357740585774,
+      "mrr": 0.9108096318292246,
+      "success": 0.8768305439330544
+    },
+    "conservative_sensitivity/R2": {
+      "hit10": 0.968357740585774,
+      "mrr": 0.9108096318292246,
+      "success": 0.8768305439330544
+    },
+    "conservative_sensitivity/probe_F": {
+      "hit10": 0.9660041841004183,
+      "mrr": 0.9078472847404142,
+      "success": 0.8736924686192469
+    },
+    "conservative_sensitivity/probe_G": {
+      "hit10": 0.9660041841004183,
+      "mrr": 0.9078472847404142,
+      "success": 0.8736924686192469
+    },
+    "conservative_sensitivity/probe_P": {
+      "hit10": 0.9678347280334727,
+      "mrr": 0.910735147167618,
+      "success": 0.8768305439330544
+    },
+    "conservative_sensitivity/probe_RW": {
+      "hit10": 0.9657426778242677,
+      "mrr": 0.9075568956921878,
+      "success": 0.8739539748953975
+    },
+    "exact_screened/EG_probe": {
+      "hit10": 0.963191699604743,
+      "mrr": 0.9028975687171648,
+      "success": 0.8698122529644269
+    },
+    "exact_screened/R0": {
+      "hit10": 0.9624505928853755,
+      "mrr": 0.9028433546176474,
+      "success": 0.8690711462450593
+    },
+    "exact_screened/R1": {
+      "hit10": 0.962697628458498,
+      "mrr": 0.9002912577340472,
+      "success": 0.8633893280632411
+    },
+    "exact_screened/R2": {
+      "hit10": 0.962697628458498,
+      "mrr": 0.9002912577340472,
+      "success": 0.8633893280632411
+    },
+    "exact_screened/probe_F": {
+      "hit10": 0.9602272727272727,
+      "mrr": 0.8977353592362776,
+      "success": 0.8609189723320159
+    },
+    "exact_screened/probe_G": {
+      "hit10": 0.9602272727272727,
+      "mrr": 0.8977353592362776,
+      "success": 0.8609189723320159
+    },
+    "exact_screened/probe_P": {
+      "hit10": 0.962697628458498,
+      "mrr": 0.900449200503074,
+      "success": 0.8636363636363636
+    },
+    "exact_screened/probe_RW": {
+      "hit10": 0.9594861660079052,
+      "mrr": 0.8975274903636496,
+      "success": 0.8611660079051383
+    }
+  },
+  "query_condition_records": 7872
+}

@@ -1,0 +1,239 @@
+{
+  "artifacts": {
+    "contrasts.csv": "1b51d1533511d4898d8fba8dd8a85b9bc21e9c363347d8d067647895c7ef3fea",
+    "inner_weight_selection.csv": "824d2c7773f1a4888262b66bde5c038b37f2a3896585b34092b54c8ce133ae57",
+    "query_metrics.csv": "035b03baa3f2f471d5b8717a1a12b4a3f2927ac075c0b3caa854ea8c11cc1e14",
+    "task_metrics.csv": "119d8650b3fb50821ab7bacd9d349841c1e8c95988087d71f7241c4a16200b4e"
+  },
+  "bootstrap": {
+    "interval": "pointwise percentile 95%; descriptive development, not multiplicity-adjusted",
+    "reps": 2000,
+    "seed": 20261208
+  },
+  "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+  "chunks": 2358,
+  "contrasts": [
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": -3.236829432022512,
+      "ci95_low_pp": -3.9305940759686977,
+      "contrast": "EW-ED",
+      "corrections": 899,
+      "delta_pp": -3.596795860333901,
+      "macro_correction_pct": 2.7018043110023453,
+      "macro_regression_pct": 6.298600171336247,
+      "regressions": 2468,
+      "ties": 33713
+    },
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": -3.291342516457174,
+      "ci95_low_pp": -3.919413996015143,
+      "contrast": "EWC-EDC",
+      "corrections": 627,
+      "delta_pp": -3.5962692219304633,
+      "macro_correction_pct": 1.8730233707071446,
+      "macro_regression_pct": 5.469292592637608,
+      "regressions": 2093,
+      "ties": 34360
+    },
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": -3.0333062182977244,
+      "ci95_low_pp": -3.5742351805295383,
+      "contrast": "EW_FIX-ED",
+      "corrections": 473,
+      "delta_pp": -3.305796250055784,
+      "macro_correction_pct": 1.35274170002858,
+      "macro_regression_pct": 4.658537950084364,
+      "regressions": 1767,
+      "ties": 34840
+    },
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": -2.6061409048324036,
+      "ci95_low_pp": -3.1021956613838824,
+      "contrast": "EWC_FIX-EDC",
+      "corrections": 443,
+      "delta_pp": -2.855763539016176,
+      "macro_correction_pct": 1.2622160779931801,
+      "macro_regression_pct": 4.117979617009356,
+      "regressions": 1552,
+      "ties": 35085
+    },
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": 8.878843237218186,
+      "ci95_low_pp": 7.965847874560835,
+      "contrast": "ED-EG",
+      "corrections": 4368,
+      "delta_pp": 8.424046992511332,
+      "macro_correction_pct": 11.795688308977773,
+      "macro_regression_pct": 3.371641316466439,
+      "regressions": 1119,
+      "ties": 31593
+    },
+    {
+      "bootstrap_valid": 2000,
+      "ci95_high_pp": 8.856201748583915,
+      "ci95_low_pp": 7.967413165152933,
+      "contrast": "EDC-EGC",
+      "corrections": 4046,
+      "delta_pp": 8.41034230894723,
+      "macro_correction_pct": 11.03864597146879,
+      "macro_regression_pct": 2.6283036625215592,
+      "regressions": 871,
+      "ties": 32163
+    }
+  ],
+  "groups": 9893,
+  "historical_anchor_max_abs_error": 0.0,
+  "historical_anchor_weight_agreement": true,
+  "inventory_checks": 90,
+  "limitations": [
+    "Same fitted W, vocabulary and scoring inputs; diffusion changes normalization and top-k pruning as well as propagation. Not a single-factor propagation-only ablation.",
+    "Historical grid only; boundary-sensitive weights must be revisited in P2-03 fair optimization.",
+    "Fixed comparison uses direct-selected alpha and beta, held unchanged for diffusion.",
+    "No protected evaluation."
+  ],
+  "macro": {
+    "EC_hit10": 0.6537526280681161,
+    "EC_mrr": 0.5621315818797074,
+    "EC_success": 0.5113222202583575,
+    "EDC_hit10": 0.7641078403992201,
+    "EDC_mrr": 0.6585005649764225,
+    "EDC_success": 0.600956293835138,
+    "ED_hit10": 0.7551185516391891,
+    "ED_mrr": 0.6434475475707522,
+    "ED_success": 0.5827131824396397,
+    "EGC_hit10": 0.6586999963573773,
+    "EGC_mrr": 0.5672528744753089,
+    "EGC_success": 0.5168528707456657,
+    "EG_hit10": 0.6421168815731735,
+    "EG_mrr": 0.5498646839513528,
+    "EG_success": 0.4984727125145264,
+    "EWC_FIX_hit10": 0.7316040811445905,
+    "EWC_FIX_mrr": 0.6285827938583258,
+    "EWC_FIX_success": 0.5723986584449763,
+    "EWC_hit10": 0.7157052860167405,
+    "EWC_mrr": 0.6181379558840316,
+    "EWC_success": 0.5649936016158335,
+    "EW_FIX_hit10": 0.7205327177270993,
+    "EW_FIX_mrr": 0.6099569307564471,
+    "EW_FIX_success": 0.5496552199390818,
+    "EW_hit10": 0.6963050660026097,
+    "EW_mrr": 0.6001024447526172,
+    "EW_success": 0.5467452238363008,
+    "E_hit10": 0.6365802480787309,
+    "E_mrr": 0.543693700932376,
+    "E_success": 0.4927402604002481
+  },
+  "outer_queries": 37080,
+  "replay_sha256": "f7e235031fba94d882b956c070e3fe7778dd3cd7b798789568ac3825965586e4",
+  "scope": "DEVELOPMENT_MATCHED_W_NOT_CONFIRMATORY",
+  "script_sha256": "60fb5b169c6308cc45b664b243a7371c64fe979a5dcca2112d73ca13ac7322ec",
+  "selected_weights": {
+    "0": {
+      "E": [
+        0.0,
+        0.0
+      ],
+      "EC": [
+        0.0,
+        0.03
+      ],
+      "ED": [
+        0.06,
+        0.0
+      ],
+      "EDC": [
+        0.06,
+        0.03
+      ],
+      "EG": [
+        0.01,
+        0.0
+      ],
+      "EGC": [
+        0.01,
+        0.03
+      ],
+      "EW": [
+        0.03,
+        0.0
+      ],
+      "EWC": [
+        0.03,
+        0.03
+      ]
+    },
+    "1": {
+      "E": [
+        0.0,
+        0.0
+      ],
+      "EC": [
+        0.0,
+        0.03
+      ],
+      "ED": [
+        0.06,
+        0.0
+      ],
+      "EDC": [
+        0.06,
+        0.03
+      ],
+      "EG": [
+        0.01,
+        0.0
+      ],
+      "EGC": [
+        0.01,
+        0.03
+      ],
+      "EW": [
+        0.03,
+        0.0
+      ],
+      "EWC": [
+        0.06,
+        0.03
+      ]
+    },
+    "2": {
+      "E": [
+        0.0,
+        0.0
+      ],
+      "EC": [
+        0.0,
+        0.03
+      ],
+      "ED": [
+        0.06,
+        0.0
+      ],
+      "EDC": [
+        0.06,
+        0.03
+      ],
+      "EG": [
+        0.01,
+        0.0
+      ],
+      "EGC": [
+        0.01,
+        0.03
+      ],
+      "EW": [
+        0.03,
+        0.0
+      ],
+      "EWC": [
+        0.03,
+        0.03
+      ]
+    }
+  }
+}

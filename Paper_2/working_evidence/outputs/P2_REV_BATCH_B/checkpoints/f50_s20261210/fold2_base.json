@@ -1,0 +1,988 @@
+{
+  "payload": {
+    "receipts": [
+      {
+        "direction": "en_to_local",
+        "english_vocab": 560,
+        "fit_groups": 927,
+        "fit_pairs": 927,
+        "inner_fold": 0,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 645,
+        "subset_groups": 456,
+        "subset_pairs": 456,
+        "target_vocab": 589,
+        "task": "outer2_inner0_Ewe_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 560,
+        "fit_groups": 927,
+        "fit_pairs": 927,
+        "inner_fold": 0,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 645,
+        "subset_groups": 456,
+        "subset_pairs": 456,
+        "target_vocab": 589,
+        "task": "outer2_inner0_Ewe_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 609,
+        "fit_groups": 951,
+        "fit_pairs": 951,
+        "inner_fold": 0,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 674,
+        "subset_groups": 477,
+        "subset_pairs": 477,
+        "target_vocab": 562,
+        "task": "outer2_inner0_Fante_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 609,
+        "fit_groups": 951,
+        "fit_pairs": 951,
+        "inner_fold": 0,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 674,
+        "subset_groups": 477,
+        "subset_pairs": 477,
+        "target_vocab": 562,
+        "task": "outer2_inner0_Fante_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 1211,
+        "fit_groups": 2183,
+        "fit_pairs": 2186,
+        "inner_fold": 0,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 1164,
+        "subset_groups": 1093,
+        "subset_pairs": 1094,
+        "target_vocab": 1050,
+        "task": "outer2_inner0_Ga_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 1211,
+        "fit_groups": 2183,
+        "fit_pairs": 2186,
+        "inner_fold": 0,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 1164,
+        "subset_groups": 1093,
+        "subset_pairs": 1094,
+        "target_vocab": 1050,
+        "task": "outer2_inner0_Ga_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 587,
+        "fit_groups": 946,
+        "fit_pairs": 946,
+        "inner_fold": 0,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 607,
+        "subset_groups": 475,
+        "subset_pairs": 475,
+        "target_vocab": 538,
+        "task": "outer2_inner0_Kusaal_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 587,
+        "fit_groups": 946,
+        "fit_pairs": 946,
+        "inner_fold": 0,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 607,
+        "subset_groups": 475,
+        "subset_pairs": 475,
+        "target_vocab": 538,
+        "task": "outer2_inner0_Kusaal_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 661,
+        "fit_groups": 1137,
+        "fit_pairs": 1145,
+        "inner_fold": 0,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 823,
+        "subset_groups": 570,
+        "subset_pairs": 572,
+        "target_vocab": 647,
+        "task": "outer2_inner0_Twi_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 661,
+        "fit_groups": 1137,
+        "fit_pairs": 1145,
+        "inner_fold": 0,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 823,
+        "subset_groups": 570,
+        "subset_pairs": 572,
+        "target_vocab": 647,
+        "task": "outer2_inner0_Twi_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 568,
+        "fit_groups": 948,
+        "fit_pairs": 948,
+        "inner_fold": 1,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 664,
+        "subset_groups": 476,
+        "subset_pairs": 476,
+        "target_vocab": 587,
+        "task": "outer2_inner1_Ewe_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 568,
+        "fit_groups": 948,
+        "fit_pairs": 948,
+        "inner_fold": 1,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 664,
+        "subset_groups": 476,
+        "subset_pairs": 476,
+        "target_vocab": 587,
+        "task": "outer2_inner1_Ewe_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 572,
+        "fit_groups": 944,
+        "fit_pairs": 944,
+        "inner_fold": 1,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 677,
+        "subset_groups": 491,
+        "subset_pairs": 491,
+        "target_vocab": 555,
+        "task": "outer2_inner1_Fante_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 572,
+        "fit_groups": 944,
+        "fit_pairs": 944,
+        "inner_fold": 1,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 677,
+        "subset_groups": 491,
+        "subset_pairs": 491,
+        "target_vocab": 555,
+        "task": "outer2_inner1_Fante_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 1209,
+        "fit_groups": 2189,
+        "fit_pairs": 2193,
+        "inner_fold": 1,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 1272,
+        "subset_groups": 1095,
+        "subset_pairs": 1099,
+        "target_vocab": 1070,
+        "task": "outer2_inner1_Ga_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 1209,
+        "fit_groups": 2189,
+        "fit_pairs": 2193,
+        "inner_fold": 1,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 1272,
+        "subset_groups": 1095,
+        "subset_pairs": 1099,
+        "target_vocab": 1070,
+        "task": "outer2_inner1_Ga_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 568,
+        "fit_groups": 937,
+        "fit_pairs": 937,
+        "inner_fold": 1,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 684,
+        "subset_groups": 494,
+        "subset_pairs": 494,
+        "target_vocab": 554,
+        "task": "outer2_inner1_Kusaal_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 568,
+        "fit_groups": 937,
+        "fit_pairs": 937,
+        "inner_fold": 1,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 684,
+        "subset_groups": 494,
+        "subset_pairs": 494,
+        "target_vocab": 554,
+        "task": "outer2_inner1_Kusaal_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 630,
+        "fit_groups": 1145,
+        "fit_pairs": 1152,
+        "inner_fold": 1,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 812,
+        "subset_groups": 569,
+        "subset_pairs": 573,
+        "target_vocab": 639,
+        "task": "outer2_inner1_Twi_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 630,
+        "fit_groups": 1145,
+        "fit_pairs": 1152,
+        "inner_fold": 1,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 812,
+        "subset_groups": 569,
+        "subset_pairs": 573,
+        "target_vocab": 639,
+        "task": "outer2_inner1_Twi_local_to_en"
+      }
+    ],
+    "rows": [
+      {
+        "alpha": 0.0,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.49640343396508363,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.501147089363128,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.5087824503160624,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5117721187720654,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.4712959738363372,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.36562511336739034,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.23222045072643463,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.19770977019704125,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.0,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.18386628517149559,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.5035903181211039,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.5078201514418511,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.5162152925422854,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5174267179166343,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.4772513171912428,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.3713028551327535,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.233321869014068,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.19821379246924756,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.003,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.18414531619157676,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.5181207557328069,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.5225159576651837,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.5289928315146135,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5305629957663067,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.49043557617019556,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.38500478251786197,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.23656544882463434,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.19891182234626054,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.18461794455086217,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.5368198034403393,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.540793774421964,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.5460494392876285,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5511554883208645,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.5178946543860395,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.4161768957605137,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.24822161767699033,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.20287872250078642,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.18609970592740513,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.526175206162456,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.52997398540234,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.5388498662823531,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5491535468076808,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.5278925725837869,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.45112633251577205,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.2683309027651991,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.2069028284244816,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.06,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.18803385885430743,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.48040549868730514,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.4843249514110523,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.49357999485960996,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5109140315895143,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.5088018617763423,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.4663703956511114,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.30008350117981764,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.21425662374045945,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.19065005488287573,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.3559144327893971,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.3595249186636474,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.3686176385293837,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.3903859187219912,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.4145648760125783,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.4231607214174982,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.36162124234499726,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.23482467231895138,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.2,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.1994180935588617,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.2395162473474992,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.24141963337930877,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.24700449788497258,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.26054997996848966,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.2801818814055082,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.303676890468073,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.3370704266989023,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.29515657635212367,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.4,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.21471345853949356,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "objective": 0.17932199893237322,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.003,
+        "gamma": 0.0,
+        "objective": 0.18027162426592952,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.01,
+        "gamma": 0.0,
+        "objective": 0.18267306013930618,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.1885242208793737,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.06,
+        "gamma": 0.0,
+        "objective": 0.1952781235784835,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.1,
+        "gamma": 0.0,
+        "objective": 0.20684224403462959,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.2,
+        "gamma": 0.0,
+        "objective": 0.23884232491616686,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.4,
+        "gamma": 0.0,
+        "objective": 0.2837676453742043,
+        "outer_fold": 2,
+        "phase": "base"
+      },
+      {
+        "alpha": 0.8,
+        "beta": 0.8,
+        "gamma": 0.0,
+        "objective": 0.26265044588761316,
+        "outer_fold": 2,
+        "phase": "base"
+      }
+    ],
+    "winner": {
+      "alpha": 0.03,
+      "beta": 0.03,
+      "gamma": 0.0,
+      "objective": 0.5511554883208645,
+      "outer_fold": 2,
+      "phase": "base"
+    }
+  },
+  "payload_sha256": "4289d34541139d2d6d77c0f72e745ea8db088b1b25bc4235a255528935ae8e0c",
+  "signature": {
+    "batch_a_sha256": "88ecb04a02101396131a32a59e845c8e9296556d704ffa67bd9bbd4d1f0eaa57",
+    "bootstrap": 2000,
+    "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "grid": [
+      0.0,
+      0.003,
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "nulls": 20,
+    "probe": 0.01,
+    "scope": "DEVELOPMENT_BATCH_B_NOT_CONFIRMATORY",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "sources": {
+      "empirical.py": "73b05edc695f515f6036b5288014b71b1d31558f535083b089f8d0c6fc489017",
+      "run_batch.py": "1d5df4184fb700f293d04df0be81619996420c91ea384343585dde936efcebcb",
+      "synthetic.py": "234860723f40e2be7e084c14b9ca4263cd6d3c433bc1049d33068b88c46c0634"
+    },
+    "synthetic_bootstrap": 1000,
+    "synthetic_reps": 200,
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1"
+    }
+  }
+}

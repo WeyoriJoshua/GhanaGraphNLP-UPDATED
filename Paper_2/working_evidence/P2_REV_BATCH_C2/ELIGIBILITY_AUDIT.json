@@ -1,0 +1,211 @@
+{
+  "scope": "RECOVERY_AND_EXACT_SCREEN_ONLY",
+  "archive_sha256": "8de88c6b0b9b44ad2af7ed92ef80fd67de275aab30643e2192d13990fbaef055",
+  "archive_manifest_matches": 71,
+  "paper1_snapshot_matches": 44,
+  "paper1_snapshot_missing": [
+    "figures/01_internal_benchmark.png",
+    "figures/01_internal_benchmark.svg",
+    "figures/02_cross_corpus.png",
+    "figures/02_cross_corpus.svg",
+    "figures/03_storage_latency.png",
+    "figures/03_storage_latency.svg",
+    "figures/04_surface_stress.png",
+    "figures/04_surface_stress.svg",
+    "figures/05_geometry.png",
+    "figures/05_geometry.svg",
+    "figures/06_rewiring.png",
+    "figures/06_rewiring.svg"
+  ],
+  "train_archive_copies_matching": 5,
+  "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "manifest_reconciled": true,
+  "proposed_group_cross_partition_count": 0,
+  "cohorts": {
+    "train": {
+      "pairs": 18561,
+      "groups": 9893,
+      "directional_queries": 37080,
+      "language_counts": {
+        "Ga": 6589,
+        "Twi": 3473,
+        "Fante": 2854,
+        "Kusaal": 2842,
+        "Ewe": 2803
+      }
+    },
+    "validation": {
+      "pairs": 2078,
+      "groups": 1133,
+      "directional_queries": 4155,
+      "language_counts": {
+        "Ga": 744,
+        "Twi": 412,
+        "Ewe": 316,
+        "Kusaal": 306,
+        "Fante": 300
+      }
+    },
+    "candidate_test": {
+      "pairs": 2243,
+      "groups": 1203,
+      "directional_queries": 4479,
+      "language_counts": {
+        "Ga": 797,
+        "Twi": 424,
+        "Kusaal": 344,
+        "Ewe": 341,
+        "Fante": 337
+      }
+    },
+    "exact_screened": {
+      "pairs": 2024,
+      "groups": 281,
+      "directional_queries": 4048,
+      "language_counts": {
+        "Ewe": 1012,
+        "Twi": 1012
+      }
+    },
+    "conservative_sensitivity": {
+      "pairs": 1912,
+      "groups": 267,
+      "directional_queries": 3824,
+      "language_counts": {
+        "Ewe": 956,
+        "Twi": 956
+      }
+    }
+  },
+  "overlaps": {
+    "train__validation": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "train__candidate_test": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "validation__candidate_test": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "train__exact_screened": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "validation__exact_screened": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "candidate_test__exact_screened": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "train__conservative_sensitivity": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "validation__conservative_sensitivity": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "candidate_test__conservative_sensitivity": {
+      "pair_ids": 0,
+      "group_ids": 0,
+      "normalized_pairs": 0,
+      "normalized_surfaces": 0
+    },
+    "exact_screened__conservative_sensitivity": {
+      "pair_ids": 1912,
+      "group_ids": 267,
+      "normalized_pairs": 1912,
+      "normalized_surfaces": 2868
+    }
+  },
+  "historical_status": {
+    "outputs/p1_semantic_audit/PREFLIGHT_STATUS.json": {
+      "execution": "COMPLETED",
+      "data_gate": "BLOCKED",
+      "publication_ready": false,
+      "supplied_output_hashes_verified": 6
+    },
+    "outputs/p1_rev01d_geometry/STATUS.json": {
+      "execution": "COMPLETED",
+      "candidate_test_retrieval_scored": false,
+      "threshold_validated": false,
+      "supplied_output_hashes_verified": 1
+    },
+    "outputs/p1_rev02c_benchmark/STATUS.json": {
+      "execution": "COMPLETED_DIAGNOSTIC_ONLY",
+      "data_gate": "BLOCKED",
+      "candidate_test_scored": false,
+      "publication_ready": false,
+      "supplied_output_hashes_verified": 1
+    },
+    "outputs/p1_rev04c_flores_audit/STATUS.json": {
+      "stage": "AUDITED_DIAGNOSTIC_ONLY",
+      "publication_ready": false,
+      "semantic_human_review": false,
+      "supplied_output_hashes_verified": 4
+    },
+    "outputs/p1_rev04c_flores_eval/STATUS.json": {
+      "stage": "COMPLETED_DIAGNOSTIC_ONLY",
+      "candidate_test_scored": false,
+      "publication_ready": false,
+      "semantic_human_review": false,
+      "supplied_output_hashes_verified": 0
+    }
+  },
+  "limitations": [
+    "Exact overlap is not semantic independence.",
+    "Heuristic flags are not confirmed contamination.",
+    "Historical statuses are evidence of documented execution, not proof of all access history.",
+    "No candidate-test scoring or release approval.",
+    "External benchmark was previously evaluated; no untouched-confirmatory claim."
+  ],
+  "geometry_review": {
+    "rows": 270,
+    "nonempty_decisions": 0
+  },
+  "paper1_annotation_status": [
+    {
+      "source": "overlap_pilot",
+      "template_rows": "398",
+      "decisions_in_transferred_template": "0",
+      "status": "CURRENT_REVIEW_EVIDENCE_PENDING"
+    },
+    {
+      "source": "geometry",
+      "template_rows": "270",
+      "decisions_in_transferred_template": "0",
+      "status": "CURRENT_REVIEW_EVIDENCE_PENDING"
+    },
+    {
+      "source": "statistics",
+      "template_rows": "662",
+      "decisions_in_transferred_template": "0",
+      "status": "CURRENT_REVIEW_EVIDENCE_PENDING"
+    }
+  ],
+  "near_duplicate_flags_reported": 880917,
+  "candidate_test_eligibility": "BLOCKED_PENDING_SEMANTIC_REVIEW_AND_ACCESS_HISTORY",
+  "external_eligibility": "DIAGNOSTIC_ONLY_PRIOR_EXPOSURE_AND_UNRESOLVED_SEMANTIC_REVIEW",
+  "publication_ready": false
+}

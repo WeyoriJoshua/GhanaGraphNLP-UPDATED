@@ -1,0 +1,412 @@
+{
+  "payload": {
+    "receipts": [
+      {
+        "direction": "en_to_local",
+        "english_vocab": 130,
+        "fit_groups": 927,
+        "fit_pairs": 927,
+        "inner_fold": 0,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 203,
+        "subset_groups": 106,
+        "subset_pairs": 106,
+        "target_vocab": 134,
+        "task": "outer2_inner0_Ewe_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 130,
+        "fit_groups": 927,
+        "fit_pairs": 927,
+        "inner_fold": 0,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 203,
+        "subset_groups": 106,
+        "subset_pairs": 106,
+        "target_vocab": 134,
+        "task": "outer2_inner0_Ewe_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 126,
+        "fit_groups": 951,
+        "fit_pairs": 951,
+        "inner_fold": 0,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 195,
+        "subset_groups": 104,
+        "subset_pairs": 104,
+        "target_vocab": 143,
+        "task": "outer2_inner0_Fante_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 126,
+        "fit_groups": 951,
+        "fit_pairs": 951,
+        "inner_fold": 0,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 195,
+        "subset_groups": 104,
+        "subset_pairs": 104,
+        "target_vocab": 143,
+        "task": "outer2_inner0_Fante_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 216,
+        "fit_groups": 2183,
+        "fit_pairs": 2186,
+        "inner_fold": 0,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 268,
+        "subset_groups": 194,
+        "subset_pairs": 195,
+        "target_vocab": 246,
+        "task": "outer2_inner0_Ga_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 216,
+        "fit_groups": 2183,
+        "fit_pairs": 2186,
+        "inner_fold": 0,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 268,
+        "subset_groups": 194,
+        "subset_pairs": 195,
+        "target_vocab": 246,
+        "task": "outer2_inner0_Ga_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 118,
+        "fit_groups": 946,
+        "fit_pairs": 946,
+        "inner_fold": 0,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 176,
+        "subset_groups": 103,
+        "subset_pairs": 103,
+        "target_vocab": 137,
+        "task": "outer2_inner0_Kusaal_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 118,
+        "fit_groups": 946,
+        "fit_pairs": 946,
+        "inner_fold": 0,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 176,
+        "subset_groups": 103,
+        "subset_pairs": 103,
+        "target_vocab": 137,
+        "task": "outer2_inner0_Kusaal_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 148,
+        "fit_groups": 1137,
+        "fit_pairs": 1145,
+        "inner_fold": 0,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 255,
+        "subset_groups": 121,
+        "subset_pairs": 122,
+        "target_vocab": 167,
+        "task": "outer2_inner0_Twi_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 148,
+        "fit_groups": 1137,
+        "fit_pairs": 1145,
+        "inner_fold": 0,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 255,
+        "subset_groups": 121,
+        "subset_pairs": 122,
+        "target_vocab": 167,
+        "task": "outer2_inner0_Twi_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 109,
+        "fit_groups": 948,
+        "fit_pairs": 948,
+        "inner_fold": 1,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 193,
+        "subset_groups": 85,
+        "subset_pairs": 85,
+        "target_vocab": 127,
+        "task": "outer2_inner1_Ewe_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 109,
+        "fit_groups": 948,
+        "fit_pairs": 948,
+        "inner_fold": 1,
+        "language": "Ewe",
+        "outer_fold": 2,
+        "retained_links": 193,
+        "subset_groups": 85,
+        "subset_pairs": 85,
+        "target_vocab": 127,
+        "task": "outer2_inner1_Ewe_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 114,
+        "fit_groups": 944,
+        "fit_pairs": 944,
+        "inner_fold": 1,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 184,
+        "subset_groups": 91,
+        "subset_pairs": 91,
+        "target_vocab": 121,
+        "task": "outer2_inner1_Fante_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 114,
+        "fit_groups": 944,
+        "fit_pairs": 944,
+        "inner_fold": 1,
+        "language": "Fante",
+        "outer_fold": 2,
+        "retained_links": 184,
+        "subset_groups": 91,
+        "subset_pairs": 91,
+        "target_vocab": 121,
+        "task": "outer2_inner1_Fante_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 271,
+        "fit_groups": 2189,
+        "fit_pairs": 2193,
+        "inner_fold": 1,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 356,
+        "subset_groups": 211,
+        "subset_pairs": 213,
+        "target_vocab": 271,
+        "task": "outer2_inner1_Ga_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 271,
+        "fit_groups": 2189,
+        "fit_pairs": 2193,
+        "inner_fold": 1,
+        "language": "Ga",
+        "outer_fold": 2,
+        "retained_links": 356,
+        "subset_groups": 211,
+        "subset_pairs": 213,
+        "target_vocab": 271,
+        "task": "outer2_inner1_Ga_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 111,
+        "fit_groups": 937,
+        "fit_pairs": 937,
+        "inner_fold": 1,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 177,
+        "subset_groups": 93,
+        "subset_pairs": 93,
+        "target_vocab": 127,
+        "task": "outer2_inner1_Kusaal_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 111,
+        "fit_groups": 937,
+        "fit_pairs": 937,
+        "inner_fold": 1,
+        "language": "Kusaal",
+        "outer_fold": 2,
+        "retained_links": 177,
+        "subset_groups": 93,
+        "subset_pairs": 93,
+        "target_vocab": 127,
+        "task": "outer2_inner1_Kusaal_local_to_en"
+      },
+      {
+        "direction": "en_to_local",
+        "english_vocab": 144,
+        "fit_groups": 1145,
+        "fit_pairs": 1152,
+        "inner_fold": 1,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 258,
+        "subset_groups": 116,
+        "subset_pairs": 117,
+        "target_vocab": 155,
+        "task": "outer2_inner1_Twi_en_to_local"
+      },
+      {
+        "direction": "local_to_en",
+        "english_vocab": 144,
+        "fit_groups": 1145,
+        "fit_pairs": 1152,
+        "inner_fold": 1,
+        "language": "Twi",
+        "outer_fold": 2,
+        "retained_links": 258,
+        "subset_groups": 116,
+        "subset_pairs": 117,
+        "target_vocab": 155,
+        "task": "outer2_inner1_Twi_local_to_en"
+      }
+    ],
+    "rows": [
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.0,
+        "objective": 0.5175711711062365,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.003,
+        "objective": 0.5173447020474232,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.01,
+        "objective": 0.5159465308697596,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.03,
+        "objective": 0.5043144958294665,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.06,
+        "objective": 0.4697641000775746,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.1,
+        "objective": 0.41246307883891403,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.2,
+        "objective": 0.2671588037846885,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.4,
+        "objective": 0.11594603807114501,
+        "outer_fold": 2,
+        "phase": "graph"
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.03,
+        "gamma": 0.8,
+        "objective": 0.040535145447797426,
+        "outer_fold": 2,
+        "phase": "graph"
+      }
+    ],
+    "winner": {
+      "alpha": 0.03,
+      "beta": 0.03,
+      "gamma": 0.0,
+      "objective": 0.5175711711062365,
+      "outer_fold": 2,
+      "phase": "graph"
+    }
+  },
+  "payload_sha256": "dae70b995cc4a2a61383d54df7ebfd9e6924a2a5640b01b514d4e56086585dda",
+  "signature": {
+    "batch_a_sha256": "88ecb04a02101396131a32a59e845c8e9296556d704ffa67bd9bbd4d1f0eaa57",
+    "bootstrap": 2000,
+    "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "grid": [
+      0.0,
+      0.003,
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "nulls": 20,
+    "probe": 0.01,
+    "scope": "DEVELOPMENT_BATCH_B_NOT_CONFIRMATORY",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "sources": {
+      "empirical.py": "73b05edc695f515f6036b5288014b71b1d31558f535083b089f8d0c6fc489017",
+      "run_batch.py": "1d5df4184fb700f293d04df0be81619996420c91ea384343585dde936efcebcb",
+      "synthetic.py": "234860723f40e2be7e084c14b9ca4263cd6d3c433bc1049d33068b88c46c0634"
+    },
+    "synthetic_bootstrap": 1000,
+    "synthetic_reps": 200,
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1"
+    }
+  }
+}

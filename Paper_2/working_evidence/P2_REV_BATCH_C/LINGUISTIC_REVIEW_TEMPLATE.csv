@@ -1,0 +1,1 @@
+sample_id,language,direction,query_text,candidate_text_blinded,reviewer_id,relevance_ordinal,translation_adequacy_ordinal,ambiguity_flag,comment,adjudicated_relevance

@@ -1,0 +1,8 @@
+# P2_REV_03A — matched-W development comparison
+From the existing project root, extract this ZIP alongside P2_REV_02A_engine. No new dependencies or E5 encoding are required. Preserve the original caches. Run:
+
+```powershell
+python -u P2_REV_03_tools\matched_w.py "New folder.zip" outputs\P2_REV_02B_full --replay outputs\P2_REV_02B_full_replay\REPLAY_STATUS.json --output outputs\P2_REV_03A_matched_w
+```
+
+Upload `outputs/P2_REV_03A_matched_w/MATCHED_W_STATUS.json` and `contrasts.csv`. The script checks the replay-to-cache hashes, original archive, historical source files, all 90 inventories and per-chunk SHA-256. It repeats six historical anchors and requires macro metrics within 1e-12 and identical selected weights. It adds E+Wdiff and E+Wdiff+C, independently tuned on the historical grid, and fixed comparisons using the coefficients selected for direct projection. All eight systems use the same grid for corresponding components. Group bootstrap: 2,000 draws, seed 20261208, pointwise 95% percentile intervals. These are descriptive development intervals, not multiplicity-adjusted confirmatory tests. The exact same W underlies D and Wdiff, but the historical diffusion operator also changes normalization and truncation. A pure propagation-only comparison and expanded tuning remain future work. The script reads caches without modification. If interrupted before completion, rerun the same command; it restarts the analysis. A completed output is protected against overwrite; use a different output directory if repeating it. The reference smoke report is engineering QA only; do not upload it as a local result.

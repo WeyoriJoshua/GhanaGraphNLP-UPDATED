@@ -1,0 +1,369 @@
+{
+  "scope": "Read-only archival provenance and split preflight; normalized collision counts are diagnostics, not evidence of semantic equivalence. No new performance experiment.",
+  "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+  "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "source_sha256": {
+    "New folder/GhaGraphReliance_P2_02_Executed_Results/GhaGraphReliance_P2_02/p2_02_reranking.py": "168ce5bb8f3871e5809e5be94005b558c2ace72aff62cdbfeb8feadefed15408",
+    "New folder/GhaGraphReliance_P2_03_Exploratory_Crossfit/scripts/p2_03_crossfit.py": "a5f8da5a7fc39fd4e0eb008ad9b82fd2558f51e1c9c84fb2bb2f259e1d0bcb3d",
+    "New folder/GhaGraphReliance_P2_03_Exploratory_Crossfit/scripts/p2_03_uncertainty.py": "08a2689525f6b7378bd89604eb60f97861714e58f30235bb497f46ac407b9f48",
+    "New folder/GhaGraphReliance_P2_05_Consolidated_One_Command/GhaGraphReliance_P2_05_Consolidated/scripts/p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "New folder/GhaGraphReliance_P2_05_Consolidated_One_Command/GhaGraphReliance_P2_05_Consolidated/scripts/run_p2_05.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+    "New folder/GhaGraphReliance_P2_06_Final_Development_One_Command/GhaGraphReliance_P2_06_Final_Development/scripts/p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "New folder/GhaGraphReliance_P2_06_Final_Development_One_Command/GhaGraphReliance_P2_06_Final_Development/scripts/p2_05_reference.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+    "New folder/GhaGraphReliance_P2_06_Final_Development_One_Command/GhaGraphReliance_P2_06_Final_Development/scripts/run_p2_06.py": "18ca3f411c78eeb9307d7ad39114aab536e0c2c768a9143cf59e024678076acc",
+    "New folder/GhaGraphReliance_P2_Consolidated_One_Command/GhaGraphReliance_P2_Consolidated/scripts/graph_utility.py": "dfa58dc940148f105c56542b79e4d64f8fa9bada665d85682982eddf54f14d05",
+    "New folder/GhaGraphReliance_P2_Consolidated_One_Command/GhaGraphReliance_P2_Consolidated/scripts/p2_03b_nested_pilot.py": "9cbded992e1295205ae7c17530cd23232bc93e3897dd3e107bff3de33840decb",
+    "New folder/GhaGraphReliance_P2_Consolidated_One_Command/GhaGraphReliance_P2_Consolidated/scripts/paired_analysis.py": "056194dca2b2ce7ab4189b959b8b6c7728c5a6e28ee8aeaab1af9e60caac4c9d",
+    "New folder/GhaGraphReliance_P2_Consolidated_One_Command/GhaGraphReliance_P2_Consolidated/scripts/resource_monitor.py": "13c0c5bcc0dddefdb236c567cf6c7a3bd08fef8a294edfdaba83820e25eb7897",
+    "New folder/GhaGraphReliance_P2_Consolidated_One_Command/GhaGraphReliance_P2_Consolidated/scripts/run_paper2.py": "b8a4569c5583b7977a51d1115ff77deb2ddf27bc20d0b25815b6dda358d76b30",
+    "New folder/GhaGraphReliance_P2_E5_Consolidated_One_Command/GhaGraphReliance_P2_E5_Consolidated/scripts/run_e5_paper2.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "New folder/GhaGraphReliance_P2_Matched_Bilingual_Comparator_R1/P2_Matched_Alignment_Control/scripts/alignment_core.py": "c30a77957974f319858ebc2060d3c99f6cbb0ce09ecad9047f21639930ce60eb",
+    "New folder/GhaGraphReliance_P2_Matched_Bilingual_Comparator_R1/P2_Matched_Alignment_Control/scripts/p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "New folder/GhaGraphReliance_P2_Matched_Bilingual_Comparator_R1/P2_Matched_Alignment_Control/scripts/p2_05_reference.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+    "New folder/GhaGraphReliance_P2_Matched_Bilingual_Comparator_R1/P2_Matched_Alignment_Control/scripts/run_p2_matched.py": "c04c3f251a53fa8a5dfd71834c90e8d5f0c8a66cfa1f0f07f88a69995495735b"
+  },
+  "checks": {
+    "input_hash_matches": true,
+    "all_train_partition": true,
+    "pair_ids_unique": true,
+    "all_nine_group_disjoint": true,
+    "all_nine_exact_edge_disjoint": true,
+    "all_nine_exact_surface_disjoint": true
+  },
+  "splits": [
+    {
+      "outer_fold": 0,
+      "role": "outer",
+      "inner_fold": null,
+      "fit_pairs": 12278,
+      "eval_pairs": 6283,
+      "fit_groups": 6577,
+      "eval_groups": 3316,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Kusaal": 1879,
+        "Fante": 1885,
+        "Ga": 4324,
+        "Twi": 2350,
+        "Ewe": 1840
+      },
+      "eval_languages": {
+        "Ewe": 963,
+        "Twi": 1123,
+        "Ga": 2265,
+        "Fante": 969,
+        "Kusaal": 963
+      }
+    },
+    {
+      "outer_fold": 0,
+      "role": "inner",
+      "inner_fold": 0,
+      "fit_pairs": 6247,
+      "eval_pairs": 6031,
+      "fit_groups": 3303,
+      "eval_groups": 3274,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Fante": 976,
+        "Twi": 1207,
+        "Ga": 2140,
+        "Kusaal": 978,
+        "Ewe": 946
+      },
+      "eval_languages": {
+        "Kusaal": 901,
+        "Ga": 2184,
+        "Fante": 909,
+        "Ewe": 894,
+        "Twi": 1143
+      }
+    },
+    {
+      "outer_fold": 0,
+      "role": "inner",
+      "inner_fold": 1,
+      "fit_pairs": 6031,
+      "eval_pairs": 6247,
+      "fit_groups": 3274,
+      "eval_groups": 3303,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Kusaal": 901,
+        "Ga": 2184,
+        "Fante": 909,
+        "Ewe": 894,
+        "Twi": 1143
+      },
+      "eval_languages": {
+        "Fante": 976,
+        "Twi": 1207,
+        "Ga": 2140,
+        "Kusaal": 978,
+        "Ewe": 946
+      }
+    },
+    {
+      "outer_fold": 1,
+      "role": "outer",
+      "inner_fold": null,
+      "fit_pairs": 12515,
+      "eval_pairs": 6046,
+      "fit_groups": 6632,
+      "eval_groups": 3261,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Fante": 1928,
+        "Ga": 4475,
+        "Ewe": 1891,
+        "Twi": 2299,
+        "Kusaal": 1922
+      },
+      "eval_languages": {
+        "Kusaal": 920,
+        "Fante": 926,
+        "Ga": 2114,
+        "Twi": 1174,
+        "Ewe": 912
+      }
+    },
+    {
+      "outer_fold": 1,
+      "role": "inner",
+      "inner_fold": 0,
+      "fit_pairs": 6262,
+      "eval_pairs": 6253,
+      "fit_groups": 3330,
+      "eval_groups": 3302,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Ga": 2240,
+        "Twi": 1151,
+        "Ewe": 930,
+        "Kusaal": 970,
+        "Fante": 971
+      },
+      "eval_languages": {
+        "Fante": 957,
+        "Ewe": 961,
+        "Ga": 2235,
+        "Twi": 1148,
+        "Kusaal": 952
+      }
+    },
+    {
+      "outer_fold": 1,
+      "role": "inner",
+      "inner_fold": 1,
+      "fit_pairs": 6253,
+      "eval_pairs": 6262,
+      "fit_groups": 3302,
+      "eval_groups": 3330,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Fante": 957,
+        "Ewe": 961,
+        "Ga": 2235,
+        "Twi": 1148,
+        "Kusaal": 952
+      },
+      "eval_languages": {
+        "Ga": 2240,
+        "Twi": 1151,
+        "Ewe": 930,
+        "Kusaal": 970,
+        "Fante": 971
+      }
+    },
+    {
+      "outer_fold": 2,
+      "role": "outer",
+      "inner_fold": null,
+      "fit_pairs": 12329,
+      "eval_pairs": 6232,
+      "fit_groups": 6577,
+      "eval_groups": 3316,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Kusaal": 1883,
+        "Fante": 1895,
+        "Ewe": 1875,
+        "Twi": 2297,
+        "Ga": 4379
+      },
+      "eval_languages": {
+        "Fante": 959,
+        "Ga": 2210,
+        "Twi": 1176,
+        "Kusaal": 959,
+        "Ewe": 928
+      }
+    },
+    {
+      "outer_fold": 2,
+      "role": "inner",
+      "inner_fold": 0,
+      "fit_pairs": 6155,
+      "eval_pairs": 6174,
+      "fit_groups": 3273,
+      "eval_groups": 3304,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Fante": 951,
+        "Twi": 1145,
+        "Ga": 2186,
+        "Ewe": 927,
+        "Kusaal": 946
+      },
+      "eval_languages": {
+        "Kusaal": 937,
+        "Ewe": 948,
+        "Fante": 944,
+        "Twi": 1152,
+        "Ga": 2193
+      }
+    },
+    {
+      "outer_fold": 2,
+      "role": "inner",
+      "inner_fold": 1,
+      "fit_pairs": 6174,
+      "eval_pairs": 6155,
+      "fit_groups": 3304,
+      "eval_groups": 3273,
+      "group_overlap": 0,
+      "exact_edge_overlap": 0,
+      "exact_english_overlap": 0,
+      "exact_target_within_language_overlap": 0,
+      "fit_languages": {
+        "Kusaal": 937,
+        "Ewe": 948,
+        "Fante": 944,
+        "Twi": 1152,
+        "Ga": 2193
+      },
+      "eval_languages": {
+        "Fante": 951,
+        "Twi": 1145,
+        "Ga": 2186,
+        "Ewe": 927,
+        "Kusaal": 946
+      }
+    }
+  ],
+  "normalization_diagnostics": {
+    "english": {
+      "normalized_keys_crossing_groups": 0,
+      "distinct_groups_involved": 0,
+      "outer_cross_fold_keys": 0
+    },
+    "target": {
+      "normalized_keys_crossing_groups": 0,
+      "distinct_groups_involved": 0,
+      "outer_cross_fold_keys": 0
+    }
+  },
+  "normalization_rule": "NFC, Unicode casefold, whitespace collapse; no accent stripping",
+  "query_metrics_columns": [
+    "outer_fold",
+    "language",
+    "direction",
+    "query_key",
+    "group_key",
+    "candidate_count",
+    "text_success",
+    "text_mrr",
+    "text_recall10",
+    "graph_success",
+    "graph_mrr",
+    "graph_recall10",
+    "rewired_mean_success",
+    "rewired_mean_mrr",
+    "rewired_mean_recall10",
+    "permuted_success",
+    "permuted_mrr",
+    "permuted_recall10",
+    "lexical_success",
+    "lexical_mrr",
+    "lexical_recall10",
+    "graph_lexical_success",
+    "graph_lexical_mrr",
+    "graph_lexical_recall10",
+    "aligned_direct_success",
+    "aligned_direct_mrr",
+    "aligned_direct_recall10",
+    "aligned_direct_char_success",
+    "aligned_direct_char_mrr",
+    "aligned_direct_char_recall10",
+    "rewired_00_success",
+    "rewired_00_mrr",
+    "rewired_00_recall10",
+    "rewired_01_success",
+    "rewired_01_mrr",
+    "rewired_01_recall10",
+    "rewired_02_success",
+    "rewired_02_mrr",
+    "rewired_02_recall10",
+    "rewired_03_success",
+    "rewired_03_mrr",
+    "rewired_03_recall10",
+    "rewired_04_success",
+    "rewired_04_mrr",
+    "rewired_04_recall10",
+    "graph_corrects_e5",
+    "graph_harms_e5",
+    "lexical_corrects_e5",
+    "lexical_harms_e5"
+  ],
+  "archived_run_config": {
+    "train": "inputs/train.csv",
+    "output": "outputs/p2_matched_full_e5",
+    "previous": "inputs/previous_p2_05_query_metrics.csv",
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cuda",
+    "batch_size": 32,
+    "chunk_size": 48,
+    "outer_folds": 3,
+    "inner_folds": 2,
+    "graph_alphas": "0,0.003,0.01,0.03,0.06",
+    "lexical_betas": "0,0.003,0.01,0.03,0.06",
+    "rewires": 5,
+    "bootstrap": 1500,
+    "languages": "",
+    "max_pairs_per_language": 0
+  },
+  "pending": [
+    "Paper 1 final manifests and Paper 3 definitive scope",
+    "Protected independent data and human relevance",
+    "Encoder exact revision and environment lock",
+    "Semantic duplicate audit",
+    "Candidate-level score materialization and fresh scoring"
+  ],
+  "passed": 6,
+  "total": 6
+}

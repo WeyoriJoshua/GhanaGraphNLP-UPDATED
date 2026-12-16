@@ -1,0 +1,53 @@
+{
+  "development_evidence": "HASH_VERIFIED",
+  "external": {
+    "required": [
+      "external.csv",
+      "external_provenance.json"
+    ],
+    "status": "NOT_SUPPLIED"
+  },
+  "external_evaluation": "NOT_RUN",
+  "locked_input_sha256": {
+    "New folder.zip": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+    "outputs/P2_REV_02B_full/CONFIG.json": "597119e7d1b2ae4d0f8b8b82cc2c5659e6ef1c8fb4292f30d12d4893c4125e19",
+    "outputs/P2_REV_02B_full/RUN_STATUS.json": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+    "outputs/P2_REV_04B_normalization/NORMALIZATION_STATUS.json": "edcf8239440890527e5a3b4c7b7231faee3a8173f75349fbd5a14681acd62acb",
+    "outputs/P2_REV_BATCH_A_RESULTS.zip": "88ecb04a02101396131a32a59e845c8e9296556d704ffa67bd9bbd4d1f0eaa57",
+    "outputs/P2_REV_BATCH_B_RESULTS.zip": "270b1d864347f7ec08c391464cfc410c9f3b0ef053e9811e87612f726719f5bd"
+  },
+  "outstanding": [
+    "Near-duplicate and semantic overlap review",
+    "Paper 1/Paper 3 final partition and contribution manifests",
+    "Prospective protocol approval and practical-margin justification",
+    "Independent external scoring",
+    "Protected scoring",
+    "Human linguistic assessment",
+    "Manuscript and novelty review"
+  ],
+  "proposed_primary_protocol": {
+    "alpha": 0.06,
+    "beta": 0.03,
+    "encoder": "intfloat/multilingual-e5-base",
+    "gamma": 0.0,
+    "metric": "equal-task macro Success@1; MRR, Hit@10 secondary",
+    "normalization": "N1",
+    "probe_gamma": 0.01,
+    "requires_nonzero_probe": true,
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "weight_basis": "Unanimous three inner-selected N1 R-FIX configurations; proposal for prospective approval, not full-fit optimization."
+  },
+  "protected": {
+    "required": [
+      "protected.csv",
+      "protected_provenance.json"
+    ],
+    "status": "NOT_SUPPLIED"
+  },
+  "protected_evaluation": "NOT_RUN",
+  "protected_external_overlap_counts": null,
+  "publication_ready": false,
+  "scope": "BATCH_C_INTAKE_ONLY_NO_EVALUATION",
+  "training_groups": 9893,
+  "training_pairs": 18561
+}

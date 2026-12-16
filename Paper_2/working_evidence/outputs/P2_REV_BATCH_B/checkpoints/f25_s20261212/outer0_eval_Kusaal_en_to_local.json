@@ -1,0 +1,202 @@
+{
+  "counts": {
+    "direction": "en_to_local",
+    "english_vocab": 598,
+    "fit_groups": 1871,
+    "fit_pairs": 1879,
+    "inner_fold": -1,
+    "language": "Kusaal",
+    "outer_fold": 0,
+    "retained_links": 642,
+    "subset_groups": 488,
+    "subset_pairs": 488,
+    "target_vocab": 543,
+    "task": "outer0_eval_Kusaal_en_to_local"
+  },
+  "diagnostics": [
+    {
+      "changed": 0.9979508196721312,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 0,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 1,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9979508196721312,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 2,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9959016393442623,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 3,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9959016393442623,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 4,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 5,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 6,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9959016393442623,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 7,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 8,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 9,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 10,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 11,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9979508196721312,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 12,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 13,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 14,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9959016393442623,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 15,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 16,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 17,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 0.9979508196721312,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 18,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    },
+    {
+      "changed": 1.0,
+      "degree_preserved": true,
+      "edges": 488,
+      "rep": 19,
+      "task": "outer0_eval_Kusaal_en_to_local"
+    }
+  ],
+  "sha256": "0d7e2efe577830545e71ebcab9ea20f2f3c75b18208cda3b3382b788531978b5",
+  "signature": {
+    "batch_a_sha256": "88ecb04a02101396131a32a59e845c8e9296556d704ffa67bd9bbd4d1f0eaa57",
+    "bootstrap": 2000,
+    "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "grid": [
+      0.0,
+      0.003,
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "nulls": 20,
+    "probe": 0.01,
+    "scope": "DEVELOPMENT_BATCH_B_NOT_CONFIRMATORY",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "sources": {
+      "empirical.py": "73b05edc695f515f6036b5288014b71b1d31558f535083b089f8d0c6fc489017",
+      "run_batch.py": "1d5df4184fb700f293d04df0be81619996420c91ea384343585dde936efcebcb",
+      "synthetic.py": "234860723f40e2be7e084c14b9ca4263cd6d3c433bc1049d33068b88c46c0634"
+    },
+    "synthetic_bootstrap": 1000,
+    "synthetic_reps": 200,
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1"
+    }
+  }
+}

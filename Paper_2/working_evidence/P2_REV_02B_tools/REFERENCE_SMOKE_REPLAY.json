@@ -1,0 +1,151 @@
+{
+  "artifacts": {
+    "cache_verification.json": "bed86f1513311157e75f73cc9fcd23a8f3a548670380616dcf76543b615b66b5",
+    "inner_weight_selection.csv": "6c1863de7281a52f5d4426d5de9fb963da01af8a7873f0650d643aaf9138b818",
+    "query_metrics.csv": "49524d91c65718784fcf48699a92d8411639015bd28d19d8c72f0132d560b5b3",
+    "task_metrics.csv": "905d450baeb6ba4fbe548e6925a2b9bb0273b34477df7ad84ea55a8f4ff8ecfb"
+  },
+  "cache_config_sha256": "e4bea7ff70b12f1ac4d5bea447d894a95fc9122ac5a9b3f33d51c8956a78880b",
+  "cache_status_sha256": "413aedae7f39845cec20f6ef26fb877e980f82dd25cb1de8c3999695481c630a",
+  "groups": 151,
+  "historical_comparison": null,
+  "inventory_checks": 90,
+  "macro": {
+    "aligned_direct_char_mrr": 0.2728067574228083,
+    "aligned_direct_char_recall10": 0.5931949241029996,
+    "aligned_direct_char_success": 0.1405052525231034,
+    "aligned_direct_mrr": 0.2584146968773676,
+    "aligned_direct_recall10": 0.5609422852690479,
+    "aligned_direct_success": 0.12720507325357275,
+    "graph_lexical_mrr": 0.25672550252868087,
+    "graph_lexical_recall10": 0.5484625776063632,
+    "graph_lexical_success": 0.1229399284275828,
+    "graph_mrr": 0.2257743013327859,
+    "graph_recall10": 0.5301501112335039,
+    "graph_success": 0.08963422052570039,
+    "lexical_mrr": 0.2603258413444702,
+    "lexical_recall10": 0.5546068562133284,
+    "lexical_success": 0.12925833638778178,
+    "permuted_mrr": 0.2225593604123496,
+    "permuted_recall10": 0.5362454251776174,
+    "permuted_success": 0.08571078869889522,
+    "rewired_00_mrr": 0.22799464515263512,
+    "rewired_00_recall10": 0.5244518014476313,
+    "rewired_00_success": 0.09703487680498564,
+    "rewired_01_mrr": 0.22799464515263512,
+    "rewired_01_recall10": 0.5244518014476313,
+    "rewired_01_success": 0.09703487680498564,
+    "rewired_mean_mrr": 0.22799464515263512,
+    "rewired_mean_recall10": 0.5244518014476313,
+    "rewired_mean_success": 0.09703487680498564,
+    "text_mrr": 0.22799464515263512,
+    "text_recall10": 0.5244518014476313,
+    "text_success": 0.09703487680498564
+  },
+  "outer_queries": 692,
+  "scope": "SMOKE_ONLY_NOT_RESEARCH",
+  "selected_weights": {
+    "0": {
+      "aligned_direct": [
+        0.06,
+        0.0
+      ],
+      "aligned_direct_char": [
+        0.06,
+        0.06
+      ],
+      "graph": [
+        0.0,
+        0.0
+      ],
+      "graph_lexical": [
+        0.03,
+        0.06
+      ],
+      "lexical": [
+        0.0,
+        0.06
+      ],
+      "permuted": [
+        0.06,
+        0.0
+      ],
+      "rewired_mean": [
+        0.0,
+        0.0
+      ],
+      "text": [
+        0.0,
+        0.0
+      ]
+    },
+    "1": {
+      "aligned_direct": [
+        0.06,
+        0.0
+      ],
+      "aligned_direct_char": [
+        0.06,
+        0.06
+      ],
+      "graph": [
+        0.06,
+        0.0
+      ],
+      "graph_lexical": [
+        0.003,
+        0.06
+      ],
+      "lexical": [
+        0.0,
+        0.06
+      ],
+      "permuted": [
+        0.06,
+        0.0
+      ],
+      "rewired_mean": [
+        0.0,
+        0.0
+      ],
+      "text": [
+        0.0,
+        0.0
+      ]
+    },
+    "2": {
+      "aligned_direct": [
+        0.06,
+        0.0
+      ],
+      "aligned_direct_char": [
+        0.03,
+        0.06
+      ],
+      "graph": [
+        0.003,
+        0.0
+      ],
+      "graph_lexical": [
+        0.01,
+        0.06
+      ],
+      "lexical": [
+        0.0,
+        0.06
+      ],
+      "permuted": [
+        0.0,
+        0.0
+      ],
+      "rewired_mean": [
+        0.0,
+        0.0
+      ],
+      "text": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

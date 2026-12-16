@@ -1,0 +1,44 @@
+{
+  "alignment": {
+    "alignment_definition": "symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",
+    "candidate_links": 54,
+    "edge_score_is_calibrated_probability": false,
+    "english_covered_nodes": 22,
+    "english_vocab": 26,
+    "fit_pairs_used": 18,
+    "retained_links": 49,
+    "target_covered_nodes": 20,
+    "target_vocab": 22
+  },
+  "candidates": 18,
+  "chunks": {
+    "chunk_000000_000018.npz": "b5745493918d12a107cfa0996e0c67b109a7ef27cf7207ef441e5e8976f127d9"
+  },
+  "fit_pairs": 18,
+  "flat_fused_top1_disagreements": 0,
+  "flat_nnz": 6661,
+  "flat_normalized_max_abs": 0.0,
+  "flat_raw_max_abs": 0.0,
+  "flat_raw_top1_disagreements": 0,
+  "inventory_sha256": "e0a38420fe763075d186b23c8133ea85a560b53aa93dc9831e76c25f3df694b8",
+  "nonzero_graph_scores": 324,
+  "queries": 18,
+  "rewires": [
+    {
+      "accepted_swaps": 164,
+      "attempted_swaps": 180,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 0.9444444444444444,
+      "edges": 18,
+      "seed": 29592145
+    },
+    {
+      "accepted_swaps": 174,
+      "attempted_swaps": 180,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 1.0,
+      "edges": 18,
+      "seed": 29593154
+    }
+  ]
+}

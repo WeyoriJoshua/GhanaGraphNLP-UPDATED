@@ -1,0 +1,693 @@
+{
+  "payload": {
+    "calibration": [
+      {
+        "component": "D",
+        "mean": 0.11563020503198373,
+        "std": 0.09639283232021091,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "C",
+        "mean": 0.002572332256322696,
+        "std": 0.0060392325202573895,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "G",
+        "mean": 0.2928047348646678,
+        "std": 0.1475849839128375,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "F",
+        "mean": 0.2928047348646678,
+        "std": 0.1475849839128375,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW0",
+        "mean": 0.29662386767776483,
+        "std": 0.1448674888606924,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW1",
+        "mean": 0.2969649679009773,
+        "std": 0.14590646281953132,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW2",
+        "mean": 0.29811207649336957,
+        "std": 0.14640739970946992,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW3",
+        "mean": 0.2953493518004833,
+        "std": 0.14743056936048587,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW4",
+        "mean": 0.29256456914050744,
+        "std": 0.14602994644785408,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW5",
+        "mean": 0.30076860665195054,
+        "std": 0.14868725279417172,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW6",
+        "mean": 0.29629143160716676,
+        "std": 0.1458698853003217,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW7",
+        "mean": 0.2951079412232103,
+        "std": 0.14484811131902628,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW8",
+        "mean": 0.29620479718209003,
+        "std": 0.14756116961384738,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW9",
+        "mean": 0.29380463619938196,
+        "std": 0.14606433101240596,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW10",
+        "mean": 0.2964078253904714,
+        "std": 0.14399103317538361,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW11",
+        "mean": 0.29641787883546844,
+        "std": 0.1471951093112275,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW12",
+        "mean": 0.29444215587404443,
+        "std": 0.1457688065796281,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW13",
+        "mean": 0.29628289614826286,
+        "std": 0.14701936801569973,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW14",
+        "mean": 0.295597386073163,
+        "std": 0.14766552844033468,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW15",
+        "mean": 0.29620756459303765,
+        "std": 0.14601694008847801,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW16",
+        "mean": 0.29945851917604227,
+        "std": 0.14871348432194262,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW17",
+        "mean": 0.2946801966312215,
+        "std": 0.14480578757201504,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW18",
+        "mean": 0.29621892060251304,
+        "std": 0.14691239909916762,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "component": "RW19",
+        "mean": 0.29789708067046683,
+        "std": 0.14612399252492883,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      }
+    ],
+    "diagnostics": [
+      {
+        "accepted_swaps": 18820,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9989378651088688,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 0,
+        "seed": 36521936,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18824,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9984067976633032,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 1,
+        "seed": 36522945,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18820,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 2,
+        "seed": 36523954,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18822,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9978757302177377,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 3,
+        "seed": 36524963,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18819,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 4,
+        "seed": 36525972,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18824,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 5,
+        "seed": 36526981,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18824,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 6,
+        "seed": 36527990,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18820,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9989378651088688,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 7,
+        "seed": 36528999,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18823,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 8,
+        "seed": 36530008,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18816,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 9,
+        "seed": 36531017,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18818,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 10,
+        "seed": 36532026,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18825,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 11,
+        "seed": 36533035,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18820,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 12,
+        "seed": 36534044,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18822,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 13,
+        "seed": 36535053,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18824,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9989378651088688,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 14,
+        "seed": 36536062,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18822,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 15,
+        "seed": 36537071,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18816,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 16,
+        "seed": 36538080,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18812,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 17,
+        "seed": 36539089,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18818,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.9994689325544344,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 18,
+        "seed": 36540098,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "accepted_swaps": 18824,
+        "attempted_swaps": 18830,
+        "degree_preserved": true,
+        "edge_fraction_changed": 1.0,
+        "edges": 1883,
+        "intervention": "I1_I5",
+        "isolated_source": 0,
+        "isolated_target": 0,
+        "rep": 19,
+        "seed": 36541107,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.24960169941582577,
+        "edges": 1413,
+        "intervention": "I6_25",
+        "isolated_source": 470,
+        "isolated_target": 470,
+        "rep": 0,
+        "seed": 954900343776856766,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.4997344662772172,
+        "edges": 942,
+        "intervention": "I6_50",
+        "isolated_source": 941,
+        "isolated_target": 941,
+        "rep": 0,
+        "seed": 954900343776856766,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.7498672331386086,
+        "edges": 471,
+        "intervention": "I6_75",
+        "isolated_source": 1412,
+        "isolated_target": 1412,
+        "rep": 0,
+        "seed": 954900343776856766,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.24960169941582577,
+        "edges": 1413,
+        "intervention": "I6_25",
+        "isolated_source": 470,
+        "isolated_target": 470,
+        "rep": 1,
+        "seed": 1099199658438302193,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.4997344662772172,
+        "edges": 942,
+        "intervention": "I6_50",
+        "isolated_source": 941,
+        "isolated_target": 941,
+        "rep": 1,
+        "seed": 1099199658438302193,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.7498672331386086,
+        "edges": 471,
+        "intervention": "I6_75",
+        "isolated_source": 1412,
+        "isolated_target": 1412,
+        "rep": 1,
+        "seed": 1099199658438302193,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.24960169941582577,
+        "edges": 1413,
+        "intervention": "I6_25",
+        "isolated_source": 470,
+        "isolated_target": 470,
+        "rep": 2,
+        "seed": 262131095175441639,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.4997344662772172,
+        "edges": 942,
+        "intervention": "I6_50",
+        "isolated_source": 941,
+        "isolated_target": 941,
+        "rep": 2,
+        "seed": 262131095175441639,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.7498672331386086,
+        "edges": 471,
+        "intervention": "I6_75",
+        "isolated_source": 1412,
+        "isolated_target": 1412,
+        "rep": 2,
+        "seed": 262131095175441639,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.24960169941582577,
+        "edges": 1413,
+        "intervention": "I6_25",
+        "isolated_source": 470,
+        "isolated_target": 470,
+        "rep": 3,
+        "seed": 900272305264595456,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.4997344662772172,
+        "edges": 942,
+        "intervention": "I6_50",
+        "isolated_source": 941,
+        "isolated_target": 941,
+        "rep": 3,
+        "seed": 900272305264595456,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.7498672331386086,
+        "edges": 471,
+        "intervention": "I6_75",
+        "isolated_source": 1412,
+        "isolated_target": 1412,
+        "rep": 3,
+        "seed": 900272305264595456,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.24960169941582577,
+        "edges": 1413,
+        "intervention": "I6_25",
+        "isolated_source": 470,
+        "isolated_target": 470,
+        "rep": 4,
+        "seed": 1138880346579927789,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.4997344662772172,
+        "edges": 942,
+        "intervention": "I6_50",
+        "isolated_source": 941,
+        "isolated_target": 941,
+        "rep": 4,
+        "seed": 1138880346579927789,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": false,
+        "edge_fraction_changed": 0.7498672331386086,
+        "edges": 471,
+        "intervention": "I6_75",
+        "isolated_source": 1412,
+        "isolated_target": 1412,
+        "rep": 4,
+        "seed": 1138880346579927789,
+        "strength_preserved": false,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      },
+      {
+        "degree_preserved": true,
+        "edge_fraction_changed": 0.0,
+        "edges": 1883,
+        "intervention": "I2_UNIT_WEIGHT_IDENTITY",
+        "rep": 0,
+        "strength_preserved": true,
+        "task": "outer2_eval_Kusaal_local_to_en"
+      }
+    ],
+    "seconds": 65.11792960000457,
+    "sha256": "c99de104ed96e81bca7e86e249be62b6199fc5fb60dc2b3856c9facc630e723f"
+  },
+  "payload_sha256": "4cbea9ca9bc67d67e9457243ebc007c9a6b7b84394e784eead3b308cf48252cb",
+  "signature": {
+    "bootstrap": 2000,
+    "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+    "deletions": 5,
+    "grids": {
+      "N1": [
+        0.0,
+        0.003,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ],
+      "N2": [
+        0.0,
+        0.003,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ],
+      "N3": [
+        0.0,
+        0.0003,
+        0.001,
+        0.002,
+        0.003,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ],
+      "N4": [
+        0.0,
+        0.0003,
+        0.001,
+        0.002,
+        0.003,
+        0.01,
+        0.03,
+        0.06,
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ]
+    },
+    "nulls": 20,
+    "prior_sha256": "edcf8239440890527e5a3b4c7b7231faee3a8173f75349fbd5a14681acd62acb",
+    "probe_gamma": 0.01,
+    "scope": "DEVELOPMENT_BATCH_A_NOT_CONFIRMATORY",
+    "script_sha256": "6de1cc430051800e6f65d4b8046bc5252ec2e0da1fba4d6892a49415844f3f1d",
+    "shortlist": 6,
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1"
+    }
+  }
+}

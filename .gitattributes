@@ -1,2 +1,5 @@
 * -text
 Paper_1/**/*.zip filter=lfs diff=lfs merge=lfs -text
+Paper_2/**/*.zip filter=lfs diff=lfs merge=lfs -text
+Paper_2/working_evidence/outputs/P2_REV_BATCH_A/query_ranks.csv filter=lfs diff=lfs merge=lfs -text
+Paper_2/working_evidence/outputs/P2_REV_BATCH_B/query_ranks.csv filter=lfs diff=lfs merge=lfs -text
