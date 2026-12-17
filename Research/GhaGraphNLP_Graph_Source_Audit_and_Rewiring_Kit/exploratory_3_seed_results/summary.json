@@ -1,0 +1,39 @@
+{
+  "protocol": "EXPLORATORY_REWIRING_EXTENSION",
+  "training_pairs": 18561,
+  "validation_queries_per_seed": 4155,
+  "independent_rewiring_seeds": [
+    20261201,
+    20261202,
+    20261203
+  ],
+  "original_macro_success_at_1": 0.015741946953890404,
+  "original_macro_mrr": 0.04140606090068477,
+  "rewired_success_at_1_mean": 0.0027919973393730918,
+  "rewired_success_at_1_sd": 0.00018964072504425386,
+  "rewired_success_at_1_min": 0.0025822394462363127,
+  "rewired_success_at_1_max": 0.002951326486082757,
+  "rewired_success_at_1_quantiles_025_975": [
+    0.0025952487782145072,
+    0.0029458814660686295
+  ],
+  "rewired_mrr_mean": 0.017465793700452203,
+  "rewired_mrr_sd": 0.00038498286902516484,
+  "observed_minus_rewired_mean_pp": 1.2949949614517313,
+  "elapsed_seconds": 13.37,
+  "source_sha256": {
+    "train.csv": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "queries.csv": "4008e0c391c4c11ca77faf5dc6dbce425ab6ae7cacc9e50a4d85fb70063a8903",
+    "candidates.csv": "44d78bd9ab370f69fcb7c1e0cf7662d730a0691e23fea77a0bf420a2ba5f19b6",
+    "observed_qrels.csv": "1f824ec2e09da1f65f460b6922ccb7c7c16568b2ef721c36f0893eb7b3ecbdec",
+    "graph_utility.py": "dfa58dc940148f105c56542b79e4d64f8fa9bada665d85682982eddf54f14d05",
+    "paired_analysis.py": "056194dca2b2ce7ab4189b959b8b6c7728c5a6e28ee8aeaab1af9e60caac4c9d",
+    "resource_monitor.py": "13c0c5bcc0dddefdb236c567cf6c7a3bd08fef8a294edfdaba83820e25eb7897"
+  },
+  "limitations": [
+    "Randomization distribution is across graph constructions, not a confidence interval for population retrieval quality.",
+    "No protected final test evaluation.",
+    "Not a trained GNN, and degree-preserving swaps only alter translation edges.",
+    "No claims about full Markov-chain mixing or independent linguistic validity."
+  ]
+}
