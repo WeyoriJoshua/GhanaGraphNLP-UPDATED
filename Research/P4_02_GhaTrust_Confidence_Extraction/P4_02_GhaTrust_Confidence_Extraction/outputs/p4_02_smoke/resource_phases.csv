@@ -1,0 +1,8 @@
+phase,seconds,rss_start_mib,rss_end_mib,outer_fold
+load_encoder,0.0,164.92,164.92,
+inner_fold_tuning,1.004,164.94,161.62,0.0
+outer_evaluation,0.673,161.62,164.16,0.0
+inner_fold_tuning,0.895,164.21,164.36,1.0
+outer_evaluation,0.679,164.36,165.94,1.0
+inner_fold_tuning,0.87,165.94,165.96,2.0
+outer_evaluation,0.594,165.96,169.1,2.0

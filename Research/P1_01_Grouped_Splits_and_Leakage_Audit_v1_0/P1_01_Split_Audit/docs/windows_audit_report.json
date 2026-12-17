@@ -1,0 +1,70 @@
+{
+  "protocol": "P1_00_v1.2",
+  "created_utc": "2026-11-02T11:16:44.614123+00:00",
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "config_sha256": "4c6278c7d4ceaec7f58add70ec8b9c785958e0081e637dcb0824de027589c333",
+  "code_sha256": "8031c518af5ea79f41146be11e8579b931f7683329b3b70f6b3848ed4a56e0d3",
+  "raw_rows": 22964,
+  "quarantined": 58,
+  "complete_before_duplicate_merge": 22906,
+  "derived_unique_pairs": 22882,
+  "merged_duplicate_excess": 24,
+  "cleaning_changes": 1135,
+  "extra_field_records": 333,
+  "ambiguity_groups": 49,
+  "overlap_components": 12302,
+  "largest_component_pairs": 10,
+  "per_language": [
+    {
+      "language": "Ewe",
+      "raw": 3488,
+      "quarantined": 27,
+      "complete_before_merging": 3461,
+      "unique_derived_pairs": 3460
+    },
+    {
+      "language": "Fante",
+      "raw": 3500,
+      "quarantined": 7,
+      "complete_before_merging": 3493,
+      "unique_derived_pairs": 3491
+    },
+    {
+      "language": "Ga",
+      "raw": 8155,
+      "quarantined": 19,
+      "complete_before_merging": 8136,
+      "unique_derived_pairs": 8130
+    },
+    {
+      "language": "Kusaal",
+      "raw": 3499,
+      "quarantined": 5,
+      "complete_before_merging": 3494,
+      "unique_derived_pairs": 3492
+    },
+    {
+      "language": "Twi",
+      "raw": 4322,
+      "quarantined": 0,
+      "complete_before_merging": 4322,
+      "unique_derived_pairs": 4309
+    }
+  ],
+  "fatal_technical_issues": [],
+  "validation_basis": "publisher_reported_human_translation_and_annotation",
+  "independent_linguistic_review": "not_performed",
+  "technical_status": "PASS_WITH_DOCUMENTED_EXCLUSIONS",
+  "benchmark_release_status": "BLOCKED",
+  "training_authorized": false,
+  "remaining": [
+    "Dataset licence identifier and permissions unresolved; do not infer paper licence applies to data.",
+    "Publisher paper reports 41,513 pairs; uploaded snapshot has 22,964; equivalence not established.",
+    "Download date/repository revision and file provenance binding pending.",
+    "Alternative fields preserved, not evaluated as accepted translations.",
+    "Observed multi-positive links and identical-text pairs need benchmark policy review.",
+    "Expert review remains a later blueprint requirement before release, not certified here.",
+    "Splits, prior test exposure and graph information boundaries require separate validation."
+  ]
+}

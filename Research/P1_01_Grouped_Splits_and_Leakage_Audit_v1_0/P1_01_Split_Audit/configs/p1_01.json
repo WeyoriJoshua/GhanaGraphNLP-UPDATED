@@ -1,0 +1,14 @@
+{
+  "protocol": "P1_01_v1.0",
+  "input_run": "inputs/p1_00",
+  "seed": 20261102,
+  "ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test_candidate": 0.1
+  },
+  "ratio_tolerance": 0.03,
+  "historical_exposure_status": "unresolved_previously_used_corpus",
+  "partition_status": "PROVISIONAL",
+  "near_duplicate_policy": "punctuation_fold_exact_screen_not_semantic_certification"
+}
