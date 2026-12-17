@@ -1,0 +1,4 @@
+control,seed,source,run_dir,status,return_code,wall_seconds
+original,42,fresh,/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/original_seed42,COMPLETED_GUARDED_DEVELOPMENT,0,4.758807675000071
+rewired,42,fresh,/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/rewired_seed42,COMPLETED_GUARDED_DEVELOPMENT,0,5.073117703999969
+no_edges,42,fresh,/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/no_edges_seed42,COMPLETED_GUARDED_DEVELOPMENT,0,4.97827225900005

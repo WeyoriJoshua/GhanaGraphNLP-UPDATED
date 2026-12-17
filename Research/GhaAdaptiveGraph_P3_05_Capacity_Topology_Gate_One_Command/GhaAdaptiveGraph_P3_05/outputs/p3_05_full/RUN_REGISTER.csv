@@ -1,0 +1,17 @@
+name,control,replicate,seed,path,run_config_hash,status,error,traceback
+original_seed20261113,original,0,20261113,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\original_seed20261113,6e2ad115bb5cba2ba5c57ad5d18479bc7d9778523bf9e4c79d8bc33438c12c4e,COMPLETE,,
+original_seed20261114,original,0,20261114,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\original_seed20261114,1799c282b8df2ea8d53c48771abd131898c5b314bead12084d7b48f05dbb9fd8,COMPLETE,,
+original_seed20261115,original,0,20261115,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\original_seed20261115,6862a382b420ab58d9c85702e2f3fb5d1b839480d97e121978dfd35746e3d956,COMPLETE,,
+typed_rewired_rep0_seed20261113,typed_rewired,0,20261113,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\typed_rewired_rep0_seed20261113,a385e811a1e89dcb7a24bcf035bc766ab68598e815253d11bf4526aff95e8513,COMPLETE,,
+typed_rewired_rep0_seed20261114,typed_rewired,0,20261114,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\typed_rewired_rep0_seed20261114,9ac080dc7ed88d85134d161ad210f41040c9bc323b8365bdd998ea35a6099141,COMPLETE,,
+typed_rewired_rep0_seed20261115,typed_rewired,0,20261115,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\typed_rewired_rep0_seed20261115,35debbc44bfd686eb8d975fb8e720221122e1db86075c058ee2d1782cc7f8f83,COMPLETE,,
+typed_rewired_rep1_seed20261113,typed_rewired,1,20261113,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\typed_rewired_rep1_seed20261113,44617843d45d5684b09cfe7fa3d982842a75332cd9bc49b5b3ec509198a49449,COMPLETE,,
+typed_rewired_rep1_seed20261114,typed_rewired,1,20261114,C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\outputs\p3_05_full\typed_rewired_rep1_seed20261114,0a59fa3a405d5c9002d0d9f03daaf26111984401af2addeb5a1f50e524b2f2b9,INCOMPLETE,Gate learned reloaded inference mismatch 1 query hits,"Traceback (most recent call last):
+  File ""C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\scripts\run_p3_05.py"", line 504, in main
+    stats,integ=run_fold(df_global,idx,fold,frun,args,enc,control,seed,rep)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Admin\OneDrive\Desktop\PhD\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\GhaAdaptiveGraph_P3_05\scripts\run_p3_05.py"", line 277, in run_fold
+    if mismatches:raise RuntimeError(f'Gate learned reloaded inference mismatch {mismatches} query hits')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Gate learned reloaded inference mismatch 1 query hits
+"

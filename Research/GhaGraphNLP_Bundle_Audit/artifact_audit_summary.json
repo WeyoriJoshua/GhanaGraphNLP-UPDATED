@@ -1,0 +1,19 @@
+{
+  "bundle_entries": 291,
+  "hash_verification": {
+    "P1_03": 62,
+    "P1_07": 82,
+    "P1_08": 115
+  },
+  "earlier_split": {
+    "test_candidate": 2248,
+    "train": 18542,
+    "validation": 2092
+  },
+  "final_run_queries": 4155,
+  "overlap_query_ids": 4123,
+  "earlier_queries": 4183,
+  "p1_09_stored_tables_agree": true,
+  "status": "PARTIAL_VERIFICATION_FINAL_SPLIT_MISSING",
+  "p1_09_max_abs_numeric_difference": 1.1102230246251565e-16
+}

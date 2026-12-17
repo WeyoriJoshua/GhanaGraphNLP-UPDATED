@@ -1,0 +1,17 @@
+comparison,method,mean_delta_pp,sd_across_seeds_pp,n_seeds
+original minus no_edges,char_tfidf,0.0,0.0,3
+original minus no_edges,e5,0.0,0.0,3
+original minus no_edges,e5_char_fusion_fixed,0.0,0.0,3
+original minus no_edges,gated_rgcn,0.018035232793503195,0.01562332510386984,3
+original minus no_edges,ibm1_em20,0.0,0.0,3
+original minus no_edges,rgcn,0.06047249768857744,0.01591920679833823,3
+original minus no_edges,sage,0.04698703851342659,0.0034779641920664535,3
+original minus no_edges,text,-0.001306085156352405,0.009766907636203484,3
+original minus rewired,char_tfidf,0.0,0.0,3
+original minus rewired,e5,0.0,0.0,3
+original minus rewired,e5_char_fusion_fixed,0.0,0.0,3
+original minus rewired,gated_rgcn,-0.01601640293327794,0.03996977079100871,3
+original minus rewired,ibm1_em20,0.0,0.0,3
+original minus rewired,rgcn,0.030511074531289057,0.039915351369579626,3
+original minus rewired,sage,0.004135072394413336,0.021889308450270324,3
+original minus rewired,text,-0.008697872652846453,0.008450633241871402,3

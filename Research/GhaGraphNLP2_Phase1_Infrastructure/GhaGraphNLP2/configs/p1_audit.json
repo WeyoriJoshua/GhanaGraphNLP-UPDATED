@@ -1,0 +1,133 @@
+{
+  "project": "GhaGraphNLP 2.0",
+  "protocol_version": "P1_00_v1",
+  "required_documents": [
+    {
+      "role": "master_blueprint",
+      "path": "",
+      "sha256": ""
+    },
+    {
+      "role": "project_instructions",
+      "path": "",
+      "sha256": ""
+    }
+  ],
+  "sources": [
+    {
+      "language": "Ewe",
+      "path": "data/raw/en_ewe.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "",
+      "target_column": "",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Fante",
+      "path": "data/raw/en_fante.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "",
+      "target_column": "",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Ga",
+      "path": "data/raw/en_ga.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "",
+      "target_column": "",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Kusaal",
+      "path": "data/raw/en_kusaal.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "",
+      "target_column": "",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Twi",
+      "path": "data/raw/en_twi.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "",
+      "target_column": "",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    }
+  ]
+}

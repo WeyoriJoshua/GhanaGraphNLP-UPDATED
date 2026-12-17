@@ -1,0 +1,17 @@
+{
+  "status": "FAILED_OR_INTERRUPTED",
+  "completed": 7,
+  "requested": 15,
+  "last_failure": {
+    "name": "typed_rewired_rep1_seed20261114",
+    "control": "typed_rewired",
+    "replicate": 1,
+    "seed": 20261114,
+    "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\\GhaAdaptiveGraph_P3_05\\outputs\\p3_05_full\\typed_rewired_rep1_seed20261114",
+    "run_config_hash": "0a59fa3a405d5c9002d0d9f03daaf26111984401af2addeb5a1f50e524b2f2b9",
+    "status": "INCOMPLETE",
+    "error": "Gate learned reloaded inference mismatch 1 query hits",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\\GhaAdaptiveGraph_P3_05\\scripts\\run_p3_05.py\", line 504, in main\n    stats,integ=run_fold(df_global,idx,fold,frun,args,enc,control,seed,rep)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_05_Capacity_Topology_Gate_One_Command\\GhaAdaptiveGraph_P3_05\\scripts\\run_p3_05.py\", line 277, in run_fold\n    if mismatches:raise RuntimeError(f'Gate learned reloaded inference mismatch {mismatches} query hits')\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Gate learned reloaded inference mismatch 1 query hits\n"
+  },
+  "resume_instructions": "Rerun identical command; do not delete completed folds."
+}

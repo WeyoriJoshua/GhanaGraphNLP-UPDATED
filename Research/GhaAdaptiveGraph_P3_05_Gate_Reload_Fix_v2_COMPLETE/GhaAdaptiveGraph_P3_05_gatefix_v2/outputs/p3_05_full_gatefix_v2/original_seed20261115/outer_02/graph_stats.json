@@ -1,0 +1,19 @@
+{
+  "control": "original",
+  "seed": 8118,
+  "fold": 2,
+  "replicate": 0,
+  "original_edges": 453540,
+  "swap_fraction_requested": 1.0,
+  "actual_edges": 453540,
+  "edge_counts_after": {
+    "0": 95694,
+    "1": 131448,
+    "2": 113199,
+    "3": 113199
+  },
+  "binary_typed_degree_preserved": false,
+  "crosslingual_edges_present": true,
+  "train_pairs": 12374,
+  "eval_pairs": 6187
+}

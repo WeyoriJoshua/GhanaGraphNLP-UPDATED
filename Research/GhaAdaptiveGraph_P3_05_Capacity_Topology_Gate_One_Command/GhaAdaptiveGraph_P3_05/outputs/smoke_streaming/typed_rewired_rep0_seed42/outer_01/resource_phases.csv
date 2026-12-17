@@ -1,0 +1,6 @@
+method,train_seconds,rss_bytes_at_train_end,cuda_peak_allocator_bytes,device,fold
+capacity_mlp,0.007894016999671294,396013568,,cpu,1
+sage,0.006325600999844028,396013568,,cpu,1
+rgcn,0.006347184000333073,396013568,,cpu,1
+gated_rgcn,0.008375867999802722,396013568,,cpu,1
+fixedhalf_rgcn,0.008983079000245198,396013568,,cpu,1

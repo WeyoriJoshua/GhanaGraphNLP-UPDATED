@@ -1,0 +1,11 @@
+language,fold,stage,replicate,requested_swaps,completed_swaps,edge_fraction_changed,binary_degree_preserved,global_weight_multiset_preserved,weighted_degree_preserved
+Ewe,1,outer_fit,0,2006,2006,0.8589232303090728,True,True,False
+Ewe,1,outer_fit,1,2006,2006,0.8668993020937188,True,True,False
+Fante,1,outer_fit,0,1924,1924,0.8570686070686071,True,True,False
+Fante,1,outer_fit,1,1924,1924,0.8596673596673596,True,True,False
+Ga,1,outer_fit,0,3006,3006,0.8579507651363939,True,True,False
+Ga,1,outer_fit,1,3006,3006,0.8639387890884898,True,True,False
+Kusaal,1,outer_fit,0,1857,1857,0.8546042003231018,True,True,False
+Kusaal,1,outer_fit,1,1857,1857,0.8669897684437264,True,True,False
+Twi,1,outer_fit,0,2319,2319,0.8641655886157826,True,True,False
+Twi,1,outer_fit,1,2319,2319,0.8546787408365675,True,True,False

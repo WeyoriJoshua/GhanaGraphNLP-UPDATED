@@ -1,0 +1,6 @@
+method,parameters,gate_trainable,trained_seed,fold
+capacity_mlp,11025,0,139,1
+sage,10257,0,140,1
+rgcn,11025,0,141,1
+gated_rgcn,11044,1,142,1
+fixedhalf_rgcn,11025,0,143,1

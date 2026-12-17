@@ -1,0 +1,23 @@
+{
+  "title": "GhaAdaptiveGraph P3_05 Gate Reload Fix v2",
+  "created": "2026-11-16",
+  "prior_runner_sha256": "8c681316dc2b7de895417d6cc1a5120ff68f4635664a289193f01ac75e79726f",
+  "new_runner_sha256": "a87948a7b8b4f84772bddb7701a77276b42ef035f1385363eca5f3f516ddacc9",
+  "file_hashes": {
+    "README.md": "97ca021d87898785ab4ec848ad16221fd3230a5cbc9f86d33af50d45a8d52e8a",
+    "RESEARCH_PROTOCOL.md": "ac6e0d441cf1655c70b246c3a6744a84969aae4000a7392f36a45910d23c4bc9",
+    "QA_REPORT.md": "fb2cb9ad0b4ea8461c8212ee3edddbe1b78d25b98765e5b1af4c06a95c2a7178",
+    "QA_GATEFIX.md": "3b0a6681eea1a86c3867fd05d64f0e4f160f2bcbe644771e2464cc95deb38466",
+    "RUN_FULL.ps1": "de7170c1a1fa12bb18d0c2c7b3aa74e1d78c4d8580c88aa00f271ba629c8e2a1",
+    "RUN_FULL_GATEFIX_V2.ps1": "de7170c1a1fa12bb18d0c2c7b3aa74e1d78c4d8580c88aa00f271ba629c8e2a1",
+    "RUN_SMOKE.ps1": "ee8960010ba75f71be07da258903413ad9ea80b5370885beec8da75121456c59",
+    "requirements.txt": "1ed65d3899c62666b59ca51c6062618a9424dbb92fd873a9b54ba07ad5959422",
+    "scripts/run_p3_05.py": "a87948a7b8b4f84772bddb7701a77276b42ef035f1385363eca5f3f516ddacc9",
+    "scripts/p3_05_models.py": "dbbd8c1f297490d7e4b89b8aec64177ac5b79772278ea85bcb10eb8b92acf0d9",
+    "scripts/p3_04_reference.py": "d97992309b77bcb4f1bca6965621c989d5cc5bfc4e8cd954c74c193d71208f0c",
+    "scripts/REFERENCE_SOURCE_NOTICE.txt": "b4dabb556afd03d086e73ba98d8421b96adb65504ffdb77ee7ca5289e77b0241",
+    "tests/test_gate_reload_v2.py": "2752c85da5bcc0e239e778ad6a7490f86ab25550e4d09442397efb02a599fc28",
+    "tests/test_invariants.py": "41c6029d792b2f5133836a2a787749e093e64756d1cb6e24f72bb95de1cb1277",
+    "inputs/train.csv": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "file": "Paper1_FINAL_CLEAN_Publication_Pipeline.ipynb",
+    "cells": 42,
+    "code_lines": 7063,
+    "install_commands": 0,
+    "destructive_output_flag": true,
+    "schema_repair_logic": true,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  },
+  {
+    "file": "Paper1_FINAL_Publication_Ready_Pipeline.ipynb",
+    "cells": 37,
+    "code_lines": 5154,
+    "install_commands": 0,
+    "destructive_output_flag": false,
+    "schema_repair_logic": false,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  },
+  {
+    "file": "Paper1_FINAL_Publication_Ready_Pipeline_COLUMN_FIX.ipynb",
+    "cells": 37,
+    "code_lines": 5950,
+    "install_commands": 0,
+    "destructive_output_flag": false,
+    "schema_repair_logic": false,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  },
+  {
+    "file": "Paper1_FINAL_Publication_Ready_Pipeline_TARGET_LANGUAGE_REPAIR.ipynb",
+    "cells": 37,
+    "code_lines": 6204,
+    "install_commands": 0,
+    "destructive_output_flag": false,
+    "schema_repair_logic": false,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  },
+  {
+    "file": "Paper1_Relational_Linguistic_Knowledge_Publication.ipynb",
+    "cells": 34,
+    "code_lines": 3187,
+    "install_commands": 0,
+    "destructive_output_flag": false,
+    "schema_repair_logic": false,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  },
+  {
+    "file": "Representing_Relational_Linguistic_Knowledge_for_Ghanaian_Languages_A_Graph_Structured_Resource_and_Baseline_Evaluation.ipynb",
+    "cells": 71,
+    "code_lines": 1859,
+    "install_commands": 5,
+    "destructive_output_flag": false,
+    "schema_repair_logic": false,
+    "note": "Static inspection only; historical outputs are not independently verified evidence."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "config_hash": "85ff2250b4107727c7b7022b8fe558467d91600c6372b91230c7d06c853a66e0",
+  "fold": 1,
+  "methods": [
+    "e5",
+    "text",
+    "sage",
+    "rgcn",
+    "gated_rgcn"
+  ],
+  "elapsed_seconds": 1173.9742996692657,
+  "original_config_hash": "226db4320099793dde5e6480fc06a50065b827e7d95a28d83f2329d362fca3aa",
+  "provenance": "Imported completed fold after matching the legacy config and passing operator equivalence"
+}

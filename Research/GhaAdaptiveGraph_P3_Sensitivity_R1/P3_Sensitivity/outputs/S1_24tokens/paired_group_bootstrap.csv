@@ -1,0 +1,10 @@
+method_a,method_b,delta_pp,ci95_low_pp,ci95_high_pp,n_queries,n_groups,resamples,scope
+e5_plus_direct,e5_plus_graph3,4.196740991472734,3.9031631094162638,4.476876811478226,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_direct,frozen_e5,10.663145059403952,10.18145718053925,11.098712227187358,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_graph3,frozen_e5,6.466404067931221,6.060581496866561,6.834269602572573,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_graph3,e5_plus_rewired_0,5.901810186058971,5.519357604342266,6.269077722446502,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_graph3,e5_plus_rewired_1,6.049663192926569,5.653752214544383,6.445661654187293,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_graph3,e5_plus_rewired_0_matched_graphbeta,6.918926540722168,6.528628873666698,7.303242666783225,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_graph3,e5_plus_rewired_1_matched_graphbeta,7.274917017201419,6.851544909216983,7.643728022816794,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_direct,e5_plus_graph3_matched_directbeta,4.114340546324787,3.8478756109004575,4.397746388801363,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold
+e5_plus_direct_fixed01,e5_plus_graph3_fixed01,3.2584749904405372,3.031345660998575,3.5104188417571853,36218,9745,600,development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold

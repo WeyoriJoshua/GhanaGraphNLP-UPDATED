@@ -1,0 +1,33 @@
+{
+  "config_hash": "48f703c7adb9845820998cbd3e723cc99a74f72ae6a33d6cc978025ba761948b",
+  "parameters": {
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "seeds": "20261113,20261114,20261115",
+    "controls": "original,typed_rewired,cross_removed,no_edges",
+    "rewire_replicates": 2,
+    "rewire_seed": 8118,
+    "swap_fraction": 1.0,
+    "outer_folds": 3,
+    "inner_folds": 2,
+    "epochs": 6,
+    "train_max_batches": 16,
+    "batch_size": 128,
+    "max_vocab": 6000,
+    "max_tokens": 12,
+    "width": 64,
+    "lr": 0.0003,
+    "bootstrap": 300,
+    "models": "capacity_mlp,sage,rgcn,gated_rgcn,fixedhalf_rgcn",
+    "max_pairs_per_language": 0,
+    "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "effective_pairs": 18561,
+    "script_hashes": {
+      "run_p3_05.py": "8c681316dc2b7de895417d6cc1a5120ff68f4635664a289193f01ac75e79726f",
+      "p3_05_models.py": "dbbd8c1f297490d7e4b89b8aec64177ac5b79772278ea85bcb10eb8b92acf0d9",
+      "p3_04_reference.py": "d97992309b77bcb4f1bca6965621c989d5cc5bfc4e8cd954c74c193d71208f0c"
+    }
+  },
+  "device": "cuda",
+  "notes": "No previously trained P3_04 checkpoints reused under new architectures"
+}

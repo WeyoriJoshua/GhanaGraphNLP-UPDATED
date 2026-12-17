@@ -1,0 +1,11 @@
+{
+  "matching_query_hits": 12374,
+  "checkpoint_shared_graph_top1_mismatches": 0,
+  "checkpoint_shared_graph_max_embedding_error": 0.0,
+  "state_dict_exact_match": true,
+  "independent_graph_aggregation_max_abs_difference": 5.960464477539063e-08,
+  "independent_aggregation_top1_flips": 1,
+  "shared_graph_required_for_posthoc_comparison": true,
+  "same_ranker": "canonical_metrics",
+  "note": "CUDA graph scatter summation may vary; independent reaggregation drift is recorded, not hidden."
+}

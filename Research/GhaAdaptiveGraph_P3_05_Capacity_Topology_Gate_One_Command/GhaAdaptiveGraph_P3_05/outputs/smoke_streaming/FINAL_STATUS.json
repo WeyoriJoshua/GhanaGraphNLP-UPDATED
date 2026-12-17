@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P3_05",
+  "requested_configurations": 4,
+  "complete_configurations": 4,
+  "outer_folds_per_config": 2,
+  "per_config_method_records": 36,
+  "paired_contrasts": 21,
+  "elapsed_seconds": 3.011891497999841,
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "config_hash": "7bdfd9059cf8d0e0d87a1247181bd0d5278d1d26ec48b7c289f7e932318c07da",
+  "backend": "hash",
+  "smoke_test_only": true,
+  "limitations": [
+    "Development-only: no protected test",
+    "Three seeds do not create independent datasets",
+    "Graph is training-derived token co-occurrence, not verified alignment",
+    "No independent language-expert judgments",
+    "Rewiring preserves binary typed directed degrees and reciprocal relationships, not weighted frequency counts",
+    "CapacityMLP matches R-GCN tensor shapes but not every gradient distribution or inductive bias",
+    "Fixed-half and learned gate have a small active parameter-budget difference",
+    "Group bootstrap is conditional on trained seeds and corpus; no model-selection nested CV",
+    "Gating posthoc overrides are diagnostic only; fixedhalf architecture is separately retrained"
+  ]
+}

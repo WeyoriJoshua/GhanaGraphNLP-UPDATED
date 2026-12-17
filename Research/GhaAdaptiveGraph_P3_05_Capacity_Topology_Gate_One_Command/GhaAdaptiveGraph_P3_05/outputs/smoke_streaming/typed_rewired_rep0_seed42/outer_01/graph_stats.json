@@ -1,0 +1,30 @@
+{
+  "control": "typed_rewired",
+  "seed": 8118,
+  "fold": 1,
+  "replicate": 0,
+  "original_edges": 996,
+  "swap_fraction_requested": 1.0,
+  "swaps_completed": {
+    "0": 157,
+    "1": 55,
+    "2+3": 286
+  },
+  "swaps_requested": {
+    "0": 157,
+    "1": 55,
+    "2+3": 286
+  },
+  "fraction_edges_changed": 0.642570281124498,
+  "actual_edges": 996,
+  "edge_counts_after": {
+    "0": 314,
+    "1": 110,
+    "2": 286,
+    "3": 286
+  },
+  "binary_typed_degree_preserved": true,
+  "crosslingual_edges_present": true,
+  "train_pairs": 30,
+  "eval_pairs": 30
+}

@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE",
+  "config_hash": "1349809f09d617f081e12ce3a2658ebfe50d8f4363dcd96011ec01f00c15ea4d",
+  "elapsed_seconds": 1.1182972020001216,
+  "checkpoint_sha256": {
+    "capacity_mlp": "3099f78b4dd0d09a5b6c71214062f4a2adec47c8eee3a04f6650edb6554496c7",
+    "sage": "fc8e62a5fa834512fbb0a353897a4418bffef3c5dc91494422afefb954e1d81c",
+    "rgcn": "20c1df3833048c1914d0c94d0bd5532b9104087cd23a449b68bf73184ad4e4f0",
+    "gated_rgcn": "7c2b2ed87dda8a0ac70525d65a358ab4c7b944db127648ad5cfadf2ef5053494",
+    "fixedhalf_rgcn": "bf367ff1386ba8c7650502fbb455a8433b023108705a6e3789d21cfd3aa2315b"
+  },
+  "graph_stats": {
+    "control": "original",
+    "seed": 8118,
+    "fold": 0,
+    "replicate": 0,
+    "original_edges": 974,
+    "swap_fraction_requested": 1.0,
+    "actual_edges": 974,
+    "edge_counts_after": {
+      "0": 314,
+      "1": 134,
+      "2": 263,
+      "3": 263
+    },
+    "binary_typed_degree_preserved": false,
+    "crosslingual_edges_present": true,
+    "train_pairs": 30,
+    "eval_pairs": 30
+  },
+  "evaluation": {
+    "n_methods": 9,
+    "n_query_records": 540,
+    "n_directional_queries": 60,
+    "n_unique_pairs": 30,
+    "n_overlap_groups": 15
+  }
+}

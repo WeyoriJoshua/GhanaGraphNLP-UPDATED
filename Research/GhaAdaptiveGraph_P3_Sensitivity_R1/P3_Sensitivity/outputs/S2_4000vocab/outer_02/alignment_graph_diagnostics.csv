@@ -1,0 +1,6 @@
+fit_pairs_used,english_vocab,target_vocab,candidate_links,retained_links,english_covered_nodes,target_covered_nodes,edge_score_is_calibrated_probability,alignment_definition,language,fold,stage,fit_pairs,outer_eval_pairs,review_pairs
+1781,1889,1704,2046,1970,1067,1022,False,"symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",Ewe,2,outer_fit,1781,921,30
+1832,1942,1645,2020,1914,1051,945,False,"symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",Fante,2,outer_fit,1832,921,30
+4349,3562,2862,3451,3301,1771,1527,False,"symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",Ga,2,outer_fit,4349,2153,30
+1830,1919,1586,1955,1866,999,905,False,"symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",Kusaal,2,outer_fit,1830,913,30
+2280,2084,1934,2472,2333,1207,1118,False,"symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",Twi,2,outer_fit,2281,1128,30

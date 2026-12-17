@@ -1,0 +1,1 @@
+Five synthetic unit tests passed. All six notebook code cells executed sequentially in a shared Python namespace and produced BLOCKED with missing-input findings. A live Jupyter kernel execution was unavailable in this environment. No datasets or models were fabricated. Historical source hashes rechecked unchanged.

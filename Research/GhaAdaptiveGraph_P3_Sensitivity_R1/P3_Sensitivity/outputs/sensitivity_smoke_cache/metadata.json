@@ -1,0 +1,14 @@
+{
+  "config": {
+    "content_id": "9f46f8558413816f16687f9d6039345336ea6ee12837dafddc799cb470bd01a3",
+    "backend": "hash",
+    "model": "intfloat/multilingual-e5-base",
+    "hash_dim": 256,
+    "prefixes": [
+      "query: ",
+      "passage: "
+    ],
+    "cache_format": "p3_06_1"
+  },
+  "unique_texts": 743
+}

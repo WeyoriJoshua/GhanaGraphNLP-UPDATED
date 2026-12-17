@@ -1,0 +1,18 @@
+{
+  "config": {
+    "dataset_content_id": "86792f7f26ced3981a53ee96c00d8ff64674df1fb7cd2065666436092a84227c",
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "hash_dim": null,
+    "prefixes": [
+      "query: ",
+      "passage: "
+    ],
+    "cache_schema": "p3_05_v1_float32_normed"
+  },
+  "dimensions": 768,
+  "unique_texts": 28524,
+  "created_by": "GhaAdaptiveGraph P3_05",
+  "trained": false,
+  "note": "Frozen E5 encodings of unlabeled text; no retrieval fitting"
+}

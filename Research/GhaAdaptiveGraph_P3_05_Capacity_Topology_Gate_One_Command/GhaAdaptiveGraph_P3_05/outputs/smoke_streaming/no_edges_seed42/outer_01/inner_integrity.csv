@@ -1,0 +1,3 @@
+fold,inner_fold,train_count,validation_count,shared_groups
+1,0,15,15,0
+1,1,15,15,0

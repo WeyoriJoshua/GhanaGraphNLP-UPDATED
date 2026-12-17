@@ -1,0 +1,49 @@
+{
+  "config_hash": "0ce13f1ba9e532dea3e9c030b75fced7989d0087df8349cc171a26e1cba8e7a3",
+  "specification": {
+    "parameters": {
+      "backend": "e5",
+      "model": "intfloat/multilingual-e5-base",
+      "hash_dim": 256,
+      "max_tokens": 24,
+      "max_vocab": 2000,
+      "ibm_iters": 5,
+      "min_support": 2,
+      "min_link_score": 0.025,
+      "top_k": 6,
+      "diffusion_topk": 12,
+      "rewire_seed": 8118,
+      "inner_fraction": 0.2,
+      "inner_seed": 9307,
+      "beta_grid": "0,0.025,0.05,0.075,0.1,0.125,0.15,0.2,0.3",
+      "bootstrap": 600,
+      "bootstrap_seed": 20261118,
+      "smoke_pairs_per_lang": 0
+    },
+    "dataset_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "review_template_sha256": "e8c04a9983e11954617e0b3f03451eef55bb554c7b1ac05669a19abd570d211b",
+    "historic_baseline_sha256": {
+      "P3_05": {
+        "FINAL_STATUS.json": "cc4866d012987beb9d96aa17584bcf7e0722366b407392fbc7609b38598c6a2a",
+        "P3_05_CONFIG.json": "7535b0c1e5206b560405cc483e386b0018be7afa3660a5c8e286562a4721e9df",
+        "per_configuration_macro.csv": "d98919d6bf955b4e4a463aa5ad57244c0dd10c7bedb66f099dbc50e2c4c62871",
+        "seed_level_effects.csv": "6cdd47fa76e94e767e4df9e33546dad5075f54885a62a0c7c2b5af100f419821"
+      },
+      "P3_06": {
+        "FINAL_STATUS.json": "f49cf200ae74067ab3e85dd622b5773fe58717897fba26b9412fd4b969eceeb6",
+        "P3_06_CONFIG.json": "41720722c6446d77adc5d20e48e5d535032830065e673c0d0f74945cb5958a0e",
+        "macro_success1.csv": "dec759d92746949288c721010c41c373cc36236c38ec1facd74d475ff3d2e067",
+        "paired_group_bootstrap.csv": "f31b5db953d1d84d3a3810bef73671e85520a5db99f7be3cc86079fde0e89ea5"
+      }
+    },
+    "code_sha256": {
+      "run_p3_07.py": "7a9a26a0e3eac7cf31a77d03a863a5149e7622a3ac12ef0db3cf4908fa2b7f95",
+      "alignment_core.py": "c30a77957974f319858ebc2060d3c99f6cbb0ce09ecad9047f21639930ce60eb",
+      "evaluate_linguistic_review.py": "5cb777489c03975d6e1f900356ab106b35593898a51383dc2dd7a5f1ce3469bb"
+    },
+    "fixed_review_count": 150,
+    "excluded_group_member_count": 452,
+    "pooled_pairs": 18109,
+    "smoke_only": false
+  }
+}

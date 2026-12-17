@@ -1,0 +1,218 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P3_07_PENDING_HUMAN_REVIEW",
+  "completed_outer_folds": 3,
+  "expected_outer_folds": 3,
+  "software_smoke_only": false,
+  "pretrained_e5": true,
+  "encoder_source": "new_p3_07_cache",
+  "immutable_prior_baselines": true,
+  "historical_comparability": "Not directly comparable due to global review exclusion and inner fusion tuning",
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "config_hash": "0ce13f1ba9e532dea3e9c030b75fced7989d0087df8349cc171a26e1cba8e7a3",
+  "original_corpus_pairs": 18561,
+  "review_selected": 150,
+  "review_groups": 148,
+  "review_excluded_all_group_members": 452,
+  "pooled_outer_eval_pairs": 18109,
+  "n_eval_queries_per_method": 36218,
+  "methods": [
+    {
+      "method": "e5_plus_direct",
+      "success1": 0.5996647609699141,
+      "mrr": 0.6566380779682689,
+      "recall10": 0.7636810692240277
+    },
+    {
+      "method": "e5_plus_direct_fixed01",
+      "success1": 0.592178946699939,
+      "mrr": 0.6465461800503849,
+      "recall10": 0.7486374830904611
+    },
+    {
+      "method": "e5_plus_graph3_fixed01",
+      "success1": 0.5595941967955336,
+      "mrr": 0.616052061133046,
+      "recall10": 0.719934901461406
+    },
+    {
+      "method": "e5_plus_graph3_matched_directbeta",
+      "success1": 0.5585213555066662,
+      "mrr": 0.6174646065194735,
+      "recall10": 0.7257986999310742
+    },
+    {
+      "method": "e5_plus_graph3",
+      "success1": 0.5576973510551866,
+      "mrr": 0.6142119562474129,
+      "recall10": 0.7170825430964157
+    },
+    {
+      "method": "e5_plus_rewired_0",
+      "success1": 0.49867924919459694,
+      "mrr": 0.5501097342267787,
+      "recall10": 0.6427060780514063
+    },
+    {
+      "method": "e5_plus_rewired_1",
+      "success1": 0.497200719125921,
+      "mrr": 0.5483894949942545,
+      "recall10": 0.641989555085529
+    },
+    {
+      "method": "frozen_e5",
+      "success1": 0.4930333103758745,
+      "mrr": 0.5439279358569269,
+      "recall10": 0.6375186613156867
+    },
+    {
+      "method": "e5_plus_rewired_0_matched_graphbeta",
+      "success1": 0.488508085647965,
+      "mrr": 0.5429219083734287,
+      "recall10": 0.6407313287406597
+    },
+    {
+      "method": "e5_plus_rewired_1_matched_graphbeta",
+      "success1": 0.4849481808831725,
+      "mrr": 0.539044989925549,
+      "recall10": 0.6380853556269445
+    },
+    {
+      "method": "lexical_direct",
+      "success1": 0.31015240718267034,
+      "mrr": 0.391160756008266,
+      "recall10": 0.5445248386753956
+    },
+    {
+      "method": "lexical_graph3",
+      "success1": 0.19441467006383417,
+      "mrr": 0.26197769348132366,
+      "recall10": 0.3887710842179975
+    },
+    {
+      "method": "lexical_rewired_1",
+      "success1": 0.010583939326299184,
+      "mrr": 0.028282688895914364,
+      "recall10": 0.05168726570210841
+    },
+    {
+      "method": "lexical_rewired_0",
+      "success1": 0.01030677636002822,
+      "mrr": 0.028827717471657133,
+      "recall10": 0.05561795988997341
+    }
+  ],
+  "contrasts": [
+    {
+      "method_a": "e5_plus_direct",
+      "method_b": "e5_plus_graph3",
+      "delta_pp": 4.196740991472734,
+      "ci95_low_pp": 3.9031631094162638,
+      "ci95_high_pp": 4.476876811478226,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_direct",
+      "method_b": "frozen_e5",
+      "delta_pp": 10.663145059403952,
+      "ci95_low_pp": 10.18145718053925,
+      "ci95_high_pp": 11.098712227187358,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_graph3",
+      "method_b": "frozen_e5",
+      "delta_pp": 6.466404067931221,
+      "ci95_low_pp": 6.060581496866561,
+      "ci95_high_pp": 6.834269602572573,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_graph3",
+      "method_b": "e5_plus_rewired_0",
+      "delta_pp": 5.901810186058971,
+      "ci95_low_pp": 5.519357604342266,
+      "ci95_high_pp": 6.269077722446502,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_graph3",
+      "method_b": "e5_plus_rewired_1",
+      "delta_pp": 6.049663192926569,
+      "ci95_low_pp": 5.653752214544383,
+      "ci95_high_pp": 6.445661654187293,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_graph3",
+      "method_b": "e5_plus_rewired_0_matched_graphbeta",
+      "delta_pp": 6.918926540722168,
+      "ci95_low_pp": 6.528628873666698,
+      "ci95_high_pp": 7.303242666783225,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_graph3",
+      "method_b": "e5_plus_rewired_1_matched_graphbeta",
+      "delta_pp": 7.274917017201419,
+      "ci95_low_pp": 6.851544909216983,
+      "ci95_high_pp": 7.643728022816794,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_direct",
+      "method_b": "e5_plus_graph3_matched_directbeta",
+      "delta_pp": 4.114340546324787,
+      "ci95_low_pp": 3.8478756109004575,
+      "ci95_high_pp": 4.397746388801363,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    },
+    {
+      "method_a": "e5_plus_direct_fixed01",
+      "method_b": "e5_plus_graph3_fixed01",
+      "delta_pp": 3.2584749904405372,
+      "ci95_low_pp": 3.031345660998575,
+      "ci95_high_pp": 3.5104188417571853,
+      "n_queries": 36218,
+      "n_groups": 9745,
+      "resamples": 600,
+      "scope": "development-only: three nonoverlapping grouped folds of the same corpus; models differ by fold"
+    }
+  ],
+  "elapsed_seconds": 453.0619999999908,
+  "linguistic_validation_completed": false,
+  "protected_test_accessed": false,
+  "publication_ready": false,
+  "limitations": [
+    "Same development corpus under 3 group-disjoint folds; not independent external replications",
+    "Alignments are uncalibrated IBM1-style hypotheses, not independently verified word links",
+    "No trained GNN: graph treatment is deterministic sparse diffusion",
+    "Inner GroupShuffleSplit tunes fusion beta using only outer-training groups",
+    "Graph rewiring preserves binary degrees, not weighted degrees",
+    "Reviewer judgments and protected external test not yet supplied",
+    "Bootstrap conditional on the three computed fold models and corpus"
+  ]
+}

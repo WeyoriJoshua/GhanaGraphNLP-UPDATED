@@ -1,0 +1,17 @@
+{
+  "imported": [
+    {
+      "fold": 0,
+      "source": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\rewired_seed20261115\\outer_00",
+      "source_config_hash": "226db4320099793dde5e6480fc06a50065b827e7d95a28d83f2329d362fca3aa",
+      "source_completion_sha256": "47b7d7287467228b0009e0048853dde815f24e7c8cd9b966115cdb07aaf3d39a"
+    },
+    {
+      "fold": 1,
+      "source": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\rewired_seed20261115\\outer_01",
+      "source_config_hash": "226db4320099793dde5e6480fc06a50065b827e7d95a28d83f2329d362fca3aa",
+      "source_completion_sha256": "0a7a5274bdd156c77562debcf5173ea6d48688ac2713d3946f730e128c94be39"
+    }
+  ],
+  "note": "Source output unchanged. Source hash preserved; completion hashes updated by supported import hook to new runner signature."
+}

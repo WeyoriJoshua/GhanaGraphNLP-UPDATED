@@ -1,0 +1,13 @@
+control,seed,intervention,success1
+no_edges,42,gate_half,0.27732142857142855
+no_edges,42,gate_off,0.2664285714285714
+no_edges,42,gate_on,0.28732142857142856
+no_edges,42,learned,0.27732142857142855
+original,42,gate_half,0.27732142857142855
+original,42,gate_off,0.2664285714285714
+original,42,gate_on,0.28732142857142856
+original,42,learned,0.27732142857142855
+rewired,42,gate_half,0.27732142857142855
+rewired,42,gate_off,0.2664285714285714
+rewired,42,gate_on,0.28732142857142856
+rewired,42,learned,0.27732142857142855

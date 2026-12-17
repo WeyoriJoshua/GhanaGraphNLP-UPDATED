@@ -1,0 +1,6 @@
+method,epoch,train_loss,trained_examples,steps
+capacity_mlp,1,2.4187228679656982,12,1
+sage,1,2.4759817123413086,12,1
+rgcn,1,2.4329614639282227,12,1
+gated_rgcn,1,2.550692081451416,12,1
+fixedhalf_rgcn,1,2.258314609527588,12,1

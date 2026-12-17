@@ -1,0 +1,22 @@
+contrast,comparison,seed_mean_pp,seed_sd_pp,n_seeds
+gate_open_posthoc_vs_learned,gate_open_posthoc minus gated_rgcn,1.6666666666666667,,1
+gated_vs_capacity,gated_rgcn minus capacity_mlp,0.0,,1
+gated_vs_fixedhalf,gated_rgcn minus fixedhalf_rgcn,3.3333333333333335,,1
+gated_vs_rgcn,gated_rgcn minus rgcn,0.8333333333333334,,1
+original_vs_cross_removed,capacity_mlp original minus cross_removed,0.0,,1
+original_vs_cross_removed,fixedhalf_rgcn original minus cross_removed,0.0,,1
+original_vs_cross_removed,gated_rgcn original minus cross_removed,0.0,,1
+original_vs_cross_removed,rgcn original minus cross_removed,0.0,,1
+original_vs_cross_removed,sage original minus cross_removed,0.0,,1
+original_vs_no_edges,capacity_mlp original minus no_edges,0.0,,1
+original_vs_no_edges,fixedhalf_rgcn original minus no_edges,0.0,,1
+original_vs_no_edges,gated_rgcn original minus no_edges,0.0,,1
+original_vs_no_edges,rgcn original minus no_edges,0.0,,1
+original_vs_no_edges,sage original minus no_edges,0.0,,1
+original_vs_typed_rewired_rep0,capacity_mlp original minus typed_rewired_rep0,0.0,,1
+original_vs_typed_rewired_rep0,fixedhalf_rgcn original minus typed_rewired_rep0,0.0,,1
+original_vs_typed_rewired_rep0,gated_rgcn original minus typed_rewired_rep0,0.0,,1
+original_vs_typed_rewired_rep0,rgcn original minus typed_rewired_rep0,0.0,,1
+original_vs_typed_rewired_rep0,sage original minus typed_rewired_rep0,0.0,,1
+rgcn_vs_capacity,rgcn minus capacity_mlp,-0.8333333333333334,,1
+sage_vs_capacity,sage minus capacity_mlp,-1.6666666666666667,,1

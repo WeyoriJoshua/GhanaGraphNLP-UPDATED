@@ -1,0 +1,38 @@
+[
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Paper1_FINAL_CLEAN_Publication_Pipeline.ipynb",
+    "sha256": "e307f0fc87c782d917049d3b0c998e446d5a948f74e35c0c2a28fc4749294b6c",
+    "bytes": 1892236,
+    "cells": 42
+  },
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Paper1_FINAL_Publication_Ready_Pipeline.ipynb",
+    "sha256": "228c623bd5154c53dcd30810b3c3131bcfc0e673ed3cda9da8d7d054c10c8da7",
+    "bytes": 211457,
+    "cells": 37
+  },
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Paper1_FINAL_Publication_Ready_Pipeline_COLUMN_FIX.ipynb",
+    "sha256": "01fc090ab84bf9103094d26c88541297421dba2a6f3fc99169cc8735fa42bd29",
+    "bytes": 234683,
+    "cells": 37
+  },
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Paper1_FINAL_Publication_Ready_Pipeline_TARGET_LANGUAGE_REPAIR.ipynb",
+    "sha256": "beb641b8b209a269f25b58e9010c214431d70836e8924d45510cd8e90ed62a8f",
+    "bytes": 1684189,
+    "cells": 37
+  },
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Paper1_Relational_Linguistic_Knowledge_Publication.ipynb",
+    "sha256": "0abf1254d25a7245a7c6e9123e65297dfa13b98a47aee15b7e15dbfb8e5cf7e0",
+    "bytes": 1413239,
+    "cells": 34
+  },
+  {
+    "path": "historical_sources/GhaGraphNLP 2.0/Representing_Relational_Linguistic_Knowledge_for_Ghanaian_Languages_A_Graph_Structured_Resource_and_Baseline_Evaluation.ipynb",
+    "sha256": "c6400ee170473e310a6030d0aac26457860ceb15dacdab0e314be2e1a21224b6",
+    "bytes": 1115748,
+    "cells": 71
+  }
+]

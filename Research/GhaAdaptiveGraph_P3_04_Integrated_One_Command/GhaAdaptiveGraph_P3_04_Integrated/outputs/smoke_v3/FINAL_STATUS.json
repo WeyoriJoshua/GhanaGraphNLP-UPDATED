@@ -1,0 +1,48 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P3_04",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 42,
+      "source": "fresh",
+      "run_dir": "/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/original_seed42",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 4.758807675000071
+    },
+    {
+      "control": "rewired",
+      "seed": 42,
+      "source": "fresh",
+      "run_dir": "/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/rewired_seed42",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 5.073117703999969
+    },
+    {
+      "control": "no_edges",
+      "seed": 42,
+      "source": "fresh",
+      "run_dir": "/mnt/data/GhaAdaptiveGraph_P3_04_Integrated/outputs/smoke_v3/no_edges_seed42",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 4.97827225900005
+    }
+  ],
+  "requested_controls": [
+    "original",
+    "rewired",
+    "no_edges"
+  ],
+  "requested_seeds": [
+    42
+  ],
+  "elapsed_seconds": 19.52609981699993,
+  "notes": [
+    "Structural control results are development-stage",
+    "Node-transformation R-GCN mathematically matches original per-edge bmm (tested)",
+    "Reused checkpoints never modified",
+    "Gate ablations are post-hoc unless explicitly retrained",
+    "Protected test and linguistic judgments remain outstanding"
+  ]
+}

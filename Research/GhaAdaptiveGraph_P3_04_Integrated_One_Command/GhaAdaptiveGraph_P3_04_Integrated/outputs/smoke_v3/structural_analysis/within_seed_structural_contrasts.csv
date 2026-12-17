@@ -1,0 +1,15 @@
+seed,comparison,method,difference_pp,ci95_low_pp,ci95_high_pp,original_correct_control_wrong,control_correct_original_wrong,n_query_records,n_overlap_groups,bootstrap_replicates
+42,original minus rewired,char_tfidf,0.0,0.0,0.0,0,0,120,31,10
+42,original minus rewired,e5,0.0,0.0,0.0,0,0,120,31,10
+42,original minus rewired,e5_char_fusion_fixed,0.0,0.0,0.0,0,0,120,31,10
+42,original minus rewired,gated_rgcn,0.0,0.0,0.0,0,0,120,31,10
+42,original minus rewired,rgcn,-0.8333333333333334,-2.204365079365079,0.0,0,1,120,31,10
+42,original minus rewired,sage,0.0,-0.7045454545454545,2.0683760683760686,1,1,120,31,10
+42,original minus rewired,text,-0.8333333333333334,-3.2261904761904763,0.7692307692307693,1,2,120,31,10
+42,original minus no_edges,char_tfidf,0.0,0.0,0.0,0,0,120,31,10
+42,original minus no_edges,e5,0.0,0.0,0.0,0,0,120,31,10
+42,original minus no_edges,e5_char_fusion_fixed,0.0,0.0,0.0,0,0,120,31,10
+42,original minus no_edges,gated_rgcn,0.0,0.0,0.0,0,0,120,31,10
+42,original minus no_edges,rgcn,-0.8333333333333334,-2.204365079365079,0.0,0,1,120,31,10
+42,original minus no_edges,sage,-0.8333333333333334,-2.243006993006993,2.0222222222222226,1,2,120,31,10
+42,original minus no_edges,text,0.0,-3.0531135531135534,2.9414529914529917,2,2,120,31,10
