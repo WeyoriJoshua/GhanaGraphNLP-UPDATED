@@ -1,0 +1,465 @@
+{
+  "protocol": "P1_00_v1",
+  "status": "BLOCKED",
+  "training_authorized": false,
+  "created_utc": "2026-11-01T14:24:19.543957+00:00",
+  "environment": {
+    "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "config_sha256": "4396be647db491fbc04689dc89946b79a2ca9b3458b1549d8b2d0eaf7eded910",
+  "issues": [
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "master_blueprint",
+      "language": null
+    },
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "project_instructions",
+      "language": null
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "origin",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "release",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "retrieved_on",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "license",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "permission_evidence",
+      "language": "Ewe"
+    },
+    {
+      "code": "INVALID_RETRIEVAL_DATE",
+      "detail": "Use YYYY-MM-DD.",
+      "language": "Ewe"
+    },
+    {
+      "code": "PARSE_ERROR",
+      "detail": "'utf-8' codec can't decode byte 0x83 in position 102: invalid start byte",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "origin",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "release",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "retrieved_on",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "license",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "permission_evidence",
+      "language": "Fante"
+    },
+    {
+      "code": "INVALID_RETRIEVAL_DATE",
+      "detail": "Use YYYY-MM-DD.",
+      "language": "Fante"
+    },
+    {
+      "code": "PARSE_ERROR",
+      "detail": "'utf-8' codec can't decode byte 0xe3 in position 2715: invalid continuation byte",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "origin",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "release",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "retrieved_on",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "license",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "permission_evidence",
+      "language": "Ga"
+    },
+    {
+      "code": "INVALID_RETRIEVAL_DATE",
+      "detail": "Use YYYY-MM-DD.",
+      "language": "Ga"
+    },
+    {
+      "code": "PARSE_ERROR",
+      "detail": "'utf-8' codec can't decode byte 0xe9 in position 3568: invalid continuation byte",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "origin",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "release",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "retrieved_on",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "license",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "permission_evidence",
+      "language": "Kusaal"
+    },
+    {
+      "code": "INVALID_RETRIEVAL_DATE",
+      "detail": "Use YYYY-MM-DD.",
+      "language": "Kusaal"
+    },
+    {
+      "code": "PARSE_ERROR",
+      "detail": "'utf-8' codec can't decode byte 0x92 in position 81: invalid start byte",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "origin",
+      "language": "Twi"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "release",
+      "language": "Twi"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "retrieved_on",
+      "language": "Twi"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "license",
+      "language": "Twi"
+    },
+    {
+      "code": "MISSING_PROVENANCE",
+      "detail": "permission_evidence",
+      "language": "Twi"
+    },
+    {
+      "code": "INVALID_RETRIEVAL_DATE",
+      "detail": "Use YYYY-MM-DD.",
+      "language": "Twi"
+    },
+    {
+      "code": "UNCONFIRMED_MAPPING",
+      "detail": "Set distinct exact english_column and target_column after inspecting samples.",
+      "language": "Twi"
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "language": "Ewe",
+      "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\data\\raw\\en_ewe.csv",
+      "sha256": "08c24047cf96f197337cfd4b2e78ef518c45baa60fa6f41e40d90df7adeb4c4e",
+      "bytes": 760916
+    },
+    {
+      "language": "Fante",
+      "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\data\\raw\\en_fante.csv",
+      "sha256": "ae288481e191ad60fe5dae9877acace04162167d7e93a9cfd38ab488e939424e",
+      "bytes": 773144
+    },
+    {
+      "language": "Ga",
+      "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\data\\raw\\en_ga.csv",
+      "sha256": "1175fbfcebd65b89e75c9be767f264dac5e8475ee00b2258167ddc9eb71d5b69",
+      "bytes": 1375116
+    },
+    {
+      "language": "Kusaal",
+      "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\data\\raw\\en_kusaal.csv",
+      "sha256": "029f18d58e6c6ce94252611f4b44b1ab7a3378e58cd21380971000d038f04481",
+      "bytes": 767479
+    },
+    {
+      "language": "Twi",
+      "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\data\\raw\\en_twi.csv",
+      "sha256": "46d41b4463e946615aab6119df279cbde7b7f97131732fabce2fd9f989d8811c",
+      "bytes": 995788,
+      "rows": 4309,
+      "columns": [
+        "english",
+        "target",
+        "language"
+      ],
+      "encoding": "utf-8-sig",
+      "delimiter": ","
+    }
+  ],
+  "profiles": [
+    {
+      "language": "Twi",
+      "column": "english",
+      "rows": 4309,
+      "empty": 0,
+      "distinct": 4303,
+      "max_characters": 682,
+      "replacement_characters": 0,
+      "non_nfc": 0,
+      "single_token": 0
+    },
+    {
+      "language": "Twi",
+      "column": "target",
+      "rows": 4309,
+      "empty": 0,
+      "distinct": 4289,
+      "max_characters": 684,
+      "replacement_characters": 0,
+      "non_nfc": 0,
+      "single_token": 0
+    },
+    {
+      "language": "Twi",
+      "column": "language",
+      "rows": 4309,
+      "empty": 0,
+      "distinct": 1,
+      "max_characters": 3,
+      "replacement_characters": 0,
+      "non_nfc": 0,
+      "single_token": 4309
+    }
+  ],
+  "samples": [
+    {
+      "language": "Twi",
+      "record": 2,
+      "raw": {
+        "english": "Indeed, the sixth day of the month of March 1957 was independent of the Gold Coast.",
+        "target": "Ampa ara, bosome Ɔbenem da a ɛtɔ so nsia wɔ afe 1957 mu no, Gold Coast nyaa ne fawohodie.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 229,
+      "raw": {
+        "english": "They assigned an eight-person committee to look into the matter and make a decision.",
+        "target": "Wɔdanee asɛm no maa agyinatukuo a wɔn mu nnipa yɛ nnwɔtwe sɛ wɔnhwehwɛ asɛm no mu na wɔnni.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 455,
+      "raw": {
+        "english": "When the palm wine thieves get closer to these containers and smell the poison, they leave them and never return to them because it communicates to them that the tapper could kill them if they continue doing that.",
+        "target": "Sɛ wɔn a wɔdi saa dwuma yi bɛfa saa nneɛma yi sɛ wɔrete nsa no anom na sɛ awuduro no pampan wɔ wɔn hwenem a, wɔde si hɔ gyae wɔn suban no, ɛsiane sɛ ɛkyerɛ wɔn sɛ ɔbɛtwani no nya wɔn a, ɔbɛkum wɔn.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 682,
+      "raw": {
+        "english": "It will also allow you to reach your goals faster, and because you have divided the work, the weight or size will no longer intimidate you and cause discouragement or fear in you.",
+        "target": "Afei nso, ɛbɛma woatumi aduru wo botaeɛ ho ntɛm, na ɛsiane sɛ woakyekyɛ adwuma no mu nti, ɛmu duro anaa ne kɛseɛ no rentumi nhunahuna wo bio na amma w'abam ammu anaa ehu biara anka wo.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 909,
+      "raw": {
+        "english": "Stop drinking and smoking, Stretch your muscles often, Stay on the high salt, Stretch yourself to eat foods rich in potassium.",
+        "target": "Gyae nsanom ne tawanom, Taa tenetene w'apɔm, Te nkyenedie bebree no so, Kentene wo ho di nnuane a potaaseom ahoɔden wɔ mu.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 1136,
+      "raw": {
+        "english": "I believe that the old saying, the old teachings, has taught you a lot about Akan culture and beliefs.",
+        "target": "Megye di sɛ, tete wɔ bi ka, tete wɔ bi kyerɛ no, ama woasua nneɛma pii afa Akanfoɔ amammerɛ ne wɔn gyidie ho.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 1362,
+      "raw": {
+        "english": "When cells grow old or clean, they die and are replaced by new ones.",
+        "target": "Nkwammoa nyini yɛ dada anaasɛ ɛho te kyema a, ɛwu ma foforɔ bɛsi no anan.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 1589,
+      "raw": {
+        "english": "For this reason, experts recommend that people with ulcer should stay away from pepper.",
+        "target": "Yei nti, animdefoɔ kyerɛ sɛ, ɛsɛ sɛ nnipa a wɔwɔ yam kuro nyinaa twe wɔn ho firi mako ho.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 1816,
+      "raw": {
+        "english": "From there, he headed to the Police Station in Asankragua to write his statement.",
+        "target": "Ↄfirii hↄ no, ↄde n’ani kyerɛɛ Apolisifoↄ Akakye a ɛwↄ Asankragua kↄtwerɛɛ n’ano asɛm.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 2043,
+      "raw": {
+        "english": "Because it helps to reduce the control of obesity, eating apples makes it very difficult to gain weight.",
+        "target": "Ɛsiane sɛ ɛboa ma akɛsefoɔ so tumi te nti, sɛ obi di aprɛ a ɛbɛyɛ den pa ara sɛ ɔbɛyɛ kɛseɛ aboro so.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 2269,
+      "raw": {
+        "english": "sometimes, some people see them as arrogant and difficult and undemocratic people.",
+        "target": "Ɛtᴐ mmerε bi a, nnipa binom hunu wᴐn sε deε wᴐyε ahomasoᴐ na wᴐn nsεm ano yε hye boro soᴐ no, na mpo wᴐyε ka a nka bi.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 2496,
+      "raw": {
+        "english": "Whenever you see the various signs listed above, stay tuned.",
+        "target": "Berɛ biara a wobɛhunu nsɛnkyerɛnneɛ ahodoɔ a yɛadi kan abobɔ soɔ no, ntena wo to so.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 2723,
+      "raw": {
+        "english": "It is better not to get home early than not at all.",
+        "target": "Ɛyɛ papa sɛ worennuru fie ntɛm sene sɛ worennuru fie koraa.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 2950,
+      "raw": {
+        "english": "All these make a person prone to unexpected illnesses.",
+        "target": "Yeinom nyinaa tumi ma nnipa nya nyarewa binom a wɔnhwɛ kwan.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 3176,
+      "raw": {
+        "english": "\" We are pleading with all drivers association to wait for now, as we are searching for the best solutions for all.\" These are the words of the man.",
+        "target": "“Yɛresrɛ adrↄba foↄ akuo nyinaa sɛ wↄbɛsↄ wↄn dua mu kakra, berɛ a yɛrehwehwɛ deɛ ɛbɛboa yɛn nyinaa yi.” Owura yi anom nsɛm nie.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 3403,
+      "raw": {
+        "english": "After the battle, one Friday morning, the Witch Kwame Anɔkye October took the Golden Dwa from Tweaduampoon and placed it in the wilderness of Almighty Destruction Tutu I and gave it to Asanteman.",
+        "target": "Ɔko no akyi, Fiada bi anɔpa, na Ɔkɔmfoɔ Kwame Anɔkye Kɔtɔbere gyee Sika Dwa firii Tweaduampɔn hɔ bɛsii Otumfoɔ Ɔsɛe Tutu I serɛ so de maa Asanteman.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 3630,
+      "raw": {
+        "english": "Farmers can communicate with their fellow farmers by using the techniques they use for communication to send cautions and notifications.",
+        "target": "Sɛ yɛhwɛ deɛ akuafoɔ de di wɔn dwuma no a, wɔnam saa nneyɛeɛ ne nsɛnkyerɛnne binom so de kasa kyerɛ wɔn yɔnko Akanfoɔ anaa wɔde bɔ wɔn kɔkɔ.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 3857,
+      "raw": {
+        "english": "But there are also some leave like broccoli and others.",
+        "target": "Nanso nhabamma binom tete sɛ brokoli ne n'asefoɔ nso wɔ hɔ.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 4083,
+      "raw": {
+        "english": "The excitement about this is that, there was nobody in the cave during that time, so nobody was hurt.",
+        "target": "Anigyesɛm a na ɛwɔ mu ne sɛ, na nnipa nni abodan no mu saa berɛ no, enti obiara ho ante kyema.",
+        "language": "twi"
+      }
+    },
+    {
+      "language": "Twi",
+      "record": 4310,
+      "raw": {
+        "english": "These are some of the negative effects of wearing artificial eyelashes.",
+        "target": "Saa ᴐhaw ahodoᴐ yinom na yԑnya firi aninntᴐnnwi.",
+        "language": "twi"
+      }
+    }
+  ],
+  "pairs": [],
+  "diagnostics": {
+    "exact_duplicate_excess": 0,
+    "normalized_duplicate_excess": 0,
+    "one_to_many_groups": 0,
+    "many_to_one_groups": 0,
+    "identical_source_target": 0
+  },
+  "components": []
+}

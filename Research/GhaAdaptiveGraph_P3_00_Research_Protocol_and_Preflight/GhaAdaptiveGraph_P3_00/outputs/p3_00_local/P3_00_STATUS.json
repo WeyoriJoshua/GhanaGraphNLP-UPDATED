@@ -1,0 +1,64 @@
+{
+  "protocol": "P3_00_READ_ONLY_PREFLIGHT",
+  "status": "PASSED",
+  "run_utc": "2026-11-13T13:32:22.870575+00:00",
+  "input_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_00_Research_Protocol_and_Preflight\\GhaAdaptiveGraph_P3_00\\inputs\\train.csv",
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "pairs": 18561,
+  "groups": 9893,
+  "languages": {
+    "Ewe": 2803,
+    "Fante": 2854,
+    "Ga": 6589,
+    "Kusaal": 2842,
+    "Twi": 3473
+  },
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "outer_checks": [
+    {
+      "outer_fold": 0,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "eval_Ewe": 943,
+      "eval_Fante": 951,
+      "eval_Ga": 2214,
+      "eval_Kusaal": 952,
+      "eval_Twi": 1127
+    },
+    {
+      "outer_fold": 1,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6596,
+      "eval_groups": 3297,
+      "shared_groups": 0,
+      "eval_Ewe": 919,
+      "eval_Fante": 943,
+      "eval_Ga": 2185,
+      "eval_Kusaal": 950,
+      "eval_Twi": 1190
+    },
+    {
+      "outer_fold": 2,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "eval_Ewe": 941,
+      "eval_Fante": 960,
+      "eval_Ga": 2190,
+      "eval_Kusaal": 940,
+      "eval_Twi": 1156
+    }
+  ],
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "training_executed": false,
+  "model_performance_measured": false,
+  "warning": "Existing Paper 1 and 2 data were used in research development; these splits are not a prospective protected test."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "config_hash": "1c075bdecc40b051b95675d88327207998873cfbedd1c9363fc19fd267079466",
+  "fold": 2,
+  "methods": [
+    "e5",
+    "text",
+    "sage",
+    "rgcn",
+    "gated_rgcn"
+  ],
+  "elapsed_seconds": 823.5025720596313
+}

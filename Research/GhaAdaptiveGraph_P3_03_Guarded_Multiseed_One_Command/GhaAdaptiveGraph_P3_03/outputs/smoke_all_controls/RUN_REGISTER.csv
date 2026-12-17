@@ -1,0 +1,4 @@
+control,seed,output,return_code,status,wall_seconds
+original,42,outputs/smoke_all_controls/original_seed42,0,COMPLETED_GUARDED_DEVELOPMENT,5.057542085647583
+rewired,42,outputs/smoke_all_controls/rewired_seed42,0,COMPLETED_GUARDED_DEVELOPMENT,4.5479841232299805
+no_edges,42,outputs/smoke_all_controls/no_edges_seed42,0,COMPLETED_GUARDED_DEVELOPMENT,4.509679079055786

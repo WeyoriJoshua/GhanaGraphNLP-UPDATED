@@ -1,0 +1,63 @@
+{
+  "status": "FAILED",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 20261113,
+      "output": "outputs\\p3_03_full_e5\\original_seed20261113",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3122.317771911621
+    },
+    {
+      "control": "original",
+      "seed": 20261114,
+      "output": "outputs\\p3_03_full_e5\\original_seed20261114",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3022.80157995224
+    },
+    {
+      "control": "original",
+      "seed": 20261115,
+      "output": "outputs\\p3_03_full_e5\\original_seed20261115",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3522.429114341736
+    },
+    {
+      "control": "rewired",
+      "seed": 20261113,
+      "output": "outputs\\p3_03_full_e5\\rewired_seed20261113",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3119.736974954605
+    },
+    {
+      "control": "rewired",
+      "seed": 20261114,
+      "output": "outputs\\p3_03_full_e5\\rewired_seed20261114",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 7886.449332475662
+    },
+    {
+      "control": "rewired",
+      "seed": 20261115,
+      "output": "outputs\\p3_03_full_e5\\rewired_seed20261115",
+      "return_code": 1,
+      "status": "FAILED_NUMERICAL_OR_RUNTIME",
+      "wall_seconds": 2610.208711385727
+    }
+  ],
+  "failures": [
+    {
+      "control": "rewired",
+      "seed": 20261115,
+      "output": "outputs\\p3_03_full_e5\\rewired_seed20261115",
+      "return_code": 1,
+      "status": "FAILED_NUMERICAL_OR_RUNTIME",
+      "wall_seconds": 2610.208711385727
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "protocol": "P3_00_READ_ONLY_PREFLIGHT",
+  "status": "PASSED",
+  "run_utc": "2026-11-13T12:42:33.005917+00:00",
+  "input_path": "/mnt/data/train.csv",
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "pairs": 18561,
+  "groups": 9893,
+  "languages": {
+    "Ewe": 2803,
+    "Fante": 2854,
+    "Ga": 6589,
+    "Kusaal": 2842,
+    "Twi": 3473
+  },
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "outer_checks": [
+    {
+      "outer_fold": 0,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "eval_Ewe": 948,
+      "eval_Fante": 954,
+      "eval_Ga": 2177,
+      "eval_Kusaal": 947,
+      "eval_Twi": 1161
+    },
+    {
+      "outer_fold": 1,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6596,
+      "eval_groups": 3297,
+      "shared_groups": 0,
+      "eval_Ewe": 921,
+      "eval_Fante": 968,
+      "eval_Ga": 2221,
+      "eval_Kusaal": 957,
+      "eval_Twi": 1120
+    },
+    {
+      "outer_fold": 2,
+      "training_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "eval_Ewe": 934,
+      "eval_Fante": 932,
+      "eval_Ga": 2191,
+      "eval_Kusaal": 938,
+      "eval_Twi": 1192
+    }
+  ],
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "training_executed": false,
+  "model_performance_measured": false,
+  "warning": "Existing Paper 1 and 2 data were used in research development; these splits are not a prospective protected test."
+}

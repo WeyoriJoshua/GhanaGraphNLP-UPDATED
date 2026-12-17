@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "control": "rewired",
+  "seed": 20261114,
+  "query_rows": 37122,
+  "learned_prediction_disagreements_with_saved": 14,
+  "warning": "Ablations are posthoc interventions on trained gate checkpoint, not re-trained architecture baselines"
+}

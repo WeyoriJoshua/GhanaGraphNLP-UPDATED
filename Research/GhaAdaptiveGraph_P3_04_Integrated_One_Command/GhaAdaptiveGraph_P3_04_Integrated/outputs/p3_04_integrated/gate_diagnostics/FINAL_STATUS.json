@@ -1,0 +1,5 @@
+{
+  "status": "COMPLETED_POSTHOC_GATE_DIAGNOSTICS",
+  "run_count": 9,
+  "warning": "Posthoc gate interventions do not establish that trained gating improves robustness under a matched retraining design"
+}

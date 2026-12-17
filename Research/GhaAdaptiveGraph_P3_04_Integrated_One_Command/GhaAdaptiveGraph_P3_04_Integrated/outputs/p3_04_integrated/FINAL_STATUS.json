@@ -1,0 +1,104 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P3_04",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 20261113,
+      "source": "reused_legacy",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\original_seed20261113",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "original",
+      "seed": 20261114,
+      "source": "reused_legacy",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\original_seed20261114",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "original",
+      "seed": 20261115,
+      "source": "reused_legacy",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\original_seed20261115",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "rewired",
+      "seed": 20261113,
+      "source": "reused_legacy",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\rewired_seed20261113",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "rewired",
+      "seed": 20261114,
+      "source": "reused_legacy",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_03_Guarded_Multiseed_One_Command\\GhaAdaptiveGraph_P3_03\\outputs\\p3_03_full_e5\\rewired_seed20261114",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "rewired",
+      "seed": 20261115,
+      "source": "completed_new",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_04_Integrated_One_Command\\GhaAdaptiveGraph_P3_04_Integrated\\outputs\\p3_04_integrated\\rewired_seed20261115",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "no_edges",
+      "seed": 20261113,
+      "source": "completed_new",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_04_Integrated_One_Command\\GhaAdaptiveGraph_P3_04_Integrated\\outputs\\p3_04_integrated\\no_edges_seed20261113",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "no_edges",
+      "seed": 20261114,
+      "source": "completed_new",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_04_Integrated_One_Command\\GhaAdaptiveGraph_P3_04_Integrated\\outputs\\p3_04_integrated\\no_edges_seed20261114",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 0
+    },
+    {
+      "control": "no_edges",
+      "seed": 20261115,
+      "source": "fresh",
+      "run_dir": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaAdaptiveGraph_P3_04_Integrated_One_Command\\GhaAdaptiveGraph_P3_04_Integrated\\outputs\\p3_04_integrated\\no_edges_seed20261115",
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "return_code": 0,
+      "wall_seconds": 772.125
+    }
+  ],
+  "requested_controls": [
+    "original",
+    "rewired",
+    "no_edges"
+  ],
+  "requested_seeds": [
+    20261113,
+    20261114,
+    20261115
+  ],
+  "elapsed_seconds": 1072.9850000000001,
+  "notes": [
+    "Structural control results are development-stage",
+    "Node-transformation R-GCN mathematically matches original per-edge bmm (tested)",
+    "Reused checkpoints never modified",
+    "Gate ablations are post-hoc unless explicitly retrained",
+    "Protected test and linguistic judgments remain outstanding"
+  ]
+}

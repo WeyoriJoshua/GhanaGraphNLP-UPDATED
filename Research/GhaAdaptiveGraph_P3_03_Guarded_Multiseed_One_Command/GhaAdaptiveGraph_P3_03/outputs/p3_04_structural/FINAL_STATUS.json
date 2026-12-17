@@ -1,0 +1,23 @@
+{
+  "status": "FAILED",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 20261113,
+      "output": "outputs\\p3_04_structural\\original_seed20261113",
+      "return_code": 1,
+      "status": "FAILED_NUMERICAL_OR_RUNTIME",
+      "wall_seconds": 2296.269354581833
+    }
+  ],
+  "failures": [
+    {
+      "control": "original",
+      "seed": 20261113,
+      "output": "outputs\\p3_04_structural\\original_seed20261113",
+      "return_code": 1,
+      "status": "FAILED_NUMERICAL_OR_RUNTIME",
+      "wall_seconds": 2296.269354581833
+    }
+  ]
+}

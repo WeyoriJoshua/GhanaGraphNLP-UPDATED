@@ -1,0 +1,2 @@
+control,seed,output,return_code,status,wall_seconds
+original,20261113,outputs\p3_04_structural\original_seed20261113,1,FAILED_NUMERICAL_OR_RUNTIME,2296.269354581833

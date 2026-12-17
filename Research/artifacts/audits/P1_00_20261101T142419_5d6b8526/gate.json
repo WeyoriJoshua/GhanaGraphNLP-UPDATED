@@ -1,0 +1,14 @@
+{
+  "status": "BLOCKED",
+  "training_authorized": false,
+  "report_sha256": "848053a97316fa9db8b4550c1b72bfd81574b724960e1245e505ae312aa1c908",
+  "config_sha256": "4396be647db491fbc04689dc89946b79a2ca9b3458b1549d8b2d0eaf7eded910",
+  "source_hashes": {
+    "Ewe": "08c24047cf96f197337cfd4b2e78ef518c45baa60fa6f41e40d90df7adeb4c4e",
+    "Fante": "ae288481e191ad60fe5dae9877acace04162167d7e93a9cfd38ab488e939424e",
+    "Ga": "1175fbfcebd65b89e75c9be767f264dac5e8475ee00b2258167ddc9eb71d5b69",
+    "Kusaal": "029f18d58e6c6ce94252611f4b44b1ab7a3378e58cd21380971000d038f04481",
+    "Twi": "46d41b4463e946615aab6119df279cbde7b7f97131732fabce2fd9f989d8811c"
+  },
+  "scope": "P1_00 only. No model training authorization; subsequent split and graph-leakage audits remain mandatory."
+}

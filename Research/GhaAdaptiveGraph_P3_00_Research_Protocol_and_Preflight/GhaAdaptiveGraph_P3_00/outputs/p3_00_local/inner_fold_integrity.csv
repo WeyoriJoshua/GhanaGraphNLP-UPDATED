@@ -1,0 +1,7 @@
+outer_fold,inner_fold,inner_train_pairs,inner_eval_pairs,shared_groups
+0,0,6187,6187,0
+0,1,6187,6187,0
+1,0,6187,6187,0
+1,1,6187,6187,0
+2,0,6187,6187,0
+2,1,6187,6187,0

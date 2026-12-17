@@ -1,0 +1,47 @@
+{
+  "status": "COMPLETED_DEVELOPMENT",
+  "backend": "hash",
+  "is_pretrained_e5": false,
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "folds": [
+    {
+      "fold": 0,
+      "train_pairs": 60,
+      "eval_pairs": 60,
+      "train_groups": 32,
+      "eval_groups": 32,
+      "shared_groups": 0
+    },
+    {
+      "fold": 1,
+      "train_pairs": 60,
+      "eval_pairs": 60,
+      "train_groups": 32,
+      "eval_groups": 32,
+      "shared_groups": 0
+    }
+  ],
+  "macro_success1": {
+    "char_tfidf": 0.475,
+    "e5": 0.1875,
+    "e5_char_fusion_fixed": 0.19583333333333333,
+    "gated_rgcn": 0.18333333333333332,
+    "ibm1_em2": 0.1,
+    "rgcn": 0.20416666666666666,
+    "sage": 0.19583333333333336,
+    "text": 0.1875
+  },
+  "n_query_method_records": 1920,
+  "n_unique_eval_pairs": 120,
+  "elapsed_seconds": 0.3490750789642334,
+  "limitations": [
+    "Development partition only; no prospective protected test",
+    "Graph is bilingual token co-occurrence network, not a learned word alignment or full original sentence-token graph",
+    "Row-paired observed positive labels; other valid translations unverified",
+    "GNN model/hyperparameters prespecified, no nested model-selection or capacity-matched text-only proof",
+    "Grouped outer folds and inner split checks; inner folds NOT used to optimize GNN hyperparameters: not a nested tuned evaluation",
+    "Candidate pool sizes are fold- and language-specific",
+    "IBM1-style EM uses this scripts explicit token/truncation choices; not verified identical to Paper 1 lexical EM20",
+    "Fixed E5+char fusion coefficient 0.03 is an exploratory prior weight, not inner-fold tuned"
+  ]
+}

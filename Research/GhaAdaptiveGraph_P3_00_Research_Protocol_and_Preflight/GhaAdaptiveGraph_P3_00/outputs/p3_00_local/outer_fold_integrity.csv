@@ -1,0 +1,4 @@
+outer_fold,training_pairs,eval_pairs,train_groups,eval_groups,shared_groups,eval_Ewe,eval_Fante,eval_Ga,eval_Kusaal,eval_Twi
+0,12374,6187,6595,3298,0,943,951,2214,952,1127
+1,12374,6187,6596,3297,0,919,943,2185,950,1190
+2,12374,6187,6595,3298,0,941,960,2190,940,1156

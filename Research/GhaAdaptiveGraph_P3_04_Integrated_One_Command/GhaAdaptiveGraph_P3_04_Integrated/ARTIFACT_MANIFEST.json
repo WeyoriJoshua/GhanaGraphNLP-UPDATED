@@ -1,0 +1,38 @@
+{
+  "name": "GhaAdaptiveGraph_P3_04_Integrated",
+  "purpose": "Combined memory-safe structural control and posthoc gate diagnostics",
+  "files": {
+    "inputs/train.csv": {
+      "sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+      "bytes": 6486326
+    },
+    "scripts/gate_diagnostics.py": {
+      "sha256": "9383347abe165ca025237903cc9d78b143ecb6188e6ee667daeebe5b4b8e140e",
+      "bytes": 13398
+    },
+    "scripts/analyze_structural.py": {
+      "sha256": "ad839ba24e4c8d49addb57b759fbd6de1a31ed9002447915d8149c82843ac98c",
+      "bytes": 3470
+    },
+    "scripts/run_paper3.py": {
+      "sha256": "d97992309b77bcb4f1bca6965621c989d5cc5bfc4e8cd954c74c193d71208f0c",
+      "bytes": 29350
+    },
+    "scripts/run_p3_04.py": {
+      "sha256": "f45fe859fb963270a5c9e9e5fa4e5a7956f6314c23a9560855ac648055d6dc54",
+      "bytes": 12231
+    },
+    "tests/test_relation_equivalence.py": {
+      "sha256": "79bd3d8828513b13dd74ee6b7fce9f3f8c3f7fc04c185c1ad556472cd6bad289",
+      "bytes": 1969
+    },
+    "README.md": {
+      "sha256": "b98792ec00d15206887ae650d99f24644bb7845299c1c41aac39320d62291155",
+      "bytes": 7443
+    },
+    "RESEARCH_PROTOCOL.md": {
+      "sha256": "da9eb665bd89b9043ffb062cb99bbf27aa2abcf7004711047ea67948aec91dd7",
+      "bytes": 3812
+    }
+  }
+}

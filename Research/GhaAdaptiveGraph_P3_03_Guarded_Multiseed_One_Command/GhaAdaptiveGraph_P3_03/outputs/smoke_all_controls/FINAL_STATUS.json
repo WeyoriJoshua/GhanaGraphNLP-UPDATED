@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETED_DEVELOPMENT",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 42,
+      "output": "outputs/smoke_all_controls/original_seed42",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 5.057542085647583
+    },
+    {
+      "control": "rewired",
+      "seed": 42,
+      "output": "outputs/smoke_all_controls/rewired_seed42",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 4.5479841232299805
+    },
+    {
+      "control": "no_edges",
+      "seed": 42,
+      "output": "outputs/smoke_all_controls/no_edges_seed42",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 4.509679079055786
+    }
+  ],
+  "cautions": [
+    "Control runs default to one seed; do not infer structural robustness across seeds without --control-all-seeds",
+    "Models are trained on outer-training pairs with prespecified hyperparameters; inner split checks are not nested tuning",
+    "Seed means are descriptive, not inferential confidence intervals",
+    "Source model differs from Paper 1 graph topology",
+    "No protected test or independent language judgments"
+  ]
+}

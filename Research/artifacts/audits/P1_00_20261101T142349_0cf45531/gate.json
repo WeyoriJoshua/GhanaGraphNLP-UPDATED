@@ -1,0 +1,8 @@
+{
+  "status": "BLOCKED",
+  "training_authorized": false,
+  "report_sha256": "310480fe32e49967a5ba159f5b6ca74a953b198c5764a211b79e09b07e0f53db",
+  "config_sha256": "4396be647db491fbc04689dc89946b79a2ca9b3458b1549d8b2d0eaf7eded910",
+  "source_hashes": {},
+  "scope": "P1_00 only. No model training authorization; subsequent split and graph-leakage audits remain mandatory."
+}

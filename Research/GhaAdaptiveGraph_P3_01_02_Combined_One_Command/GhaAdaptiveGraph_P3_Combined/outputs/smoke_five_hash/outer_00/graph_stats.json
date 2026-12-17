@@ -1,0 +1,13 @@
+{
+  "nodes": 195,
+  "directed_typed_edges": 2326,
+  "relation_edges": {
+    "0": 658,
+    "1": 356,
+    "2": 656,
+    "3": 656
+  },
+  "oov_policy": "zero; no evaluation vocabulary fitting",
+  "edge_semantics": "sentence-window token co-occurrence and paired-sentence crosslingual co-occurrence; NOT word alignment",
+  "fold": 0
+}

@@ -1,0 +1,5 @@
+fold,phase,wall_seconds,rss_bytes_at_end,torch_cuda_peak_allocator_bytes
+0,fit_text,0.6361336708068848,404664320,
+0,fit_sage,0.010869264602661133,406564864,
+0,fit_rgcn,0.016118526458740234,413646848,
+0,fit_gated_rgcn,0.020606040954589844,413843456,

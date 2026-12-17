@@ -1,0 +1,6 @@
+control,seed,output,return_code,status,wall_seconds
+original,20261113,outputs\p3_03_stability\original_seed20261113,0,COMPLETED_GUARDED_DEVELOPMENT,2778.8571474552155
+original,20261114,outputs\p3_03_stability\original_seed20261114,0,COMPLETED_GUARDED_DEVELOPMENT,3255.2965812683105
+original,20261115,outputs\p3_03_stability\original_seed20261115,0,COMPLETED_GUARDED_DEVELOPMENT,3246.4763703346252
+rewired,20261113,outputs\p3_03_stability\rewired_seed20261113,0,COMPLETED_GUARDED_DEVELOPMENT,3671.021164894104
+no_edges,20261113,outputs\p3_03_stability\no_edges_seed20261113,0,COMPLETED_GUARDED_DEVELOPMENT,1673.227518081665

@@ -1,0 +1,58 @@
+{
+  "status": "COMPLETED_GUARDED_DEVELOPMENT",
+  "backend": "e5",
+  "is_pretrained_e5": true,
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "folds": [
+    {
+      "fold": 0,
+      "train_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "elapsed_seconds": 1038.1597287654877
+    },
+    {
+      "fold": 1,
+      "train_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6596,
+      "eval_groups": 3297,
+      "shared_groups": 0,
+      "elapsed_seconds": 907.6021158695221
+    },
+    {
+      "fold": 2,
+      "train_pairs": 12374,
+      "eval_pairs": 6187,
+      "train_groups": 6595,
+      "eval_groups": 3298,
+      "shared_groups": 0,
+      "elapsed_seconds": 1177.6913986206055
+    }
+  ],
+  "macro_success1": {
+    "char_tfidf": 0.1608554698783918,
+    "e5": 0.4919157774183084,
+    "e5_char_fusion_fixed": 0.4976276959873801,
+    "gated_rgcn": 0.5052419355983381,
+    "ibm1_em20": 0.125787562656106,
+    "rgcn": 0.5091748733168602,
+    "sage": 0.5065380885391413,
+    "text": 0.4935260797634891
+  },
+  "n_query_method_records": 296976,
+  "n_unique_eval_pairs": 18561,
+  "elapsed_seconds": 3228.639318227768,
+  "limitations": [
+    "Development partition only; no prospective protected test",
+    "Graph is bilingual token co-occurrence network, not a learned word alignment or full original sentence-token graph",
+    "Row-paired observed positive labels; other valid translations unverified",
+    "GNN model/hyperparameters prespecified, no nested model-selection or capacity-matched text-only proof",
+    "Grouped outer folds and inner split checks; inner folds NOT used to optimize GNN hyperparameters: not a nested tuned evaluation",
+    "Candidate pool sizes are fold- and language-specific",
+    "IBM1-style EM uses this scripts explicit token/truncation choices; not verified identical to Paper 1 lexical EM20",
+    "Fixed E5+char fusion coefficient 0.03 is an exploratory prior weight, not inner-fold tuned"
+  ]
+}

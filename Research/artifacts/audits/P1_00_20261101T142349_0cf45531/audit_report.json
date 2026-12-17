@@ -1,0 +1,61 @@
+{
+  "protocol": "P1_00_v1",
+  "status": "BLOCKED",
+  "training_authorized": false,
+  "created_utc": "2026-11-01T14:23:49.095349+00:00",
+  "environment": {
+    "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "config_sha256": "4396be647db491fbc04689dc89946b79a2ca9b3458b1549d8b2d0eaf7eded910",
+  "issues": [
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "master_blueprint",
+      "language": null
+    },
+    {
+      "code": "MISSING_DOCUMENT",
+      "detail": "project_instructions",
+      "language": null
+    },
+    {
+      "code": "MISSING_SOURCE",
+      "detail": "data/raw/en_ewe.csv",
+      "language": "Ewe"
+    },
+    {
+      "code": "MISSING_SOURCE",
+      "detail": "data/raw/en_fante.csv",
+      "language": "Fante"
+    },
+    {
+      "code": "MISSING_SOURCE",
+      "detail": "data/raw/en_ga.csv",
+      "language": "Ga"
+    },
+    {
+      "code": "MISSING_SOURCE",
+      "detail": "data/raw/en_kusaal.csv",
+      "language": "Kusaal"
+    },
+    {
+      "code": "MISSING_SOURCE",
+      "detail": "data/raw/en_twi.csv",
+      "language": "Twi"
+    }
+  ],
+  "documents": [],
+  "sources": [],
+  "profiles": [],
+  "samples": [],
+  "pairs": [],
+  "diagnostics": {
+    "exact_duplicate_excess": 0,
+    "normalized_duplicate_excess": 0,
+    "one_to_many_groups": 0,
+    "many_to_one_groups": 0,
+    "identical_source_target": 0
+  },
+  "components": []
+}

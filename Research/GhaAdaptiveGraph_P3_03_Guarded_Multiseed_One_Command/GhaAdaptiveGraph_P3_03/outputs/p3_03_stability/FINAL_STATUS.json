@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETED_DEVELOPMENT",
+  "runs": [
+    {
+      "control": "original",
+      "seed": 20261113,
+      "output": "outputs\\p3_03_stability\\original_seed20261113",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 2778.8571474552155
+    },
+    {
+      "control": "original",
+      "seed": 20261114,
+      "output": "outputs\\p3_03_stability\\original_seed20261114",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3255.2965812683105
+    },
+    {
+      "control": "original",
+      "seed": 20261115,
+      "output": "outputs\\p3_03_stability\\original_seed20261115",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3246.4763703346252
+    },
+    {
+      "control": "rewired",
+      "seed": 20261113,
+      "output": "outputs\\p3_03_stability\\rewired_seed20261113",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 3671.021164894104
+    },
+    {
+      "control": "no_edges",
+      "seed": 20261113,
+      "output": "outputs\\p3_03_stability\\no_edges_seed20261113",
+      "return_code": 0,
+      "status": "COMPLETED_GUARDED_DEVELOPMENT",
+      "wall_seconds": 1673.227518081665
+    }
+  ],
+  "cautions": [
+    "Control runs default to one seed; do not infer structural robustness across seeds without --control-all-seeds",
+    "Models are trained on outer-training pairs with prespecified hyperparameters; inner split checks are not nested tuning",
+    "Seed means are descriptive, not inferential confidence intervals",
+    "Source model differs from Paper 1 graph topology",
+    "No protected test or independent language judgments"
+  ]
+}
