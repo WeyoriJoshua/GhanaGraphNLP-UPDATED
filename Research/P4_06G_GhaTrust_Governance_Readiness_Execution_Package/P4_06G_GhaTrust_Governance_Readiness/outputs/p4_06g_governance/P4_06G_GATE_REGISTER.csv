@@ -1,0 +1,9 @@
+gate,status,basis
+Split structural integrity,DOCUMENTED_PASS,split_audit_report.json; structural-only checks
+Frozen model and acceptance policy,DOCUMENTED_PASS,P4_06F manifest byte hash and P4_06C settings
+Historical runtime test exposure,UNRESOLVED,keyword searches and source safeguards; no full runtime-access attestation
+Source provenance and licensing,UNRESOLVED,"license texts, permitted uses and source-by-source traceability not provided"
+Linguistic relevance assessment,UNRESOLVED,no human adjudication protocol/results supplied
+Domain/document/semantic leakage,UNRESOLVED,exact and punctuation checks do not establish semantic separation
+Institutional/owner authorization,UNRESOLVED,no signed accountable approval supplied
+Formal risk-control guarantee,NOT_ESTABLISHED,independence and exchangeability assumptions unverified

@@ -1,0 +1,535 @@
+{
+  "source": "Paper_1_GhaGraphNLP_SN_Computer_Science(1).docx",
+  "tables": [
+    [
+      [
+        "Prior work",
+        "Documented scope",
+        "Relation to GhaGraphNLP"
+      ],
+      [
+        "Prior work",
+        "Documented scope",
+        "Relation to GhaGraphNLP"
+      ]
+    ],
+    [
+      [
+        "Language",
+        "Raw records",
+        "Incomplete",
+        "Excess duplicates",
+        "Unique pairs"
+      ],
+      [
+        "Ewe",
+        "3488",
+        "27",
+        "1",
+        "3460"
+      ],
+      [
+        "Fante",
+        "3500",
+        "7",
+        "2",
+        "3491"
+      ],
+      [
+        "Ga",
+        "8155",
+        "19",
+        "6",
+        "8130"
+      ],
+      [
+        "Kusaal",
+        "3499",
+        "5",
+        "2",
+        "3492"
+      ],
+      [
+        "Twi",
+        "4322",
+        "0",
+        "13",
+        "4309"
+      ],
+      [
+        "Total",
+        "22964",
+        "58",
+        "24",
+        "22882"
+      ]
+    ],
+    [
+      [
+        "Language",
+        "Training",
+        "Validation",
+        "Candidate test"
+      ],
+      [
+        "Ewe",
+        "2803",
+        "316",
+        "341"
+      ],
+      [
+        "Fante",
+        "2854",
+        "300",
+        "337"
+      ],
+      [
+        "Ga",
+        "6589",
+        "744",
+        "797"
+      ],
+      [
+        "Kusaal",
+        "2842",
+        "306",
+        "344"
+      ],
+      [
+        "Twi",
+        "3473",
+        "412",
+        "424"
+      ],
+      [
+        "Total",
+        "18561",
+        "2078",
+        "2243"
+      ]
+    ],
+    [
+      [
+        "Entity or directed relation",
+        "Count",
+        "Interpretation"
+      ],
+      [
+        "Sentence nodes",
+        "28,533",
+        "Shared by language and sentence text"
+      ],
+      [
+        "Surface-token nodes",
+        "69,225",
+        "Language-scoped whitespace forms"
+      ],
+      [
+        "Language nodes",
+        "6",
+        "English and five local languages"
+      ],
+      [
+        "All nodes",
+        "97,764",
+        "Training graph only"
+      ],
+      [
+        "English → local translation",
+        "18,561",
+        "Observed training pair; unit weight"
+      ],
+      [
+        "Sentence → language membership",
+        "28,533",
+        "One membership per sentence; unit weight"
+      ],
+      [
+        "Sentence → surface token",
+        "453,556",
+        "Distinct endpoints; occurrence-count weight"
+      ],
+      [
+        "All directed typed edges",
+        "500,650",
+        "No implicit reverse edges"
+      ]
+    ],
+    [
+      [
+        "Encoder",
+        "Parameters",
+        "Max tokens",
+        "Batch size"
+      ],
+      [
+        "LaBSE",
+        "471,517,440",
+        "256",
+        "8"
+      ],
+      [
+        "MiniLM",
+        "117,653,760",
+        "128",
+        "8"
+      ],
+      [
+        "Multilingual E5-base",
+        "278,043,648",
+        "512",
+        "4"
+      ]
+    ],
+    [
+      [
+        "Method",
+        "Success@1 (%)",
+        "MRR"
+      ],
+      [
+        "Lexical EM (training-only)",
+        "69.12",
+        "0.7553"
+      ],
+      [
+        "Binary-IDF graph path",
+        "40.29",
+        "0.4947"
+      ],
+      [
+        "Aggregate aligned table",
+        "35.77",
+        "0.4498"
+      ],
+      [
+        "Direct binary-IDF overlap",
+        "13.93",
+        "0.1640"
+      ]
+    ],
+    [
+      [
+        "Method",
+        "Success@1 (%)",
+        "MRR"
+      ],
+      [
+        "E5, original cosine",
+        "42.26",
+        "0.4900"
+      ],
+      [
+        "LaBSE, original cosine",
+        "34.47",
+        "0.4135"
+      ],
+      [
+        "Character TF-IDF",
+        "24.42",
+        "0.2769"
+      ],
+      [
+        "MiniLM",
+        "9.88",
+        "0.1356"
+      ],
+      [
+        "E5, CSLS k=10 (post hoc)",
+        "54.22",
+        "0.5898"
+      ]
+    ],
+    [
+      [
+        "Method",
+        "S@1 %",
+        "S@5 %",
+        "S@10 %",
+        "MRR",
+        "nDCG@10"
+      ],
+      [
+        "Multilingual E5",
+        "42.26",
+        "56.80",
+        "60.86",
+        "0.4900",
+        "0.5127"
+      ],
+      [
+        "LaBSE",
+        "34.47",
+        "47.84",
+        "55.16",
+        "0.4135",
+        "0.4374"
+      ],
+      [
+        "Character TF-IDF",
+        "24.42",
+        "29.99",
+        "32.57",
+        "0.2769",
+        "0.2823"
+      ],
+      [
+        "MiniLM",
+        "9.88",
+        "15.87",
+        "19.32",
+        "0.1356",
+        "0.1407"
+      ],
+      [
+        "Random expectation",
+        "0.27",
+        "1.35",
+        "2.71",
+        "0.0175",
+        "0.0123"
+      ]
+    ],
+    [
+      [
+        "Language",
+        "Direction",
+        "E5 (%)",
+        "Lexical (%)",
+        "Joint (%)",
+        "Joint − lexical (pp)"
+      ],
+      [
+        "Ewe",
+        "En → local",
+        "90.51",
+        "38.61",
+        "26.58",
+        "12.97"
+      ],
+      [
+        "Ewe",
+        "Local → En",
+        "56.33",
+        "35.13",
+        "27.22",
+        "6.65"
+      ],
+      [
+        "Fante",
+        "En → local",
+        "66.67",
+        "41.00",
+        "26.33",
+        "17.00"
+      ],
+      [
+        "Fante",
+        "Local → En",
+        "28.00",
+        "36.33",
+        "28.67",
+        "7.67"
+      ],
+      [
+        "Ga",
+        "En → local",
+        "10.08",
+        "20.03",
+        "14.25",
+        "7.93"
+      ],
+      [
+        "Ga",
+        "Local → En",
+        "8.47",
+        "19.49",
+        "15.59",
+        "4.57"
+      ],
+      [
+        "Kusaal",
+        "En → local",
+        "24.84",
+        "36.60",
+        "26.47",
+        "16.34"
+      ],
+      [
+        "Kusaal",
+        "Local → En",
+        "17.65",
+        "32.68",
+        "26.14",
+        "8.17"
+      ],
+      [
+        "Twi",
+        "En → local",
+        "81.27",
+        "44.04",
+        "27.25",
+        "12.17"
+      ],
+      [
+        "Twi",
+        "Local → En",
+        "38.83",
+        "40.78",
+        "25.73",
+        "5.34"
+      ]
+    ],
+    [
+      [
+        "Condition",
+        "Nodes",
+        "Directed edges",
+        "Components",
+        "Mean degree"
+      ],
+      [
+        "Original with hubs",
+        "97,764",
+        "500,650",
+        "1",
+        "10.24"
+      ],
+      [
+        "Original without hubs",
+        "97,758",
+        "472,117",
+        "1",
+        "9.66"
+      ],
+      [
+        "Thirty rewired no hubs",
+        "97,758 each",
+        "472,117 each",
+        "1 each",
+        "9.66 each"
+      ]
+    ],
+    [
+      [
+        "Comparison",
+        "Metric",
+        "Effect",
+        "95% interval",
+        "Holm p"
+      ],
+      [
+        "E5 − Character TF-IDF",
+        "S@1 pp",
+        "17.840",
+        "15.550 to 20.153",
+        "0.0022"
+      ],
+      [
+        "E5 − Character TF-IDF",
+        "MRR",
+        "0.213",
+        "0.191 to 0.235",
+        "0.0022"
+      ],
+      [
+        "E5 − LaBSE",
+        "S@1 pp",
+        "7.795",
+        "5.635 to 10.033",
+        "0.0022"
+      ],
+      [
+        "E5 − LaBSE",
+        "MRR",
+        "0.076",
+        "0.057 to 0.096",
+        "0.0022"
+      ],
+      [
+        "E5 − MiniLM",
+        "S@1 pp",
+        "32.383",
+        "30.587 to 34.218",
+        "0.0022"
+      ],
+      [
+        "Comparison",
+        "Metric",
+        "Effect",
+        "95% interval",
+        "Holm p"
+      ],
+      [
+        "E5 − MiniLM",
+        "MRR",
+        "0.354",
+        "0.338 to 0.371",
+        "0.0022"
+      ]
+    ],
+    [
+      [
+        "Multilingual E5",
+        "42.26",
+        "40.55",
+        "41.15"
+      ],
+      [
+        "LaBSE",
+        "34.47",
+        "33.63",
+        "20.99"
+      ],
+      [
+        "Character TF-IDF",
+        "24.42",
+        "23.51",
+        "10.38"
+      ],
+      [
+        "MiniLM",
+        "9.88",
+        "8.84",
+        "4.34"
+      ]
+    ],
+    [
+      [
+        "Stage and scope",
+        "Wall seconds",
+        "Peak process RAM"
+      ],
+      [
+        "Graph verification construction and export",
+        "8.42",
+        "0.89 GiB"
+      ],
+      [
+        "Original text baselines and profiling P1_03",
+        "394.69",
+        "3.91 GiB"
+      ],
+      [
+        "Stage and scope",
+        "Wall seconds",
+        "Peak process RAM"
+      ],
+      [
+        "Graph utility and controls P1_07",
+        "43.58",
+        "518.06 MiB"
+      ],
+      [
+        "E5 and text sensitivity P1_08",
+        "628.15",
+        "3.20 GiB"
+      ],
+      [
+        "Paired E5 and sensitivity analysis P1_09",
+        "1.99",
+        "214.3 MiB"
+      ]
+    ]
+  ]
+}

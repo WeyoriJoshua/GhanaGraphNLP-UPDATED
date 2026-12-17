@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "sources": [
+    {
+      "path": "examples/clean/pairs.csv"
+    }
+  ],
+  "columns": {
+    "pair_id": "pair_id",
+    "language": "language",
+    "english": "english",
+    "local": "local",
+    "partition": "partition",
+    "group_id": "global_group_id"
+  },
+  "char_threshold": 0.9,
+  "min_chars": 20,
+  "historical": {}
+}

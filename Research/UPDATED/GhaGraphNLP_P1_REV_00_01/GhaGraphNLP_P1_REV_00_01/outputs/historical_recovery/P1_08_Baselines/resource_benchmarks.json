@@ -1,0 +1,44 @@
+[
+  {
+    "phase": "warm_encoder_workload",
+    "tags_json": "{\"model\": \"sentence-transformers/LaBSE\", \"regime\": \"warm_repeated_same_workload\"}",
+    "repeats": 3,
+    "median_seconds": 0.1297536000056425,
+    "p95_seconds": 0.1345201799966162,
+    "min_seconds": 0.12790209999366198,
+    "max_seconds": 0.13504979999561328,
+    "sample_stdev_seconds": 0.0037096136803811313,
+    "count_per_repeat": 64,
+    "unit": "sentences",
+    "aggregate_throughput_per_second": 488.9159943074003,
+    "latency_scope": "whole_selected_workload_not_individual_query"
+  },
+  {
+    "phase": "warm_encoder_workload",
+    "tags_json": "{\"model\": \"sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2\", \"regime\": \"warm_repeated_same_workload\"}",
+    "repeats": 3,
+    "median_seconds": 0.09971399999631103,
+    "p95_seconds": 0.10121231999801239,
+    "min_seconds": 0.09513190000143368,
+    "max_seconds": 0.10137879999820143,
+    "sample_stdev_seconds": 0.0032349899273147217,
+    "count_per_repeat": 64,
+    "unit": "sentences",
+    "aggregate_throughput_per_second": 648.1566189538804,
+    "latency_scope": "whole_selected_workload_not_individual_query"
+  },
+  {
+    "phase": "warm_encoder_workload",
+    "tags_json": "{\"model\": \"intfloat/multilingual-e5-base\", \"regime\": \"warm_repeated_same_workload\"}",
+    "repeats": 3,
+    "median_seconds": 0.2782294000062393,
+    "p95_seconds": 0.28763026000233366,
+    "min_seconds": 0.24608579999767244,
+    "max_seconds": 0.2886748000018997,
+    "sample_stdev_seconds": 0.022196622580699647,
+    "count_per_repeat": 64,
+    "unit": "sentences",
+    "aggregate_throughput_per_second": 236.16526648375446,
+    "latency_scope": "whole_selected_workload_not_individual_query"
+  }
+]

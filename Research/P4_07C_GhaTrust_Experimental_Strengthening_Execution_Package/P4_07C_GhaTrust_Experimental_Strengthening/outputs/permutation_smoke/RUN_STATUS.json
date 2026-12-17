@@ -1,0 +1,13 @@
+{
+  "stage": "P4_07C",
+  "status": "SMOKE_ONLY_NOT_SCIENTIFIC",
+  "backend": "hash-smoke",
+  "rows": 120,
+  "graph_alpha": 0.01,
+  "policy_frozen_unchanged": true,
+  "test_evaluation_authorized": false,
+  "changed_predictions_vs_text": null,
+  "improved_vs_text": null,
+  "worsened_vs_text": null,
+  "not_independent_validation": true
+}

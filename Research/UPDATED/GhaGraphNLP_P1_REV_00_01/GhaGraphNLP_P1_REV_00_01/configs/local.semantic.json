@@ -1,0 +1,60 @@
+{
+  "synthetic": false,
+  "sources": [
+    {
+      "path": "inputs/train.csv",
+      "partition": "train"
+    },
+    {
+      "path": "inputs/validation.csv",
+      "partition": "validation"
+    },
+    {
+      "path": "inputs/candidate_test.csv",
+      "partition": "candidate_test"
+    }
+  ],
+  "columns": {
+    "pair_id": "pair_id",
+    "language": "language",
+    "english": "english",
+    "local": "target",
+    "group_id": "overlap_group_id",
+    "document_id": null
+  },
+  "expected_counts": {
+    "Ewe": {
+      "train": 2803,
+      "validation": 316,
+      "candidate_test": 341
+    },
+    "Fante": {
+      "train": 2854,
+      "validation": 300,
+      "candidate_test": 337
+    },
+    "Ga": {
+      "train": 6589,
+      "validation": 744,
+      "candidate_test": 797
+    },
+    "Kusaal": {
+      "train": 2842,
+      "validation": 306,
+      "candidate_test": 344
+    },
+    "Twi": {
+      "train": 3473,
+      "validation": 412,
+      "candidate_test": 424
+    }
+  },
+  "char_threshold": 0.9,
+  "semantic_threshold": 0.95,
+  "min_chars": 20,
+  "batch_size": 128,
+  "semantic_embeddings": "outputs/p1_semantic_embeddings/semantic_embeddings.npz",
+  "semantic_manifest": "outputs/p1_semantic_embeddings/semantic_manifest.json",
+  "adjudications": null,
+  "historical": {}
+}

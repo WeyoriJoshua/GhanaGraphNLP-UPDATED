@@ -1,0 +1,1 @@
+{"e5":{"path":"inputs/historical/e5_query_metrics.csv","columns":{"query_id":"query_id","language":"language","direction":"direction","success_at_1":"success_at_1","reciprocal_rank":"reciprocal_rank"},"direction_map":{"en→local":"en_to_local","local→en":"local_to_en"}}}

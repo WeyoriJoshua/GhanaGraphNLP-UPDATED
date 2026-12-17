@@ -1,0 +1,45 @@
+{
+  "raw_sources": [
+    {
+      "language": "Ewe",
+      "path": "inputs/raw/Ewe.csv",
+      "english_column": "text",
+      "local_column": "label",
+      "revision": null,
+      "sha256": null
+    },
+    {
+      "language": "Fante",
+      "path": "inputs/raw/Fante.csv",
+      "english_column": "text",
+      "local_column": "label",
+      "revision": null,
+      "sha256": null
+    },
+    {
+      "language": "Ga",
+      "path": "inputs/raw/Ga.csv",
+      "english_column": "text",
+      "local_column": "label",
+      "revision": null,
+      "sha256": null
+    },
+    {
+      "language": "Kusaal",
+      "path": "inputs/raw/Kusaal.csv",
+      "english_column": "text",
+      "local_column": "label",
+      "revision": null,
+      "sha256": null
+    },
+    {
+      "language": "Twi",
+      "path": "inputs/raw/Twi.csv",
+      "english_column": "label",
+      "local_column": "text",
+      "revision": null,
+      "sha256": null
+    }
+  ],
+  "processed_config": "configs/local.json"
+}

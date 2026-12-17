@@ -1,0 +1,40 @@
+{
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu_description": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 20,
+  "total_ram_bytes": 34070847488,
+  "gpu": null,
+  "nvidia_driver_device_summary": "546.30, NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB",
+  "torch_cpu_threads": null,
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "torch": "2.5.1+cu121",
+    "sentence-transformers": "3.0.1",
+    "transformers": "4.44.2",
+    "huggingface-hub": "0.25.0",
+    "psutil": "7.2.2"
+  },
+  "rss_method": "psutil_current_process",
+  "sampling_interval_seconds": 0.1,
+  "observer_wall_seconds": 43.57857139999396,
+  "energy_status": "not_measured_no_energy_instrument",
+  "flops_status": "not_measured_no_operator_profiler",
+  "limitations": [
+    "RSS is current process only, sampled; brief peaks between samples may be missed.",
+    "CUDA peaks measure PyTorch allocator only, not total board VRAM or other applications.",
+    "CPU percent uses one core=100 percent and can exceed 100 on multithreaded workloads.",
+    "Phase timings synchronize CUDA when available and include monitor overhead.",
+    "Nested phase timings overlap: do not add them to estimate end-to-end runtime.",
+    "Warm benchmark repeats identical selected texts; not cold-start or single-query service latency.",
+    "No isolated energy, FLOPs, GPU utilization or retrospective graph-construction cost is claimed."
+  ]
+}

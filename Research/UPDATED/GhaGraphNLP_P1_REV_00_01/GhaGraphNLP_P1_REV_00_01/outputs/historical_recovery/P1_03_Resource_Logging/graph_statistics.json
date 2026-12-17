@@ -1,0 +1,20 @@
+{
+  "nodes": 97764,
+  "directed_typed_edges": 500650,
+  "node_types": {
+    "surface_token": 69225,
+    "sentence": 28533,
+    "language": 6
+  },
+  "relations": {
+    "contains_surface_token": 453556,
+    "belongs_to": 28533,
+    "translation": 18561
+  },
+  "weak_components": 1,
+  "largest_weak_component": 97764,
+  "isolated_nodes": 0,
+  "mean_undirected_neighbor_degree": 10.24201137433002,
+  "self_loop_edges": 0,
+  "scope": "Training graph; language hubs affect connectivity. No efficiency or semantic-quality claim."
+}

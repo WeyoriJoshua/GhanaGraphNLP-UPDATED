@@ -1,0 +1,13 @@
+{
+  "stage": "P4_07C",
+  "status": "POSTHOC_VALIDATION_DIAGNOSTIC_COMPLETE",
+  "backend": "e5",
+  "rows": 4155,
+  "graph_alpha": 0.01,
+  "policy_frozen_unchanged": true,
+  "test_evaluation_authorized": false,
+  "changed_predictions_vs_text": 571,
+  "improved_vs_text": 41,
+  "worsened_vs_text": 67,
+  "not_independent_validation": true
+}

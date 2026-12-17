@@ -1,0 +1,6 @@
+method,comparator,observed_difference_pp,bootstrap_ci95_lower_pp,bootstrap_ci95_upper_pp,bootstrap_replicates,cluster_count
+graph,text,0.4091,-0.0478,0.8366,1000,1133
+rewired_mean,text,0.1203,-0.2869,0.5365,1000,1133
+aligned_direct,text,11.6486,10.236,12.9336,1000,1133
+aligned_direct_char,text,12.3225,10.9182,13.6912,1000,1133
+aligned_direct_char,aligned_direct,0.6739,-0.1136,1.5199,1000,1133

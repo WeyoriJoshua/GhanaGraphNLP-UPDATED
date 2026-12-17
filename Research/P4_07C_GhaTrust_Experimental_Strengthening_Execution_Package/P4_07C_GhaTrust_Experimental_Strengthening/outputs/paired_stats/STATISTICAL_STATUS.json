@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_VALIDATION_ONLY",
+  "queries": 4155,
+  "clusters": 1133,
+  "replicates": 1000,
+  "confidence_intervals": "exploratory group-cluster bootstrap; reuse of validation labels and selection not accounted for",
+  "test_evaluation_authorized": false,
+  "results": [
+    {
+      "method": "graph",
+      "comparator": "text",
+      "observed_difference_pp": 0.4091,
+      "bootstrap_ci95_lower_pp": -0.0478,
+      "bootstrap_ci95_upper_pp": 0.8366,
+      "bootstrap_replicates": 1000,
+      "cluster_count": 1133
+    },
+    {
+      "method": "rewired_mean",
+      "comparator": "text",
+      "observed_difference_pp": 0.1203,
+      "bootstrap_ci95_lower_pp": -0.2869,
+      "bootstrap_ci95_upper_pp": 0.5365,
+      "bootstrap_replicates": 1000,
+      "cluster_count": 1133
+    },
+    {
+      "method": "aligned_direct",
+      "comparator": "text",
+      "observed_difference_pp": 11.6486,
+      "bootstrap_ci95_lower_pp": 10.236,
+      "bootstrap_ci95_upper_pp": 12.9336,
+      "bootstrap_replicates": 1000,
+      "cluster_count": 1133
+    },
+    {
+      "method": "aligned_direct_char",
+      "comparator": "text",
+      "observed_difference_pp": 12.3225,
+      "bootstrap_ci95_lower_pp": 10.9182,
+      "bootstrap_ci95_upper_pp": 13.6912,
+      "bootstrap_replicates": 1000,
+      "cluster_count": 1133
+    },
+    {
+      "method": "aligned_direct_char",
+      "comparator": "aligned_direct",
+      "observed_difference_pp": 0.6739,
+      "bootstrap_ci95_lower_pp": -0.1136,
+      "bootstrap_ci95_upper_pp": 1.5199,
+      "bootstrap_replicates": 1000,
+      "cluster_count": 1133
+    }
+  ]
+}

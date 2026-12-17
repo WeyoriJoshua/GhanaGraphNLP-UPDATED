@@ -1,0 +1,28 @@
+[
+  {
+    "parameter_count": 471517440,
+    "trainable_parameters": 0,
+    "parameter_storage_bytes": 1886069760,
+    "checkpoint_snapshot_logical_bytes": 3787092880,
+    "model": "sentence-transformers/LaBSE",
+    "status": "LOADED_FROZEN",
+    "max_seq_length": 256,
+    "torch": "2.5.1+cu121",
+    "device": "cuda",
+    "storage_device": "cpu_between_encoding_tasks",
+    "resolved_revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+  },
+  {
+    "parameter_count": 117653760,
+    "trainable_parameters": 0,
+    "parameter_storage_bytes": 470615040,
+    "checkpoint_snapshot_logical_bytes": 970254912,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "status": "LOADED_FROZEN",
+    "max_seq_length": 128,
+    "torch": "2.5.1+cu121",
+    "device": "cuda",
+    "storage_device": "cpu_between_encoding_tasks",
+    "resolved_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  }
+]

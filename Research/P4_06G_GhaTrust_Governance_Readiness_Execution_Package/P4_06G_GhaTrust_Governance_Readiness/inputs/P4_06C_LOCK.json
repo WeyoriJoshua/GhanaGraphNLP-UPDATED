@@ -1,0 +1,98 @@
+{
+  "stage": "P4_06C",
+  "status": "DEVELOPMENT_CONFIGURATION_LOCKED_TEST_BLOCKED",
+  "source_data": {
+    "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "validation_sha256": "92486c2296becffd973ea9f9caec4f9921410c449b4aad074c4e837335bfae96",
+    "inner_selection_sha256": "123be6ee789f63973a3e847a498880e293559a75712570f636db2a2b82c63999"
+  },
+  "retrieval_backend": "e5",
+  "encoder": "intfloat/multilingual-e5-base",
+  "encoder_revision": "UNPINNED_HF_REVISION_REQUIRES_RESOLUTION",
+  "source_sha256": {
+    "alignment_core.py": "c30a77957974f319858ebc2060d3c99f6cbb0ce09ecad9047f21639930ce60eb",
+    "p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "p2_05_reference.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+    "run_p2_matched.py": "c04c3f251a53fa8a5dfd71834c90e8d5f0c8a66cfa1f0f07f88a69995495735b"
+  },
+  "methods": {
+    "text": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "graph": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "rewired_mean": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.0,
+      "selected_folds": 2,
+      "selected_from": "three development inner selections"
+    },
+    "permuted": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.0,
+      "selected_folds": 2,
+      "selected_from": "three development inner selections"
+    },
+    "lexical": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "graph_lexical": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "aligned_direct": {
+      "graph_alpha": 0.06,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "aligned_direct_char": {
+      "graph_alpha": 0.06,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    }
+  },
+  "primary_method": "aligned_direct_char",
+  "primary_comparator": "text",
+  "primary_target_group_any_error": 0.1,
+  "nominal_alpha": 0.05,
+  "calibration_rule": "Validation only; strict margin > threshold; group-any-accepted-error Clopper-Pearson upper bound, Bonferroni over candidate thresholds per method-language-direction. Exploratory only, not a formal guarantee.",
+  "risk_unit": "accepted group with >=1 accepted query error",
+  "calibration_status": "AWAITING_VALIDATION_QUERY_LEVEL_SCORES",
+  "score_requirements": [
+    "method",
+    "language",
+    "direction",
+    "group_key",
+    "query_key",
+    "margin",
+    "success_at_1",
+    "candidate_count"
+  ],
+  "evidence_requirement": "Scores must be freshly computed on validation split using fixed train-only fitted retrieval and full within-language validation candidate pools. Do not reuse OOF train scores.",
+  "test_candidate_opened": false,
+  "test_evaluation_authorized": false,
+  "dataset_governance": "BLOCKED; historical exposure and licensing/linguistic provenance still need formal authorization",
+  "claim_scope": "retrospective development-only configuration; no held-out confirmation or deployment risk guarantee",
+  "remaining_blockers": [
+    "verify identical source/scoring to P4_02",
+    "pin E5 model revision/tokenizer",
+    "generate validation confidence evidence with fixed weights",
+    "fit calibration thresholds",
+    "complete governance/exposure attestation and declare test release separately"
+  ],
+  "configuration_sha256_pre_signature": "65a620de60afca812813e94ff211193f6922fc32fbcf8466486f155607f32e31"
+}

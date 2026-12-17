@@ -1,0 +1,115 @@
+{
+  "stage": "P4_06G",
+  "status": "EVIDENCE_AUDITED_TEST_BLOCKED",
+  "execution_timestamp_utc": "2026-11-24T13:56:45.054318+00:00",
+  "test_candidate_opened_by_this_script": false,
+  "test_evaluation_authorized": false,
+  "authorization_decision": "NOT_AUTHORIZED",
+  "frozen_policy_sha256": "8780ef80627ae8ab108f6398464e604a8b8944024081ae757a0ec5be103d6492",
+  "frozen_policy_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "historical_exposure_keyword_summary": {
+    "matching_rows": 108,
+    "distinct_paths": 79,
+    "literal_flag_counts": {
+      "candidate_test_evaluated_true": 0,
+      "candidate_test_evaluated_false": 45,
+      "definitive_test_authorized_true": 0,
+      "definitive_test_authorized_false": 8,
+      "freeze_status_blocked": 30
+    },
+    "caveat": "Keyword matches are not runtime access logs; flag counts may include quoted documentation and are not exhaustive."
+  },
+  "historical_source_keyword_summary": {
+    "matching_rows": 256,
+    "distinct_paths": 72,
+    "literal_flag_counts": {
+      "candidate_test_evaluated_true": 0,
+      "candidate_test_evaluated_false": 0,
+      "definitive_test_authorized_true": 0,
+      "definitive_test_authorized_false": 0,
+      "freeze_status_blocked": 3
+    },
+    "caveat": "Keyword matches are not runtime access logs; flag counts may include quoted documentation and are not exhaustive."
+  },
+  "gates": [
+    {
+      "gate": "Split structural integrity",
+      "status": "DOCUMENTED_PASS",
+      "basis": "split_audit_report.json; structural-only checks"
+    },
+    {
+      "gate": "Frozen model and acceptance policy",
+      "status": "DOCUMENTED_PASS",
+      "basis": "P4_06F manifest byte hash and P4_06C settings"
+    },
+    {
+      "gate": "Historical runtime test exposure",
+      "status": "UNRESOLVED",
+      "basis": "keyword searches and source safeguards; no full runtime-access attestation"
+    },
+    {
+      "gate": "Source provenance and licensing",
+      "status": "UNRESOLVED",
+      "basis": "license texts, permitted uses and source-by-source traceability not provided"
+    },
+    {
+      "gate": "Linguistic relevance assessment",
+      "status": "UNRESOLVED",
+      "basis": "no human adjudication protocol/results supplied"
+    },
+    {
+      "gate": "Domain/document/semantic leakage",
+      "status": "UNRESOLVED",
+      "basis": "exact and punctuation checks do not establish semantic separation"
+    },
+    {
+      "gate": "Institutional/owner authorization",
+      "status": "UNRESOLVED",
+      "basis": "no signed accountable approval supplied"
+    },
+    {
+      "gate": "Formal risk-control guarantee",
+      "status": "NOT_ESTABLISHED",
+      "basis": "independence and exchangeability assumptions unverified"
+    }
+  ],
+  "integrity_errors": [],
+  "evidence_inventory": [
+    {
+      "artifact": "P4_06F_FROZEN_POLICY_MANIFEST.json",
+      "sha256": "8780ef80627ae8ab108f6398464e604a8b8944024081ae757a0ec5be103d6492",
+      "bytes": 4480
+    },
+    {
+      "artifact": "P4_06F_AUTHORIZATION_REVIEW.json",
+      "sha256": "78fb4a7181370c69663f16a5d0cef8a6f6a24c7e9209efc7cb2f46f63d4938b5",
+      "bytes": 870
+    },
+    {
+      "artifact": "P4_06C_LOCK.json",
+      "sha256": "85896f15fbd5c190a70b2f50e96d44a45b4d3ee2e95f5a064a5c7a3bd6e163dd",
+      "bytes": 3990
+    },
+    {
+      "artifact": "split_audit_report.json",
+      "sha256": "ccc3d70b3a3e8ca982685c90c4344f8a68970b6fcccdbe59031103e55b0dc8c9",
+      "bytes": 3683
+    },
+    {
+      "artifact": "P4_06A_Execution_Evidence.csv",
+      "sha256": "f8081935283a1ab8fdc5c97765e1ee8c76325baaec1174d21db96cdbe10a3e93",
+      "bytes": 21955
+    },
+    {
+      "artifact": "P4_06A_Historical_Exposure_Search.csv",
+      "sha256": "acf92f1b1bb17b21ee8b91ae37bd4cb60aa9d17a7e50f8a624a48e2ecd3c6030",
+      "bytes": 63092
+    }
+  ],
+  "limitations": [
+    "Search results are not proof of no historical exposure.",
+    "A dataset partition filename does not establish legal permission or independent test status.",
+    "This script cannot approve test access, even when all machine-checkable checks pass.",
+    "Formal research/owner approval and documentation are separate from computational integrity."
+  ]
+}
