@@ -1,0 +1,26 @@
+{
+  "stage_status": "DEVELOPMENT_BASELINES_COMPLETED",
+  "candidate_test_evaluated": false,
+  "neural_training_performed": false,
+  "definitive_test_authorized": false,
+  "artifact_sha256": {
+    "baseline_report.json": "18fd5348e6bf606c83a1db1e24a02ee337bd5ec9bf76e2facc9b180d0d73f3bb",
+    "Ewe_en_to_local_character_tfidf_scores.npz": "93e0c1c6cab06f3c96f318cc6f9f46df25ca9761a02c8d328e1572bd660a7d3c",
+    "Ewe_local_to_en_character_tfidf_scores.npz": "a27253317a73795a003644b3dbbe1400ff72eb643b2566c015c03d51bbff125e",
+    "Fante_en_to_local_character_tfidf_scores.npz": "905f5d0a951ab409c991faba888773c43744bd55b01999c76edecebf578cdcc7",
+    "Fante_local_to_en_character_tfidf_scores.npz": "c6c9a1121e0924cf0c5335c666c7fd8fb36c40803b1a2e5bcfd38b368cbf3916",
+    "Ga_en_to_local_character_tfidf_scores.npz": "8e6fb8c6f6e073b91538a0cca38cb695d01f941e08f0814bcd23e9a1d532c498",
+    "Ga_local_to_en_character_tfidf_scores.npz": "97ef38e13811bf71ff27b4a9e276963cd5bf255fba09824751eaa8e8c982df21",
+    "graph_statistics.json": "7cb6aceafca5438040f3f1cf8c62b4ad1b1a86356b8aa6c01e626e7bd5e4e752",
+    "Kusaal_en_to_local_character_tfidf_scores.npz": "b029c1e3c44a1653d33cee15dc9d7dc695c426d222e044e6ab525bf190bad701",
+    "Kusaal_local_to_en_character_tfidf_scores.npz": "402c10ab82da8739b6f15ca85eef252ee0ff3de6256407563fcc6b3152e53547",
+    "macro_metrics.csv": "cddd26a861f081d6e47ca305ba89054f46b1bfbf22f08eb1810fe8a81a473656",
+    "node_degrees.csv": "4391e17509063295dc28637390e7c4f859d3ed0bb169171ec5b383e30f3bdf4d",
+    "query_metrics.csv": "3b0f5c64243f194fbad1491455d397cdb3138e7223894846f35fb8ada05d22ca",
+    "task_metrics.csv": "afa1431e5f4ced2916ecd2fb45bf0246393ffd336661a2d968faf7b4529561bb",
+    "tfidf_vocabulary_idf.csv": "92c67c47934317ae3e5007f239f6526bbbb7789c4f8fd080219caf9d9b064d44",
+    "top10_predictions.csv": "84aeb27f28b1baf9c133c089fe7680573924e7e7b012606fdb0723308b055c7a",
+    "Twi_en_to_local_character_tfidf_scores.npz": "b0198a3f4ab103b2709a50335ad37b61ae8a5340c51b937e772704725235ba03",
+    "Twi_local_to_en_character_tfidf_scores.npz": "508f8a804edd6631a5168bf8b749bfc814f9e382efd90ea4cfd25a1a7f23204b"
+  }
+}

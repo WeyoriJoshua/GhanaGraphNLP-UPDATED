@@ -1,0 +1,38 @@
+{
+  "protocol": "P1_03_v1.0",
+  "partition": "validation",
+  "batch_size": 64,
+  "bootstrap_iterations": 1000,
+  "seed": 20261102,
+  "tfidf": {
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 2,
+    "max_features": 200000,
+    "lowercase": false,
+    "sublinear_tf": true
+  },
+  "encoders": [
+    {
+      "model_id": "sentence-transformers/LaBSE",
+      "enabled": false,
+      "revision": null,
+      "local_path": null,
+      "allow_download": false,
+      "batch_size": 16,
+      "max_seq_length": 256
+    },
+    {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "enabled": false,
+      "revision": null,
+      "local_path": null,
+      "allow_download": false,
+      "batch_size": 32,
+      "max_seq_length": 128
+    }
+  ]
+}

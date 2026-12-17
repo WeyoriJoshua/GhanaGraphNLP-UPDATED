@@ -1,0 +1,6 @@
+# No automatic installation. Use an isolated research environment if dependencies are missing.
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+# Optional frozen encoders: torch, sentence-transformers, huggingface-hub
+# Tested CPU reference versions: numpy 2.3.5, scipy 1.17.0, scikit-learn 1.8.0.

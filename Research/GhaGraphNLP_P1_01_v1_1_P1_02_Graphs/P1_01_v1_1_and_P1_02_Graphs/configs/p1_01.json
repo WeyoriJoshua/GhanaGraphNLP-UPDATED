@@ -1,0 +1,19 @@
+{
+  "protocol": "P1_01_v1.1",
+  "input_run": "inputs/p1_00",
+  "seed": 20261102,
+  "ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test_candidate": 0.1
+  },
+  "ratio_tolerance": 0.03,
+  "historical_exposure_status": "unresolved_previously_used_corpus",
+  "partition_status": "PROVISIONAL",
+  "near_duplicate_policy": "retain_all_text_group_all_nonempty_punctuation_fingerprints",
+  "review_record": {
+    "reviewer": "Joshua Akowuje Weyori",
+    "basis": "User reports having inspected punctuation and confirms it should be retained. No row-level translation certification inferred.",
+    "date": "2026-11-02"
+  }
+}

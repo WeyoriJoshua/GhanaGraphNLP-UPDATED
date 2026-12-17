@@ -1,0 +1,86 @@
+{
+  "protocol": "P1_03_v1.0",
+  "partition": "validation",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "input_graph_gate_sha256": "38342d8d89f1c7d367b59131a17c90c894fbdd41fab54cae9640df27bbd5bd61",
+  "config_sha256": "319e87bcfcd75893daf7b16e0735ec7465ac6ab3338a9ce7a60978b1cf8f253f",
+  "code_sha256": "84911971fb1173241e65e125b6f295b48933d51d365334c2664e260eed338b98",
+  "environment": {
+    "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.5.2"
+  },
+  "tfidf_fit_unique_training_texts": 28524,
+  "tfidf_features": 200000,
+  "tfidf_fit_seconds": 6.137210000000778,
+  "graph_statistics": {
+    "nodes": 97764,
+    "directed_typed_edges": 500650,
+    "node_types": {
+      "surface_token": 69225,
+      "sentence": 28533,
+      "language": 6
+    },
+    "relations": {
+      "contains_surface_token": 453556,
+      "belongs_to": 28533,
+      "translation": 18561
+    },
+    "weak_components": 1,
+    "largest_weak_component": 97764,
+    "isolated_nodes": 0,
+    "mean_undirected_neighbor_degree": 10.24201137433002,
+    "self_loop_edges": 0,
+    "scope": "Training graph; language hubs affect connectivity. No efficiency or semantic-quality claim."
+  },
+  "encoder_statuses": [
+    {
+      "model": "sentence-transformers/LaBSE",
+      "status": "NOT_RUN_DISABLED"
+    },
+    {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "status": "NOT_RUN_DISABLED"
+    }
+  ],
+  "macro_validation_results": [
+    {
+      "model": "character_tfidf",
+      "aggregation": "equal_weight_5_languages_x_2_directions",
+      "tasks": 10,
+      "success@1": 0.24422932072912898,
+      "success@5": 0.29987571805816327,
+      "success@10": 0.32566938982188126,
+      "recall@10": 0.32566938982188126,
+      "mrr": 0.2769289775394588,
+      "ndcg@10": 0.28225512356815113
+    },
+    {
+      "model": "random_exact_expectation",
+      "aggregation": "equal_weight_5_languages_x_2_directions",
+      "tasks": 10,
+      "success@1": 0.0027086080394808087,
+      "success@5": 0.013543011459894037,
+      "success@10": 0.02708595107601299,
+      "recall@10": 0.027080174836496673,
+      "mrr": 0.017459315658053434,
+      "ndcg@10": 0.012304645324399947
+    }
+  ],
+  "query_metric_rows": 8310,
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "status": "DEVELOPMENT_BASELINES_COMPLETED",
+  "limitations": [
+    "Validation-only exploratory results, not definitive test claims.",
+    "Character TF-IDF measures orthographic overlap and cannot establish cross-lingual semantic quality.",
+    "Bootstrap intervals are query-group uncertainty conditional on observed relevance and fixed encoder; not training-seed uncertainty.",
+    "success@k means at least one observed positive; recall@10 is fraction of all observed positives retrieved.",
+    "Random is an analytic expectation, not a sampled ranking or neural result.",
+    "Disabled encoders are not evaluated; no scores are fabricated.",
+    "Graph statistics reflect language hubs and surface-token segmentation.",
+    "Original licence and review limitations remain."
+  ]
+}

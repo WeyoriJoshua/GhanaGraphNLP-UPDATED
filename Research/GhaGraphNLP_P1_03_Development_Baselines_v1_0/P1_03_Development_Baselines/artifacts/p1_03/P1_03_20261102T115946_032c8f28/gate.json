@@ -1,0 +1,26 @@
+{
+  "stage_status": "DEVELOPMENT_BASELINES_COMPLETED",
+  "candidate_test_evaluated": false,
+  "neural_training_performed": false,
+  "definitive_test_authorized": false,
+  "artifact_sha256": {
+    "task_metrics.csv": "181282a33d3549707911cecdf52c6f79482c0a5a7dc5fa98d645ff2ac9343ef7",
+    "tfidf_vocabulary_idf.csv": "5003516569f26b74c5a982e3e9369dc1224a0152732844ad27d745d0782a7acf",
+    "node_degrees.csv": "4391e17509063295dc28637390e7c4f859d3ed0bb169171ec5b383e30f3bdf4d",
+    "Twi_en_to_local_character_tfidf_scores.npz": "c3e4e7416e9b2b49d22947ecb66564a735701edbf9a56fcfc1a5bfa733de63b5",
+    "Fante_en_to_local_character_tfidf_scores.npz": "02d1bde9f523a4e4c00c941630402ae034fa5a73f29d8fb3eac20b39123cfa29",
+    "Kusaal_en_to_local_character_tfidf_scores.npz": "7296ae83536cd53605dfbe73258926b87456c4b3023c9437d1391e2c516c340e",
+    "Ga_en_to_local_character_tfidf_scores.npz": "622264209f0ba13a42d479736f91921101cc1d9bbfda9b56acedb4a275391632",
+    "Ewe_en_to_local_character_tfidf_scores.npz": "c9361c9ed987c89fa93e61b08adc6172ea1e8fdc32e5337f5de02b026ee193f4",
+    "Kusaal_local_to_en_character_tfidf_scores.npz": "aa07132c6f80f8785f966e654e1837bf8c173af588f1fbdbc783c7df3c5bf0ed",
+    "Twi_local_to_en_character_tfidf_scores.npz": "f8c92de5d527643eff0e431f4c0294798d7911fe832c09075cd39a4a48a145d4",
+    "top10_predictions.csv": "8294e5a24fdb1182a4fe01dbd9dadc02cde2552c25e71216ce039bef8be794a1",
+    "Fante_local_to_en_character_tfidf_scores.npz": "0887d070dc69b372961554df7d5def71f839cc4ab34d4aecdc6b1ea5ed5cfcf9",
+    "query_metrics.csv": "9568046c9beea5e9ffb30aa6395d41af3e82670a46969a537943c9546399854a",
+    "graph_statistics.json": "ff0a26e0dd5244f29564d86b2d0c8395c0f860d2d9f136e05b9daf7bdf41b004",
+    "macro_metrics.csv": "a23ace48c29166e5c795fafb3545063785d88c55e66ec5f45acb2ce7ec6039df",
+    "Ewe_local_to_en_character_tfidf_scores.npz": "0ecb4defc901fc894f767ca1ab9f93057b09e7a4dde55469d17b11e1662cb3a7",
+    "Ga_local_to_en_character_tfidf_scores.npz": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline_report.json": "f98f4a3efab9efb30036920ae1a9c1b43313dca702c924a958bd4a51b7d64d69"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "technical_status": "PASS_WITH_DOCUMENTED_EXCLUSIONS",
+  "benchmark_release_status": "BLOCKED",
+  "training_authorized": false,
+  "source_hashes": {
+    "Ewe": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+    "Fante": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+    "Ga": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+    "Kusaal": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+    "Twi": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9"
+  },
+  "config_sha256": "4c6278c7d4ceaec7f58add70ec8b9c785958e0081e637dcb0824de027589c333",
+  "artifact_sha256": {
+    "source_manifest.json": "b5a0fa1a3b5607cef56451bcb3f0c2e9c9fcc088a4845bb8c7de8c2158af1fa4",
+    "audit_report.json": "e2c1947073563ce3a3e0c18f0c9ade9a4a79bdf5310c489782332347dfb5c5a5",
+    "extra_fields_review.csv": "471554f93927fb16cec191b8a32b866f228395ebfd432c9af99cf60e38960015",
+    "raw_records.csv": "e45c059c8da1df2cee82241c041672b0ce0fc77cdbebe4503844484cbf5e6c4d",
+    "overlap_groups.csv": "0bc8963728f0e2d57fe25315a7cc591172a0958e30d045b19a70f2a4afe383bd",
+    "cleaning_ledger.csv": "8952411f4b4ba116095f20f9b7c340046fa5f5e45e123771132addd2a00f0de9",
+    "duplicate_membership.csv": "5a124608b88d90633b338d57ed99193e761815302e47b9c890dc9a286eda130b",
+    "prepared_pairs.csv": "7da4ec1c3af0e521ed144f7748382edd221d20bad7ea6edf435ade4c6fe3d255",
+    "ambiguity_review.csv": "1e51f59795b1134785b172f403b44e6029b6958dec2f066f0850e87b4ff37653",
+    "quarantine.csv": "ab6a1cf7dab9ff651ce9c0b620f71187838fb761c3103711285e7bcd38ceb3ea"
+  },
+  "limitations": [
+    "Dataset licence identifier and permissions unresolved; do not infer paper licence applies to data.",
+    "Publisher paper reports 41,513 pairs; uploaded snapshot has 22,964; equivalence not established.",
+    "Download date/repository revision and file provenance binding pending.",
+    "Alternative fields preserved, not evaluated as accepted translations.",
+    "Observed multi-positive links and identical-text pairs need benchmark policy review.",
+    "Expert review remains a later blueprint requirement before release, not certified here.",
+    "Splits, prior test exposure and graph information boundaries require separate validation."
+  ]
+}
