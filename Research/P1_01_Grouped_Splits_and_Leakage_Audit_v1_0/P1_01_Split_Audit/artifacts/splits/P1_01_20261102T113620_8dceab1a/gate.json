@@ -1,0 +1,20 @@
+{
+  "split_structure_status": "PASS",
+  "freeze_status": "BLOCKED",
+  "training_authorized": false,
+  "artifact_sha256": {
+    "candidates.csv": "99df1fc18a61cb1e79668be4465398f90c8fc267f4d28b5f50fe7614d6159f77",
+    "leakage_checks.csv": "95bb36036e94bca51b7227fb2e18b6c366a37585d456e0bdaa510c618938b9ff",
+    "near_duplicate_review.csv": "3868bf8b6048586fa46ac58b7e4c03658d8b94324ec67e0208fec39f94ed39db",
+    "observed_qrels.csv": "ee55c81a83b0e1cbc64c989920570bf77d5516201325bbf2d4559d8fce36f7c1",
+    "partition_statistics.csv": "008b86b2597567f6c31230762413c1ba4d57f2d31deab8906f7fd0232438a538",
+    "queries.csv": "0f3d64983dbabcb699b79fcfb593dc7c635e7697513ed539fd4f78d56696f37f",
+    "split_audit_report.json": "676c5cd2ff3f643fa1f61fa1104b33f92b04b3588251b4b9b53676e5033d9f5f",
+    "split_manifest.csv": "22ab976a4db3bad7f320642bdaeb6e201c46a8e7ee5e8ac2e9c7e4f85790b90e",
+    "test_candidate.csv": "4b59c19a27a13ba2dc7435604a4defca72e4e8c960e6960c319b68c69c7c0ec0",
+    "train.csv": "1a2b885d5fc2e0a41b226e819d2bf7133f97ee1885d6ef48421bb329eb66025b",
+    "validation.csv": "701601600cd25702b0fdbe4010ff2c3f8f0a8a03f598194365dae7f7e579e181"
+  },
+  "input_gate_sha256": "5805db52fdf9085eec0de86eb3caed1819fa04fe23d77affff0d584631b4b87a",
+  "config_sha256": "2017ca3b6eeecac8ec9b8fbda0cd0907481b5b80e87fd5a0812683d4f7e100e1"
+}
