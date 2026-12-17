@@ -1,0 +1,22 @@
+# P2_REV_BATCH_C — C1 evidence lock and intake (not a protected evaluator)
+
+From the existing Windows project root, extract `P2_REV_BATCH_C_tools.zip` with `Expand-Archive -Path ".\P2_REV_BATCH_C_tools.zip" -DestinationPath "." -Force`, then run `python -u .\P2_REV_BATCH_C\run_batch.py`.
+
+The runner validates the exact development archive, cache configuration/status, normalization status and Batch A/B archive hashes, including inner artifact hashes. It writes `outputs/P2_REV_BATCH_C/C_INTAKE_STATUS.json`. With no intake data, both populations correctly report `NOT_SUPPLIED`; this is not failure and does not constitute evaluation. No dependencies, E5 inference, training, or protected scores are produced. Existing caches and previous experiments are not changed. Reruns refresh only the preflight report.
+
+## Data intake (local, not for upload by default)
+
+If available, place `protected.csv`, `protected_provenance.json`, `external.csv`, `external_provenance.json` in `P2_REV_BATCH_C/intake/`. Protected = genuinely untouched held-out data, potentially Paper 1's reserved partition; external = independent population/domain not used in development. These must not be manufactured by splitting the already-used Paper 2 development data. The script supports paired bilingual CSVs with the historical schema; for an externally defined candidate pool or multiple judgments outside observed translations, document the format and do not force it into this template. The required CSV columns are `pair_id,language,english,target,overlap_group_id,partition`, with `partition` equal to `protected` or `external` respectively. Preserve original identifiers and global overlap groups. Provenance JSON must describe the real source and access history. Fill the supplied JSON template separately for each population; calculate its CSV SHA256 with `Get-FileHash`. The preflight reports normalized exact overlap counts without exporting texts. Exact disjointness is necessary but not sufficient; near duplicates, semantic equivalence, cross-paper access, permissions and candidate construction must be reviewed before scoring. An exact overlap is a review blocker, not an instruction to silently discard rows. Keep raw data and judgments local unless permitted to share. Upload only the status JSON and permissible provenance/partition summaries.
+
+## Prospective protocol decision
+
+N1 is the primary development condition. All three N1 inner-selected fixed-baseline configurations agree on alpha=.06, beta=.03, gamma=0. Propose these as a locked prospective replication rule, with a separate active gamma=.01 diagnostic; approve and timestamp before any protected scores are generated. A zero graph coefficient makes R2 and R1 identical by construction: the active probe is indispensable to assessing structural sensitivity. If full-fitting tuning is preferred, complete and lock it using development only before inspecting any held-out outcomes. Choose practical effect margins from a substantive application cost/benefit argument, not the observed intervals. The development grid, perturbations, relevance semantics, multiplicity family, candidate rules, metric averaging, group resampling and no-retuning rule must be frozen. Report no general graph-necessity claim.
+
+## Remaining C gates
+
+1. C1 evidence lock and source intake (this script).
+2. C2 exact/near-duplicate review, access-history and cross-paper provenance (requires real manifests); independent external and protected evaluation, with scorer and evaluation code tested against the supplied schema before use.
+3. C3 blinded linguistic adjudication of sampled retrieval cases: native-language reviewers, randomized method presentation, independent relevance/translation judgments, adjudication and agreement reporting. The supplied CSV is a blank schema, not judgments. Document reviewer permissions, sample design and any unavailable languages.
+4. C4 manuscript reconstruction, reproducibility supplement, novelty and related-work verification and claim register. General CSUF validation remains limited to the strong synthetic mechanisms; noise/partial redundancy/capacity stress tests and a justified equivalence margin remain outstanding. The optional selector is not reimplemented; do not claim prediction of conditional benefit.
+
+This package does not perform steps 2–4 and never declares publication readiness. No protected or external population was available in the reference run.

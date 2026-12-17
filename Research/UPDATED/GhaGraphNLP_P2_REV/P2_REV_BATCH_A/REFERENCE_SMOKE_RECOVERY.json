@@ -1,0 +1,23 @@
+{
+  "macro_match": true,
+  "non_timing_artifact_hashes_match": {
+    "BATCH_CONFIG.json": true,
+    "boundary_audit.csv": true,
+    "calibration_diagnostics.csv": true,
+    "contrasts.csv": true,
+    "inner_weight_selection.csv": true,
+    "intervention_diagnostics.csv": true,
+    "query_ranks.csv": true,
+    "task_contrasts.csv": true,
+    "task_metrics.csv": true
+  },
+  "recomputed_outer_tasks": 1,
+  "removed_before_resume": [
+    "BATCH_A_STATUS.json",
+    "outer2_eval_Twi_local_to_en.json",
+    "outer2_eval_Twi_local_to_en.csv"
+  ],
+  "resumed_audit_passes": 20,
+  "scope": "SMOKE_ONLY_NOT_RESEARCH",
+  "selected_weights_match": true
+}

@@ -1,0 +1,9 @@
+cohort,language,direction,queries,candidates,fit_pairs
+exact_screened,Ewe,en_to_local,1012,1012,2803
+conservative_sensitivity,Ewe,en_to_local,956,956,2803
+exact_screened,Ewe,local_to_en,1012,1012,2803
+conservative_sensitivity,Ewe,local_to_en,956,956,2803
+exact_screened,Twi,en_to_local,1012,1012,3473
+conservative_sensitivity,Twi,en_to_local,956,956,3473
+exact_screened,Twi,local_to_en,1012,1012,3473
+conservative_sensitivity,Twi,local_to_en,956,956,3473

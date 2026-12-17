@@ -1,0 +1,77 @@
+{
+  "artifacts": {
+    "BATCH_CONFIG.json": "f9523b32bda08d66f3e3cfc18ea26d08acb4c27681242b3abfcb3f023c8eb656",
+    "contrasts.csv": "e431cb356687f4dbc0d16553f76a9d66483d4e44f7199a132a2fbe60c71855d1",
+    "coverage.csv": "95bf35063e52a0c2b98223956164214ae388023ab8e2a09523230814d0ea8cb2",
+    "inner_weight_selection.csv": "a03f39d19d81972d26eeb14fbc90b32edfdee86920ac8b34973ed56f2cfc320d",
+    "query_ranks.csv": "f101c6af04bc55ab916c5a7165d5bd7ee56ba3db25bf8578eec6ade785c02f26",
+    "rewire_diagnostics.csv": "523e847ec76cbea6f9bce86f508ee09c940ab6522dbfa70e264e37e237ca2b5b",
+    "subset_counts.csv": "f15e019bbd5f8309f09f2a4c6999d7088c1b582e79226bbb547d790de5620656",
+    "subset_nesting.csv": "ac82f37dedecad4a9c9a4569eefa7e8fa2c69d7bf32f8494685ffad2ee2da650",
+    "synthetic_replications.csv": "359d4e60a41301b1e5586358e069f9d6144955d36481c02dc7c8b4a73bf6cf06",
+    "synthetic_summary.csv": "2c70af69c40834bd012ba5f87d7cc1c71d3b86632b971daf917bdd3d6661959b",
+    "task_metrics.csv": "32f058b13908e9a93d9b2ee964250d7ed018fb705eb1d53b3907382a42bfbcba"
+  },
+  "conditions": 10,
+  "config": {
+    "batch_a_sha256": null,
+    "bootstrap": 200,
+    "cache_status_sha256": "413aedae7f39845cec20f6ef26fb877e980f82dd25cb1de8c3999695481c630a",
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "grid": [
+      0.0,
+      0.003,
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "nulls": 20,
+    "probe": 0.01,
+    "scope": "SMOKE_ONLY_NOT_RESEARCH",
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "sources": {
+      "empirical.py": "73b05edc695f515f6036b5288014b71b1d31558f535083b089f8d0c6fc489017",
+      "run_batch.py": "1d5df4184fb700f293d04df0be81619996420c91ea384343585dde936efcebcb",
+      "synthetic.py": "234860723f40e2be7e084c14b9ca4263cd6d3c433bc1049d33068b88c46c0634"
+    },
+    "synthetic_bootstrap": 200,
+    "synthetic_reps": 3,
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0"
+    }
+  },
+  "external_population": "NOT_AVAILABLE_NOT_RUN",
+  "full_fit_rank_anchor_disagreements": {},
+  "groups": 151,
+  "limitations": [
+    "Primary N1 historical minmax only; R-FIX only, not joint reoptimization or alternate scaling. Reduced-supervision experiment is not independent domain shift.",
+    "All fractions use identical fixed query/candidate pools; nested groups are selected within each fitting partition by common SHA256 order. R3/R4 average 20 null scores before ranking, fixed authentic-selected coefficient; probe is descriptive. Empty reduced tasks use zero supplemental scores.",
+    "Seed means conditional on three fixed subsets; group bootstrap holds fitted estimators fixed; intervals pointwise, exploratory.",
+    "Synthetic scenarios use explicit two-hop weighted graph and matched lexical evidence. Claim rule tests positive residual and specificity against both nulls, not graph computational necessity. Oracle coverage is conditional on sampled evaluation features; synthetic task simplicity limits external validity.",
+    "External data and protected evaluation absent. No human validation."
+  ],
+  "outer_queries_per_condition": 692,
+  "paired_and_interaction_contrasts": 79,
+  "protected_evaluation": "NOT_RUN",
+  "scope": "SMOKE_ONLY_NOT_RESEARCH",
+  "synthetic_replications": 24,
+  "synthetic_scenario_domains": 8,
+  "tuning_rows": 2700,
+  "verification": "PASS: inventory, nesting, hash provenance, rank bounds, tuning replay, grouped contrast replay, synthetic inventory, degree receipts"
+}

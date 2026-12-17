@@ -1,0 +1,28 @@
+{
+  "alpha": 0.06,
+  "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+  "beta": 0.03,
+  "bootstrap": 2000,
+  "candidate_test_scored": false,
+  "engine_sha256": "a6524bd0d7f22a979a03673fb7d7653ef9da01b8d14d82a80424a3c7195a16ba",
+  "evidence_sha256": "8de88c6b0b9b44ad2af7ed92ef80fd67de275aab30643e2192d13990fbaef055",
+  "fit_pairs": 18561,
+  "gamma": 0.0,
+  "normalization": "N1",
+  "null_replicates": 20,
+  "probe_gamma": 0.01,
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "scope": "EXTERNAL_DIAGNOSTIC_NOT_CONFIRMATORY",
+  "seed": 20261209,
+  "source_sha256": "d9497df2e8888d0b5d471c2afeb8b96d26bf0c6f33ef0836c9b93104d008fca0",
+  "versions": {
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.11.0+cu126",
+    "transformers": "5.22.2"
+  }
+}

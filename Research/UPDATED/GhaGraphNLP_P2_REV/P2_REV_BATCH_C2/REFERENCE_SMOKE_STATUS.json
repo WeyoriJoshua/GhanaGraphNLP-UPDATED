@@ -1,0 +1,127 @@
+{
+  "artifacts": {
+    "CONFIG.json": "08f366650bb1cacdb37973b8e5c85b3cbd7094ed3f6fb3d3873450cc7af29bc9",
+    "contrasts.csv": "f4c106a992b19f4b0893a8525bdbda727b322480bf467c3c998c27a60e887d25",
+    "query_ranks.csv": "0bcc3c1be97b7836c6f985d3b2dff9afc961e7f49360998f6bd3242a6c1a9b64",
+    "rewiring_diagnostics.csv": "b8b1cf9ba38a72973ccd72273d0425d6429357cda5d95b2f09a56d7750703322",
+    "task_inventory.csv": "f7f34830be0de817485a04200ab11a9f5a6cee2aa078179acf12652d5431bb81",
+    "task_metrics.csv": "04d36270e258376062a224c27f7c8841792569db43bf0012232f1788064784e1"
+  },
+  "config": {
+    "alpha": 0.06,
+    "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+    "beta": 0.03,
+    "bootstrap": 2000,
+    "candidate_test_scored": false,
+    "engine_sha256": "a6524bd0d7f22a979a03673fb7d7653ef9da01b8d14d82a80424a3c7195a16ba",
+    "evidence_sha256": "8de88c6b0b9b44ad2af7ed92ef80fd67de275aab30643e2192d13990fbaef055",
+    "fit_pairs": 388,
+    "gamma": 0.0,
+    "normalization": "N1",
+    "null_replicates": 20,
+    "probe_gamma": 0.01,
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "scope": "SMOKE_ONLY_NOT_RESEARCH",
+    "seed": 20261209,
+    "source_sha256": "d9497df2e8888d0b5d471c2afeb8b96d26bf0c6f33ef0836c9b93104d008fca0",
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0"
+    }
+  },
+  "flat_rank_disagreements": 0,
+  "flat_raw_max_abs_error": 0.0,
+  "flat_top1_disagreements": 0,
+  "limitations": [
+    "No candidate test scoring. FLORES+ prior Paper 1 evaluation and unresolved semantic review.",
+    "Training-only fitting, fixed development-derived N1 coefficients; R2 is identical to R1 by construction. Active probe is descriptive, not a tuned deployment policy.",
+    "Mean normalized control scores over 20 draws before ranking; not a uniform null.",
+    "Cohorts overlap; report separately; 95% group bootstrap intervals are pointwise, conditional, exploratory. No cross-cohort independence assumption.",
+    "Observed translations as positives; candidate pools differ between cohorts; no pure domain-shift attribution."
+  ],
+  "macro": {
+    "conservative_sensitivity/EG_probe": {
+      "hit10": 0.5535714285714286,
+      "mrr": 0.24439953072430104,
+      "success": 0.11607142857142858
+    },
+    "conservative_sensitivity/R0": {
+      "hit10": 0.5535714285714286,
+      "mrr": 0.25188995723631946,
+      "success": 0.13392857142857142
+    },
+    "conservative_sensitivity/R1": {
+      "hit10": 0.6875,
+      "mrr": 0.3041371117947409,
+      "success": 0.1517857142857143
+    },
+    "conservative_sensitivity/R2": {
+      "hit10": 0.6875,
+      "mrr": 0.3041371117947409,
+      "success": 0.1517857142857143
+    },
+    "conservative_sensitivity/probe_F": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.29610913899405966,
+      "success": 0.14285714285714285
+    },
+    "conservative_sensitivity/probe_G": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.29610913899405966,
+      "success": 0.14285714285714285
+    },
+    "conservative_sensitivity/probe_P": {
+      "hit10": 0.6875,
+      "mrr": 0.3006492636640356,
+      "success": 0.14285714285714285
+    },
+    "conservative_sensitivity/probe_RW": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.2940794676169618,
+      "success": 0.14285714285714285
+    },
+    "exact_screened/EG_probe": {
+      "hit10": 0.5535714285714286,
+      "mrr": 0.24439953072430104,
+      "success": 0.11607142857142858
+    },
+    "exact_screened/R0": {
+      "hit10": 0.5535714285714286,
+      "mrr": 0.25188995723631946,
+      "success": 0.13392857142857142
+    },
+    "exact_screened/R1": {
+      "hit10": 0.6875,
+      "mrr": 0.3041371117947409,
+      "success": 0.1517857142857143
+    },
+    "exact_screened/R2": {
+      "hit10": 0.6875,
+      "mrr": 0.3041371117947409,
+      "success": 0.1517857142857143
+    },
+    "exact_screened/probe_F": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.29610913899405966,
+      "success": 0.14285714285714285
+    },
+    "exact_screened/probe_G": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.29610913899405966,
+      "success": 0.14285714285714285
+    },
+    "exact_screened/probe_P": {
+      "hit10": 0.6875,
+      "mrr": 0.3006492636640356,
+      "success": 0.14285714285714285
+    },
+    "exact_screened/probe_RW": {
+      "hit10": 0.6696428571428571,
+      "mrr": 0.2940794676169618,
+      "success": 0.14285714285714285
+    }
+  },
+  "query_condition_records": 224
+}
