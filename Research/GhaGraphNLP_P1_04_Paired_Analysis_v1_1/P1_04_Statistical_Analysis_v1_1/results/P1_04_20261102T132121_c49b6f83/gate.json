@@ -1,0 +1,18 @@
+{
+  "stage_status": "VALIDATION_PAIRED_ANALYSIS_COMPLETED",
+  "candidate_test_evaluated": false,
+  "neural_training_performed": false,
+  "artifact_sha256": {
+    "paired_comparisons.csv": "3c9d243fb62d132d08980de198c48390109c12a661b921ea9637612b1135229a",
+    "task_sizes.csv": "6fb183e2722ea9e6f0e8cbdf4a69fcd592a776570792e3711bf35858749e4c82",
+    "resource_environment.json": "21dd648cb91e8b74571f63b4ce7382918c434b4d2048e2a9b4c61c7d9261a726",
+    "macro_metrics.csv": "9df1a04f7193e2f6826f9c5bbce1b9baeb9ff82d32e81a196e1abb3a419d4514",
+    "task_metrics.csv": "ab0406b3e1be4fa0796c5edefa3a7850067959db2cbf6bed3cba29a82ff124c1",
+    "resource_phases.csv": "f6331831cbc386139a87fa5ad29de67bf683d23a15c3e864623fd92ea3d40c68",
+    "analysis_report.json": "815136112b1fe6683b36358e10ea6b69034fc496ea51e6ddcd4911546e3b7c68",
+    "README.md": "e4ce01f132b66724e2dfb4f00445fcdc280fa2a681804ecaf71e75d3cadf5a2a",
+    "language_metrics.csv": "6e2b63349946a50bc45a88cf062891a60bc9d9147f31be91fa572cf22f7a4a2a",
+    "resource_benchmarks.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "RESULTS_SUMMARY.md": "4a355c2302dd6bf9deacc6713480b5894fec037fe22077a7cd48a941bc6a802d"
+  }
+}

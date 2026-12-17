@@ -1,0 +1,1 @@
+Validation analysis only. Read analysis_report.json for estimand and limitations. Differences use metric units (multiply Success differences by 100 for percentage points). No models loaded or trained. Resource files measure this analysis execution.

@@ -1,0 +1,6 @@
+condition,nodes,directed_edges,weak_components,largest_component_nodes,largest_component_fraction,isolated_nodes,mean_undirected_degree
+original_with_hubs,97764,500650,1,97764,1.0,0,10.24201137433002
+original_without_hubs,97758,472117,1,97758,1.0,0,9.658892366865116
+rewired_without_hubs_20261102,97758,472117,1,97758,1.0,0,9.658892366865116
+rewired_without_hubs_20261103,97758,472117,1,97758,1.0,0,9.658892366865116
+rewired_without_hubs_20261104,97758,472117,1,97758,1.0,0,9.658892366865116

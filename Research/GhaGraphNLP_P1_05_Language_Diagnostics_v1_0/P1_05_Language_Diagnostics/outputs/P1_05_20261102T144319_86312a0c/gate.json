@@ -1,0 +1,16 @@
+{
+  "stage_status": "VALIDATION_DIAGNOSTICS_COMPLETED_REVIEW_PENDING",
+  "candidate_test_evaluated": false,
+  "neural_training_performed": false,
+  "artifact_sha256": {
+    "coverage_band_summary.csv": "721469898f51c3ebf981e866e2bf2bff3c046dcfa1aa1f2a796cfd682b187627",
+    "diagnostic_report.json": "ef8bf366e6afd20e93cc10d37133c6fc3cf4841e51a6d75d3af1327ee0b26c71",
+    "disagreement_summary.csv": "08a1d20a528f5aaab481ab6ad1fdeb371451c3b40504b0c2b1e497c48e1f1d72",
+    "length_band_summary.csv": "e81f6b31836aae2e66f58ad9535db2df056de040f94844e6f476001bc6b369c5",
+    "linguistic_review_queue.csv": "9d93c28e6daf2409c349e3b07ed7c87be87c659f0cbfcb5f1c585c952d65451b",
+    "query_diagnostics.csv": "0857ad0da89655e404a76e4595c2d0b3dcba4a32a9cc46575a232825fc1f8bd9",
+    "resource_benchmarks.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "resource_environment.json": "cc1a02389691e9f47befdeec37f52da67a71a702e24629912621fccd71486a8e",
+    "resource_phases.csv": "c5fcf9cde9c1a013958aafc797a04b8f2dee34a9fe84c632ed332af9b91f3ccc"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "protocol": "P1_07_v1.0",
+  "partition": "validation",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "input_baseline_gate_sha256": "ab3628a1468eed314038403df37b21cba0a720f66173c17331fbc23fbfe94e8b",
+  "code_sha256": "dfa58dc940148f105c56542b79e4d64f8fa9bada665d85682982eddf54f14d05",
+  "queries_per_method": 4155,
+  "training_pairs": 18561,
+  "graph_nodes": 97764,
+  "graph_edges": 500650,
+  "translation_control_seeds": [
+    20261102,
+    20261103,
+    20261104
+  ],
+  "bootstrap_replicates": 2000,
+  "randomizations": 4999,
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "independent_linguistic_review": "NOT_PERFORMED",
+  "graph_information": "Training sentence/token/translation relations only. Held-out queries and candidates attach through their own observed text only; relevance is passed only to evaluation.",
+  "method": "row-normalized query token counts -> column-normalized training source incidence transpose -> row-normalized training translation adjacency -> row-normalized target incidence -> L2-normalized predicted vector dot L2-normalized candidate counts.",
+  "tokens": "Original whitespace tokens; case and punctuation retained. Language-scoped source/target spaces; training vocabularies only.",
+  "primary_topology": "Language hubs excluded from graph retrieval to prevent generic language-membership shortcuts. Report with/without hub connectivity separately.",
+  "controls": "No-translation and no-containment have no permitted cross-language path and yield all-zero scores; these are diagnostic ablations, not competitive baselines. Shared-word cosine is an orthographic control. Rewiring preserves binary translation in/out degrees and all other graph relations.",
+  "rewired_mean": "Query-wise mean metric across three rewired graphs, not averaged scores; fixed-control expectation estimate, not training-seed uncertainty.",
+  "statistical_scope": "Four exploratory contrasts x Success@1/MRR; shared-group bootstrap pointwise intervals and whole-group sign randomization; Holm across eight tests.",
+  "limitations": [
+    "Validation-only development evidence; previously inspected corpus; not a confirmatory test.",
+    "Observed publisher relevance may omit valid alternative translations.",
+    "A useful graph task does not require beating LaBSE; report negative findings.",
+    "No co-occurrence or PPMI relation exists in this graph version.",
+    "Rewired controls perturb translation edges only; this is not a randomization of all relation types or a complete community analysis.",
+    "Degenerate-ablation ties are ranked by sorted candidate ID, not interpreted as random expected performance.",
+    "Whitespace and case choices can leave queries without known-token paths; zero-score rates are exported.",
+    "Pure-text query attachment and candidate matching reuse token identity; query/candidate text is allowed at inference but held-out alignment is never used for scoring.",
+    "Resource warm repeats cover a whole task scoring workload, not encoder inference or individual-query serving latency. Energy and FLOPs unavailable."
+  ]
+}

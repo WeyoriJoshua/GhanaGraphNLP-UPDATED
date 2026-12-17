@@ -1,0 +1,3 @@
+﻿phase,tags_json,success,wall_seconds,cpu_seconds,cpu_percent_one_core_basis,count,unit,throughput_per_second,rss_start_bytes,rss_end_bytes,rss_sampled_peak_bytes,rss_peak_increase_over_start_bytes,rss_samples,cuda_peak_allocated_bytes,cuda_peak_reserved_bytes,energy_joules,flops
+verify_input_and_read_validation,{},True,0.11718839999957709,0.0625,53.3329237366715,,,,136744960,138133504,173608960,36864000,3,,,,
+validate_paired_query_alignment,{},False,0.026175499995588325,0.015625,59.69322459029807,,,,138133504,139583488,139583488,1449984,2,,,,

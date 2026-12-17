@@ -1,0 +1,2 @@
+﻿phase,tags_json,success,wall_seconds,cpu_seconds,cpu_percent_one_core_basis,count,unit,throughput_per_second,rss_start_bytes,rss_end_bytes,rss_sampled_peak_bytes,rss_peak_increase_over_start_bytes,rss_samples,cuda_peak_allocated_bytes,cuda_peak_reserved_bytes,energy_joules,flops
+graph_construction_and_csv_export,{},True,12.681552088999524,12.720522594,100.30730075251813,18561,training_pairs,1463.6221079043266,20213760,141836288,407740416,387526656,92,,,,

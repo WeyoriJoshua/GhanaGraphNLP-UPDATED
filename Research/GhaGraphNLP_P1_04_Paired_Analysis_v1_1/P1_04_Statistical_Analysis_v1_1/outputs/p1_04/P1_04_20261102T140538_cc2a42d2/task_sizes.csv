@@ -1,0 +1,11 @@
+language,direction,queries,groups,candidates,mean_observed_positives
+Ewe,en_to_local,316,316,316,1.0
+Ewe,local_to_en,316,316,316,1.0
+Fante,en_to_local,300,300,300,1.0
+Fante,local_to_en,300,300,300,1.0
+Ga,en_to_local,744,744,744,1.0
+Ga,local_to_en,744,744,744,1.0
+Kusaal,en_to_local,306,306,306,1.0
+Kusaal,local_to_en,306,306,306,1.0
+Twi,en_to_local,411,411,412,1.002433090024331
+Twi,local_to_en,412,411,411,1.0

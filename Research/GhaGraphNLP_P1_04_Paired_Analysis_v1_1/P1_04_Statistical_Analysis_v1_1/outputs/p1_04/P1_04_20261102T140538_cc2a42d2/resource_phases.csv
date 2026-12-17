@@ -1,0 +1,6 @@
+﻿phase,tags_json,success,wall_seconds,cpu_seconds,cpu_percent_one_core_basis,count,unit,throughput_per_second,rss_start_bytes,rss_end_bytes,rss_sampled_peak_bytes,rss_peak_increase_over_start_bytes,rss_samples,cuda_peak_allocated_bytes,cuda_peak_reserved_bytes,energy_joules,flops
+discover_and_select_baseline_run,{},True,0.0023195000030682422,0.0,0.0,,,,124157952,124162048,124162048,4096,2,,,,
+verify_input_and_read_validation,{},True,0.4406392000018968,0.4375,99.287580405492,,,,124162048,127082496,245211136,121049088,6,,,,
+validate_paired_query_alignment,{},True,0.06600550000439398,0.046875,71.01680920056592,,,,127082496,131239936,131239936,4157440,2,,,,
+paired_cluster_inference,{},True,3.153706199998851,3.3125,105.0351488036903,14999,resamples,4755.991537831097,131239936,131375104,135704576,4464640,32,,,,
+export_analysis,{},True,0.06877199999871664,0.046875,68.16000698085665,,,,131375104,134332416,134332416,2957312,2,,,,

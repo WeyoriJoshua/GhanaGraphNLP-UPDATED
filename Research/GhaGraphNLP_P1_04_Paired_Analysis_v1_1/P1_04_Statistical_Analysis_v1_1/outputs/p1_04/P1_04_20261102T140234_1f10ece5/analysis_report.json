@@ -1,0 +1,28 @@
+{
+  "protocol": "P1_04_v1.1",
+  "partition": "validation",
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "source_gate_sha256": "ab3628a1468eed314038403df37b21cba0a720f66173c17331fbc23fbfe94e8b",
+  "verified_artifacts": 62,
+  "baseline_report_sha256": "da2694b3e0021996869a4af1c37805a6afe277fe2321265890091c934696f5ef",
+  "seed": 20261102,
+  "bootstrap_replicates": 5000,
+  "bootstrap_attempts": 5000,
+  "permutations": 9999,
+  "queries_per_model": 4155,
+  "global_groups": 1133,
+  "tasks": 10,
+  "estimand": "Equal-weight mean of ten task means; paired model A minus B.",
+  "resampling": "Global source group sampled with replacement, same multiplicity across languages/directions. Recompute each task denominator.",
+  "testing": "Two-sided whole-group model-label sign randomization; Monte Carlo plus-one p. Holm family includes all 3 model pairs x 4 metrics.",
+  "limitations": [
+    "Exploratory analysis chosen after viewing validation results; not confirmatory test evidence.",
+    "Confidence intervals are pointwise 95% percentile intervals, not simultaneous intervals.",
+    "Randomization assumes whole-group exchangeability under the sharp null; candidate pools remain fixed.",
+    "Intervals reflect validation source-group variability conditional on these five languages, checkpoints and candidate pools; not new-language or training-seed uncertainty.",
+    "Language summaries are descriptive; no linguistic error attribution without text review.",
+    "This machine measures analysis cost only. Historical Windows encoder costs are not replaced.",
+    "Energy, FLOPs and GPU utilization are unavailable."
+  ]
+}

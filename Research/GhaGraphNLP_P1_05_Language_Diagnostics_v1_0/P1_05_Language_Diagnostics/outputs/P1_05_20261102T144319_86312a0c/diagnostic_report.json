@@ -1,0 +1,38 @@
+{
+  "protocol": "P1_05_v1.0",
+  "partition": "validation",
+  "code_sha256": {
+    "language_diagnostics.py": "32af85322d3a975577983f10ee354bc218facfe8635ba11e011e322ae336e52e",
+    "paired_analysis.py": "056194dca2b2ce7ab4189b959b8b6c7728c5a6e28ee8aeaab1af9e60caac4c9d",
+    "resource_monitor.py": "13c0c5bcc0dddefdb236c567cf6c7a3bd08fef8a294edfdaba83820e25eb7897"
+  },
+  "source_gate_sha256": "ab3628a1468eed314038403df37b21cba0a720f66173c17331fbc23fbfe94e8b",
+  "verified_artifacts": 62,
+  "baseline_report_sha256": "da2694b3e0021996869a4af1c37805a6afe277fe2321265890091c934696f5ef",
+  "split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "verified_split_artifacts": [
+    "queries.csv",
+    "candidates.csv",
+    "observed_qrels.csv",
+    "train.csv"
+  ],
+  "split_validation_scope": "Four consumed split files verified; candidate-test files are not consumed or evaluated.",
+  "queries": 4155,
+  "review_records": 196,
+  "seed": 20261102,
+  "requested_per_task_stratum": 5,
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "independent_linguistic_review": "NOT_PERFORMED",
+  "text_policy": "Original publisher text retained unchanged; casefold and Unicode word tokens used only for descriptive coverage features.",
+  "sampling_policy": "Up to five cases per language/direction/LaBSE-TFIDF success stratum, deterministic hash order. Descriptive targeted review; not an unbiased quality estimate.",
+  "limitations": [
+    "Non-relevant predictions may be valid unannotated translations: observed relevance is incomplete.",
+    "Token coverage is an orthographic heuristic, not morphological segmentation or semantic coverage.",
+    "Coverage vocabularies use training text only, separately by language and direction.",
+    "Length/coverage summaries are descriptive; no causal explanation or new significance test is claimed.",
+    "Review cells are blank; no expert validation is fabricated.",
+    "Model scores are not calibrated probabilities and are not comparable across models.",
+    "Analysis resources measure this execution, not original encoder inference. Energy and FLOPs are not measured."
+  ]
+}

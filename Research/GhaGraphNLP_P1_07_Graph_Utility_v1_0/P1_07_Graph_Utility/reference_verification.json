@@ -1,0 +1,8 @@
+{
+  "verified_output_artifacts": 82,
+  "checksum_failures": [],
+  "reference_host": "analysis_host_not_user_Windows",
+  "unit_tests_passed": 8,
+  "score_matrices_reloaded": 70,
+  "unchanged_tables_after_export_repair": 5
+}

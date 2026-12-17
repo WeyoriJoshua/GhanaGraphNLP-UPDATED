@@ -1,0 +1,7 @@
+{
+  "stage": "CPU_DIAGNOSTICS_ONLY",
+  "neural_models_executed_here": false,
+  "verified_reference_artifacts": 43,
+  "score_matrices_verified": 30,
+  "software_tests_passed": 7
+}

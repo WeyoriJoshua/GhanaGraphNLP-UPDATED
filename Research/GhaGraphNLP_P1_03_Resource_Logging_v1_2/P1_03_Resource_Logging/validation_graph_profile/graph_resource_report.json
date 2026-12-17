@@ -1,0 +1,9 @@
+{
+  "graph_output_directory": "/workspace/scratch/7fdb1a732500/P1_03_Resource_Logging/artifacts/graphs/P1_02_20261102T122556_ac8d05f9",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "graph_report_sha256": "d56fe1edeab34c24f2df6d5a3f3edf120886d1be5c1022f28479c1c03c7590b8",
+  "phase_scope": "checksum validation plus graph construction plus output serialization; original implementation includes all three",
+  "repeat_policy": "single fresh construction; no latency percentile claimed",
+  "graph_artifact_bytes": 92759353,
+  "model_training_performed": false
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://huggingface.co/intfloat/multilingual-e5-base",
+    "accessed": "2026-11-02",
+    "finding": "The model card recommends query: on both sides for symmetric bitext tasks; maximum length 512. Its XLM-R initialization and broad multilingual description do not verify every study language."
+  },
+  {
+    "url": "https://raw.githubusercontent.com/facebookresearch/fairseq/main/examples/xlmr/README.md",
+    "accessed": "2026-11-02",
+    "finding": "The published XLM-R initialization-language table does not explicitly name Ewe, Fante, Ga, Kusaal or Twi. This is not proof that later E5 training never encountered them."
+  },
+  {
+    "url": "https://huggingface.co/McGill-NLP/AfriE5-Large-instruct",
+    "accessed": "2026-11-02",
+    "finding": "Considered as a future alternative. The card targeted-language list includes Twi, while a later training-details list names nine languages excluding Twi. Do not claim verified Twi training from these conflicting lists. AfriE5 is not enabled or measured in this package."
+  }
+]

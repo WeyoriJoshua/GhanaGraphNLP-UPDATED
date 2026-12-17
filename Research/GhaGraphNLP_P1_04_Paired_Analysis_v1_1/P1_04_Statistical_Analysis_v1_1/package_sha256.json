@@ -1,0 +1,20 @@
+{
+  "requirements.txt": "dcbb3d100a54841bb5c12613ceca87dc2a94c4dd325dada5b147932b8af2d30a",
+  "README.md": "9b36e8d29797d6f5dd086948813d624d2c0fd8111a178cbf8d3b0c35d16a9e7b",
+  "tests/test_analysis.py": "97f3d635c92b4a575a2b8880f065597a10fdc5a466cd5be51ae382c26acda30b",
+  "src/resource_monitor.py": "13c0c5bcc0dddefdb236c567cf6c7a3bd08fef8a294edfdaba83820e25eb7897",
+  "src/paired_analysis.py": "995e05cf0e86403b59ec86037e8c3c3f53a9dbf104e41fbe24140991934692a3",
+  "notebooks/P1_04_Paired_Comparisons_and_Language_Analysis.ipynb": "736128cf7c575a436bacd8ef7e5141ffe3953bbc63c5b26ee2be7262824bcdc6",
+  "results/P1_04_20261102T132121_c49b6f83/paired_comparisons.csv": "3c9d243fb62d132d08980de198c48390109c12a661b921ea9637612b1135229a",
+  "results/P1_04_20261102T132121_c49b6f83/task_sizes.csv": "6fb183e2722ea9e6f0e8cbdf4a69fcd592a776570792e3711bf35858749e4c82",
+  "results/P1_04_20261102T132121_c49b6f83/resource_environment.json": "21dd648cb91e8b74571f63b4ce7382918c434b4d2048e2a9b4c61c7d9261a726",
+  "results/P1_04_20261102T132121_c49b6f83/macro_metrics.csv": "9df1a04f7193e2f6826f9c5bbce1b9baeb9ff82d32e81a196e1abb3a419d4514",
+  "results/P1_04_20261102T132121_c49b6f83/task_metrics.csv": "ab0406b3e1be4fa0796c5edefa3a7850067959db2cbf6bed3cba29a82ff124c1",
+  "results/P1_04_20261102T132121_c49b6f83/resource_phases.csv": "f6331831cbc386139a87fa5ad29de67bf683d23a15c3e864623fd92ea3d40c68",
+  "results/P1_04_20261102T132121_c49b6f83/analysis_report.json": "815136112b1fe6683b36358e10ea6b69034fc496ea51e6ddcd4911546e3b7c68",
+  "results/P1_04_20261102T132121_c49b6f83/README.md": "e4ce01f132b66724e2dfb4f00445fcdc280fa2a681804ecaf71e75d3cadf5a2a",
+  "results/P1_04_20261102T132121_c49b6f83/language_metrics.csv": "6e2b63349946a50bc45a88cf062891a60bc9d9147f31be91fa572cf22f7a4a2a",
+  "results/P1_04_20261102T132121_c49b6f83/gate.json": "611078a1f8dc09bb3066dee05c10fabf9c0db2a056a75ffac301bc7fe18180c1",
+  "results/P1_04_20261102T132121_c49b6f83/resource_benchmarks.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "results/P1_04_20261102T132121_c49b6f83/RESULTS_SUMMARY.md": "4a355c2302dd6bf9deacc6713480b5894fec037fe22077a7cd48a941bc6a802d"
+}

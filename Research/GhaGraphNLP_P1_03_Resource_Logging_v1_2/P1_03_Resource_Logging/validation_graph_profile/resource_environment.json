@@ -1,0 +1,40 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "cpu_description": "x86_64",
+  "logical_cpus": 9,
+  "total_ram_bytes": 10451423232,
+  "gpu": null,
+  "nvidia_driver_device_summary": null,
+  "torch_cpu_threads": null,
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "torch": null,
+    "sentence-transformers": null,
+    "transformers": null,
+    "huggingface-hub": null,
+    "psutil": null
+  },
+  "rss_method": "proc_statm_current_process",
+  "sampling_interval_seconds": 0.1,
+  "observer_wall_seconds": 13.131850764999399,
+  "energy_status": "not_measured_no_energy_instrument",
+  "flops_status": "not_measured_no_operator_profiler",
+  "limitations": [
+    "RSS is current process only, sampled; brief peaks between samples may be missed.",
+    "CUDA peaks measure PyTorch allocator only, not total board VRAM or other applications.",
+    "CPU percent uses one core=100 percent and can exceed 100 on multithreaded workloads.",
+    "Phase timings synchronize CUDA when available and include monitor overhead.",
+    "Nested phase timings overlap: do not add them to estimate end-to-end runtime.",
+    "Warm benchmark repeats identical selected texts; not cold-start or single-query service latency.",
+    "No isolated energy, FLOPs, GPU utilization or retrospective graph-construction cost is claimed."
+  ]
+}
