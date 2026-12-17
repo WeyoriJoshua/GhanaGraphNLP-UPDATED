@@ -1,0 +1,43 @@
+{
+  "batch_a_sha256": "88ecb04a02101396131a32a59e845c8e9296556d704ffa67bd9bbd4d1f0eaa57",
+  "bootstrap": 2000,
+  "cache_status_sha256": "6c2eedecdd39473a3566a5a55205c24364af903f7f44436a59b2017ee98a1df1",
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "grid": [
+    0.0,
+    0.003,
+    0.01,
+    0.03,
+    0.06,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+  ],
+  "nulls": 20,
+  "probe": 0.01,
+  "scope": "DEVELOPMENT_BATCH_B_NOT_CONFIRMATORY",
+  "seeds": [
+    20261210,
+    20261211,
+    20261212
+  ],
+  "sources": {
+    "empirical.py": "73b05edc695f515f6036b5288014b71b1d31558f535083b089f8d0c6fc489017",
+    "run_batch.py": "1d5df4184fb700f293d04df0be81619996420c91ea384343585dde936efcebcb",
+    "synthetic.py": "234860723f40e2be7e084c14b9ca4263cd6d3c433bc1049d33068b88c46c0634"
+  },
+  "synthetic_bootstrap": 1000,
+  "synthetic_reps": 200,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1"
+  }
+}
