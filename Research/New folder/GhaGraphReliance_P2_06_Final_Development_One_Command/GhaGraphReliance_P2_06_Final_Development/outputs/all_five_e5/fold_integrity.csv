@@ -1,0 +1,4 @@
+fold,train_pairs,eval_pairs,inner_queries,outer_queries,train_groups,eval_groups,shared_outer_groups,text_alpha,graph_alpha,rewired_mean_alpha,permuted_alpha,lexical_alpha,graph_lexical_alpha,text_beta,graph_beta,rewired_mean_beta,permuted_beta,lexical_beta,graph_lexical_beta
+0,12278,6283,24523,12557,6577,3316,0,0.0,0.01,0.003,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.03,0.03
+1,12515,6046,24997,12083,6632,3261,0,0.0,0.01,0.01,0.003,0.0,0.01,0.0,0.0,0.0,0.0,0.03,0.03
+2,12329,6232,24640,12440,6577,3316,0,0.0,0.01,0.01,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.03,0.03

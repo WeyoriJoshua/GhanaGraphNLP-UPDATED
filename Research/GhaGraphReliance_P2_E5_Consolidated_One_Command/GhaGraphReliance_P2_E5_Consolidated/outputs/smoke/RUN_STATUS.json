@@ -1,0 +1,102 @@
+{
+  "experiment": "P2_04_E5_TRAINING_DERIVED_GROUPED_NESTED",
+  "backend": "hash-smoke",
+  "model": "HASH-SMOKE_NONRESEARCH",
+  "status": "SMOKE_TEST_COMPLETED_NOT_RESEARCH",
+  "args": {
+    "train": "inputs/train.csv",
+    "output": "outputs/smoke",
+    "backend": "hash-smoke",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cpu",
+    "batch_size": 32,
+    "chunk_size": 64,
+    "outer_folds": 2,
+    "inner_folds": 2,
+    "alpha": 0.005,
+    "utility_threshold": 0.0,
+    "bootstrap": 25,
+    "languages": "Ewe",
+    "max_pairs_per_language": 45
+  },
+  "warnings": [
+    "Previously selected fusion alpha and candidate construction remain exploratory.",
+    "Publisher-observed relevance, not independently linguistically validated.",
+    "No untouched protected test is used."
+  ],
+  "train_pairs": 45,
+  "evaluated_queries": 90,
+  "unique_evaluated_groups": 45,
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "macro": {
+    "text_success": 0.15555555555555556,
+    "graph_success": 0.1,
+    "fusion_success": 0.15555555555555556,
+    "text_only_success": 0.15555555555555556,
+    "graph_aware_success": 0.15555555555555556,
+    "text_mrr": 0.30742754921186294,
+    "fusion_mrr": 0.307798514484789,
+    "text_only_mrr": 0.30742754921186294,
+    "graph_aware_mrr": 0.30742754921186294,
+    "text_recall10": 0.6777777777777778,
+    "fusion_recall10": 0.6888888888888889
+  },
+  "graph_vs_text_only_delta_pp": 0.0,
+  "folds": [
+    {
+      "fold": 0,
+      "train_pairs": 26,
+      "eval_pairs": 19,
+      "train_groups": 26,
+      "eval_groups": 19,
+      "shared_groups": 0,
+      "eval_queries": 38,
+      "meta_queries": 52,
+      "beneficial": 0,
+      "harmful": 0,
+      "neutral": 52
+    },
+    {
+      "fold": 1,
+      "train_pairs": 19,
+      "eval_pairs": 26,
+      "train_groups": 19,
+      "eval_groups": 26,
+      "shared_groups": 0,
+      "eval_queries": 52,
+      "meta_queries": 38,
+      "beneficial": 0,
+      "harmful": 0,
+      "neutral": 38
+    }
+  ],
+  "elapsed_seconds": 0.19,
+  "cache_embeddings": 180,
+  "bootstrap": {
+    "units": "fraction, equal-task macro",
+    "group_count": 45,
+    "bootstrap_successful": 25,
+    "estimates": {
+      "text_success": {
+        "mean": 0.15555555555555556,
+        "ci95_low": 0.1,
+        "ci95_high": 0.24444444444444444
+      },
+      "fusion_success": {
+        "mean": 0.15555555555555556,
+        "ci95_low": 0.1,
+        "ci95_high": 0.24444444444444444
+      },
+      "text_only_success": {
+        "mean": 0.15555555555555556,
+        "ci95_low": 0.1,
+        "ci95_high": 0.24444444444444444
+      },
+      "graph_aware_success": {
+        "mean": 0.15555555555555556,
+        "ci95_low": 0.1,
+        "ci95_high": 0.24444444444444444
+      }
+    }
+  }
+}

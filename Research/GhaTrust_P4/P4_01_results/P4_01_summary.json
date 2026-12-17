@@ -1,0 +1,16 @@
+{
+  "protocol": "GhaTrust_P4_01_v1",
+  "source": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphReliance_P2_Matched_Bilingual_Comparator_R1\\P2_Matched_Alignment_Control\\outputs",
+  "status": "CANDIDATE_SCORE_EXPORT_REQUIRED",
+  "tables_inspected": 16,
+  "files_with_complete_identifiers": 0,
+  "files_with_correctness_labels": 6,
+  "files_with_score_evidence": 0,
+  "directly_usable_tables": [],
+  "binary_score_stores": [],
+  "read_errors": [],
+  "new_retrieval_experiment_executed": false,
+  "confidence_model_trained": false,
+  "risk_guarantee_established": false,
+  "independent_linguistic_review": "PENDING"
+}

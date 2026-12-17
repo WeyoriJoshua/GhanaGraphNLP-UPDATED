@@ -1,0 +1,27 @@
+{
+  "scope": "Previously inspected validation, exploratory only",
+  "validation_queries": 4155,
+  "language_direction_tasks": 10,
+  "e5_s1": 0.4226343152010973,
+  "graph_s1": 0.015741946953890404,
+  "best_observed_descriptive": {
+    "method": "e5_top10_rank_fusion",
+    "alpha": 0.005,
+    "k": 10,
+    "s1": 0.423416221752857,
+    "mrr": 0.4906682208514949,
+    "s5": 0.567674447681244,
+    "s10": 0.608637392761491,
+    "s20": 0.6600528164093417
+  },
+  "original_scores_frozen": true,
+  "parameter_fitting_performed": false,
+  "candidate_test_used": false,
+  "elapsed_seconds": 3.14,
+  "limitations": [
+    "Top-k oracle candidate recall depends on publisher-observed labels.",
+    "Best observed fusion is selected post hoc on the same validation set; no generalization inference.",
+    "Graph-only top-1 oracle ceiling does not limit candidate rerank fusion.",
+    "No independent linguistic annotation."
+  ]
+}

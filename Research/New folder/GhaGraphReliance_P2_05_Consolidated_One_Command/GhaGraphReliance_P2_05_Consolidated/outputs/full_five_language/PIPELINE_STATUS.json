@@ -1,0 +1,69 @@
+{
+  "status": "SUCCESS",
+  "parameters": {
+    "mode": "all",
+    "previous": "inputs\\previous_e5_oof.csv",
+    "train": "inputs\\train.csv",
+    "output": "outputs\\full_five_language",
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cuda",
+    "batch_size": 32,
+    "chunk_size": 64,
+    "outer_folds": 3,
+    "inner_folds": 2,
+    "alphas": "0,0.001,0.003,0.005,0.01",
+    "rewires": 3,
+    "bootstrap": 1500,
+    "languages": "",
+    "max_pairs_per_language": 0
+  },
+  "started_utc": "2026-11-10T23:55:36.091402+00:00",
+  "audit": {
+    "mode": "independent audit of previously uploaded E5 predictions",
+    "status": "AUDITED",
+    "n_queries": 37080,
+    "groups": 9893,
+    "tasks": 10,
+    "input_sha256": "8371dcec5d24f0ccb9398f7fd2074b0852279b83ff2726afb484400fe5f0a47f",
+    "macro": {
+      "text_success": 0.4927402604002481,
+      "fusion_success": 0.49665452088291484,
+      "text_only_success": 0.49513471354861416,
+      "graph_aware_success": 0.4950191436983892,
+      "text_mrr": 0.5436937009323759,
+      "fusion_mrr": 0.5476189718015526
+    },
+    "limitations": "No underlying graph scores in this CSV; cannot conduct structural rewiring from summaries alone. Previously chosen alpha remains exploratory."
+  },
+  "structural": {
+    "status": "COMPLETED_EXPLORATORY_STRUCTURAL",
+    "evaluated_queries": 37080,
+    "groups": 9893,
+    "folds": 3,
+    "macro": {
+      "text_success": 0.4927402604002481,
+      "original_success": 0.4984727125145264,
+      "rewired_success": 0.4935654099687712,
+      "permuted_success": 0.49268030510175465,
+      "lexical_success": 0.5070443853101855,
+      "ablated_success": 0.4927402604002481,
+      "text_mrr": 0.543693700932376,
+      "original_mrr": 0.5498646839513528,
+      "rewired_mrr": 0.5447149735351972,
+      "permuted_mrr": 0.5436818919527375,
+      "lexical_mrr": 0.5564579535812292,
+      "ablated_mrr": 0.543693700932376
+    },
+    "pairs": 18561,
+    "provenance": "Training-derived groups; graph edges reconstructed exclusively from training groups; fusion weights selected on inner data.",
+    "limitations": [
+      "Not an independent untouched test; original research decisions informed by earlier exploratory development.",
+      "Pseudo-rewired negative control is an average of degree-preserving independently rewired graph scores.",
+      "Lexical control is direct char ngram similarity fitted on evaluation candidate texts, label-free but transductive.",
+      "Original graph scores and E5 scores are recomputed; saved query outcomes alone are insufficient for perturbations.",
+      "No independent human linguistic validity or public artifact/license verification."
+    ]
+  },
+  "completed_utc": "2026-11-11T00:25:22.188511+00:00"
+}

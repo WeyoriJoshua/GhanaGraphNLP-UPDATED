@@ -1,0 +1,28 @@
+{
+  "macro": {
+    "e5_s1": 0.4226343152010973,
+    "graph_s1": 0.0157419469538904,
+    "labse_s1": 0.34468031380193076,
+    "tfidf_s1": 0.24422932072912898,
+    "graph_unique": 0.008183503657060307,
+    "graph_harm": 0.41507587190426715,
+    "oracle_union": 0.4308178188581576,
+    "top1_agreement": 0.00923895414636027,
+    "top10_overlap": 0.06382000943373636,
+    "graph_rewired_overlap": 0.7515355225283621
+  },
+  "query_pooled": {
+    "graph_unique_count": 33,
+    "graph_harm_count": 1482,
+    "e5_correct_count": 1510,
+    "graph_correct_count": 61,
+    "oracle_union_count": 1543
+  },
+  "queries": 4155,
+  "global_groups": 1133,
+  "bundle_sha256": "fe083a9d99c266ba0d57d0bc8d243f1496f371a7951e82f7fc9a11aa0928161f",
+  "revised_splits_sha256": "f94bb5e1679d6be725c5e611a6701dccc6dbaa34ed508e5cb7ffa0a0c06a2a52",
+  "runtime_seconds": 3.447057600000335,
+  "scope": "Previously inspected validation data. Exploratory. Publisher-observed relevance only. No model training or candidate-test evaluation.",
+  "interpretation": "Oracle union uses labels and is not deployable. Graph sensitivity is not graph utility; no independent linguistic validation."
+}

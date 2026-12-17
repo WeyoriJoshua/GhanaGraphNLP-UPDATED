@@ -1,0 +1,9 @@
+phase,seconds,rss_start_mib,rss_end_mib,fold
+previous_oof_audit,2.351,149.61,157.64,
+inner_rewire_and_alpha_selection,530.867,1192.47,2060.86,0.0
+outer_structural_evaluation,318.034,2060.86,2278.09,0.0
+inner_rewire_and_alpha_selection,312.629,2190.32,2296.62,1.0
+outer_structural_evaluation,148.995,2296.62,2292.57,1.0
+inner_rewire_and_alpha_selection,279.615,2165.34,2291.54,2.0
+outer_structural_evaluation,166.13,2291.54,2059.81,2.0
+nested_structural_controls,1783.743,157.64,1667.75,

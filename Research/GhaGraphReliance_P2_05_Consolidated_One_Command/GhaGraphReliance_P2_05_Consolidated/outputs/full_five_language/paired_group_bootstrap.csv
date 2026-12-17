@@ -1,0 +1,8 @@
+comparison,delta,ci95_low,ci95_high,difference_unit,bootstrap_directional_tail_descriptive,bootstrap_replications,unit,claim
+original_success - text_success,0.5732452114278278,0.4227671606895104,0.7252247501550534,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_success - rewired_success,0.4907302545755122,0.3859023743502898,0.5917901871897131,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_success - permuted_success,0.5792407412771652,0.42799888688141763,0.7360509528978503,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_success - lexical_success,-0.8571672795659105,-1.0657250349693135,-0.6585085234004872,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_success - ablated_success,0.5732452114278278,0.4227671606895104,0.7252247501550534,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_mrr - text_mrr,0.006170983018976925,0.005280424572869374,0.007113355376180014,MRR difference,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+original_mrr - rewired_mrr,0.005149710416155704,0.004545616383168276,0.0057785509467789915,MRR difference,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value

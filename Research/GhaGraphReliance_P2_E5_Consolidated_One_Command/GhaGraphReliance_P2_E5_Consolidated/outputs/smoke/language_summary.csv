@@ -1,0 +1,2 @@
+language,text_success,graph_success,fusion_success,text_only_success,graph_aware_success,text_mrr,fusion_mrr,text_only_mrr,graph_aware_mrr,text_recall10,fusion_recall10,graph_aware_vs_text_only
+Ewe,0.15555555555555556,0.1,0.15555555555555556,0.15555555555555556,0.15555555555555556,0.30742754921186294,0.307798514484789,0.30742754921186294,0.30742754921186294,0.6777777777777778,0.6888888888888889,0.0

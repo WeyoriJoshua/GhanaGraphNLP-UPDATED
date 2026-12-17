@@ -1,0 +1,27 @@
+{
+  "units": "fraction, equal-task macro",
+  "group_count": 9893,
+  "bootstrap_successful": 500,
+  "estimates": {
+    "text_success": {
+      "mean": 0.4927402604002481,
+      "ci95_low": 0.4855716148401666,
+      "ci95_high": 0.5008463137106204
+    },
+    "fusion_success": {
+      "mean": 0.49665452088291484,
+      "ci95_low": 0.48942822283253345,
+      "ci95_high": 0.504932079638758
+    },
+    "text_only_success": {
+      "mean": 0.49513471354861416,
+      "ci95_low": 0.4879249492935649,
+      "ci95_high": 0.5033281816451332
+    },
+    "graph_aware_success": {
+      "mean": 0.4950191436983892,
+      "ci95_low": 0.4881906720932948,
+      "ci95_high": 0.5031433777738155
+    }
+  }
+}

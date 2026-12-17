@@ -1,0 +1,35 @@
+{
+  "started_utc": "2026-11-10T21:40:56.574220+00:00",
+  "mode": "verify-existing",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "parameters": {
+    "train": "/mnt/data/GhaGraphReliance_P2_Consolidated/inputs/train.csv",
+    "output": "outputs/ewe_verified",
+    "languages": "Ewe",
+    "outer_folds": "3",
+    "inner_folds": "2",
+    "max_features": "2000",
+    "alpha": "0.005",
+    "verify_existing": "True"
+  },
+  "preflight": "passed",
+  "results": {
+    "status": "verified",
+    "evaluated_queries": 5602,
+    "languages": [
+      "Ewe"
+    ],
+    "macro": {
+      "text_success": 0.056775411737309475,
+      "graph_success": 0.008745478514891856,
+      "fusion_success": 0.058025093565218816,
+      "text_only_success": 0.058025093565218816,
+      "graph_aware_success": 0.05766782311148533
+    },
+    "verification": "recomputed query metrics, hashes, group overlap and files",
+    "resource_logs": "not available in original archived pilot; new executions will log resources"
+  },
+  "status": "SUCCESS",
+  "elapsed_seconds": 0.86
+}

@@ -1,0 +1,64 @@
+{
+  "protocol": "P2_03b_TRAINING_DERIVED_NESTED_PILOT",
+  "evaluation": "training-derived grouped outer folds, inner cross-fitting for selector training",
+  "text_baseline": "TRAIN-FITTED CHAR TF-IDF, NOT E5",
+  "languages": [
+    "Ewe",
+    "Fante",
+    "Ga",
+    "Kusaal",
+    "Twi"
+  ],
+  "source_training_pairs": 18561,
+  "selection_bias": "alpha=0.005 inherited from historically examined Paper 1 validation; pilot only",
+  "alpha": 0.005,
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "training_pairs": 18561,
+  "outer_evaluated_queries": 37080,
+  "macro": {
+    "text_success": 0.058553992151983814,
+    "graph_success": 0.006920092014881257,
+    "fusion_success": 0.059475572831198475,
+    "text_only_success": 0.05946038910814959,
+    "graph_aware_success": 0.05946038910814959
+  },
+  "fold_records": [
+    {
+      "outer_fold": 0,
+      "outer_train_pairs": 12209,
+      "outer_eval_pairs": 6352,
+      "inner_meta_queries": 24394,
+      "inner_positive_utility": 18,
+      "shared_groups": 0,
+      "outer_eval_queries": 12686
+    },
+    {
+      "outer_fold": 1,
+      "outer_train_pairs": 12482,
+      "outer_eval_pairs": 6079,
+      "inner_meta_queries": 24936,
+      "inner_positive_utility": 20,
+      "shared_groups": 0,
+      "outer_eval_queries": 12144
+    },
+    {
+      "outer_fold": 2,
+      "outer_train_pairs": 12431,
+      "outer_eval_pairs": 6130,
+      "inner_meta_queries": 24830,
+      "inner_positive_utility": 21,
+      "shared_groups": 0,
+      "outer_eval_queries": 12250
+    }
+  ],
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "elapsed_seconds": 180.5110628604889,
+  "limitations": [
+    "Candidate pools are fold-specific; cannot compare scores directly with Paper 1 validation candidate pools.",
+    "Original graph path is retrained within each fold; no held-out translation edge used.",
+    "Score-level and selection weights derive from prior exploratory choice; not protected confirmatory evaluation.",
+    "Text baseline is char TF-IDF rather than neural E5; this is a computational method pilot.",
+    "Unvalidated publisher relevance remains a limitation."
+  ]
+}

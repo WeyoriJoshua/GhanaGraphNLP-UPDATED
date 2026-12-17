@@ -1,0 +1,4 @@
+outer_fold,train_pairs,eval_pairs,inner_queries,outer_queries,shared_outer_groups,selected_alpha_original,selected_alpha_rewired,selected_alpha_permuted,selected_alpha_lexical,selected_alpha_ablated
+0,12278,6283,24523,12557,0,0.01,0.005,0.001,0.01,0.0
+1,12515,6046,24997,12083,0,0.01,0.005,0.0,0.01,0.0
+2,12329,6232,24640,12440,0,0.01,0.01,0.001,0.01,0.0

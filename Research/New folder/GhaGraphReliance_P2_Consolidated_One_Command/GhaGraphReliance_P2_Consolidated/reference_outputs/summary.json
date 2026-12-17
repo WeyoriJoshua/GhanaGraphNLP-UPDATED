@@ -1,0 +1,60 @@
+{
+  "protocol": "P2_03b_TRAINING_DERIVED_NESTED_PILOT",
+  "evaluation": "training-derived grouped outer folds, inner cross-fitting for selector training",
+  "text_baseline": "TRAIN-FITTED CHAR TF-IDF, NOT E5",
+  "languages": [
+    "Ewe"
+  ],
+  "source_training_pairs": 18561,
+  "selection_bias": "alpha=0.005 inherited from historically examined Paper 1 validation; pilot only",
+  "alpha": 0.005,
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "training_pairs": 2803,
+  "outer_evaluated_queries": 5602,
+  "macro": {
+    "text_success": 0.056775411737309475,
+    "graph_success": 0.008745478514891856,
+    "fusion_success": 0.058025093565218816,
+    "text_only_success": 0.058025093565218816,
+    "graph_aware_success": 0.05766782311148533
+  },
+  "fold_records": [
+    {
+      "outer_fold": 0,
+      "outer_train_pairs": 1816,
+      "outer_eval_pairs": 987,
+      "inner_meta_queries": 3632,
+      "inner_positive_utility": 6,
+      "shared_groups": 0,
+      "outer_eval_queries": 1970
+    },
+    {
+      "outer_fold": 1,
+      "outer_train_pairs": 1889,
+      "outer_eval_pairs": 914,
+      "inner_meta_queries": 3774,
+      "inner_positive_utility": 3,
+      "shared_groups": 0,
+      "outer_eval_queries": 1828
+    },
+    {
+      "outer_fold": 2,
+      "outer_train_pairs": 1901,
+      "outer_eval_pairs": 902,
+      "inner_meta_queries": 3798,
+      "inner_positive_utility": 3,
+      "shared_groups": 0,
+      "outer_eval_queries": 1804
+    }
+  ],
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "elapsed_seconds": 15.929420948028564,
+  "limitations": [
+    "Candidate pools are fold-specific; cannot compare scores directly with Paper 1 validation candidate pools.",
+    "Original graph path is retrained within each fold; no held-out translation edge used.",
+    "Score-level and selection weights derive from prior exploratory choice; not protected confirmatory evaluation.",
+    "Text baseline is char TF-IDF rather than neural E5; this is a computational method pilot.",
+    "Unvalidated publisher relevance remains a limitation."
+  ]
+}

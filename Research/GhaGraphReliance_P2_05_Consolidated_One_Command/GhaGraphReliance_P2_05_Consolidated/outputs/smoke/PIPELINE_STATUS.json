@@ -1,0 +1,52 @@
+{
+  "status": "SUCCESS",
+  "parameters": {
+    "mode": "structural",
+    "previous": "inputs/previous_e5_oof.csv",
+    "train": "inputs/train.csv",
+    "output": "outputs/smoke",
+    "backend": "hash-smoke",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cpu",
+    "batch_size": 32,
+    "chunk_size": 64,
+    "outer_folds": 2,
+    "inner_folds": 2,
+    "alphas": "0,0.001,0.003,0.005,0.01",
+    "rewires": 1,
+    "bootstrap": 25,
+    "languages": "Ewe",
+    "max_pairs_per_language": 36
+  },
+  "started_utc": "2026-11-10T23:52:00.433530+00:00",
+  "structural": {
+    "status": "SMOKE_TEST_NOT_E5",
+    "evaluated_queries": 72,
+    "groups": 36,
+    "folds": 2,
+    "macro": {
+      "text_success": 0.1388888888888889,
+      "original_success": 0.1388888888888889,
+      "rewired_success": 0.125,
+      "permuted_success": 0.1388888888888889,
+      "lexical_success": 0.1388888888888889,
+      "ablated_success": 0.1388888888888889,
+      "text_mrr": 0.30588327364643153,
+      "original_mrr": 0.30588327364643153,
+      "rewired_mrr": 0.2987553199724252,
+      "permuted_mrr": 0.30588327364643153,
+      "lexical_mrr": 0.309947754081526,
+      "ablated_mrr": 0.30588327364643153
+    },
+    "pairs": 36,
+    "provenance": "Training-derived groups; graph edges reconstructed exclusively from training groups; fusion weights selected on inner data.",
+    "limitations": [
+      "Not an independent untouched test; original research decisions informed by earlier exploratory development.",
+      "Pseudo-rewired negative control is an average of degree-preserving independently rewired graph scores.",
+      "Lexical control is direct char ngram similarity fitted on evaluation candidate texts, label-free but transductive.",
+      "Original graph scores and E5 scores are recomputed; saved query outcomes alone are insufficient for perturbations.",
+      "No independent human linguistic validity or public artifact/license verification."
+    ]
+  },
+  "completed_utc": "2026-11-10T23:52:00.893338+00:00"
+}

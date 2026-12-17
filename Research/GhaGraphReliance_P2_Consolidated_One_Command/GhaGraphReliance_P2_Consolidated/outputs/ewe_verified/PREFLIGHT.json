@@ -1,0 +1,14 @@
+{
+  "rows": 18561,
+  "languages": [
+    "Ewe",
+    "Fante",
+    "Ga",
+    "Kusaal",
+    "Twi"
+  ],
+  "unique_groups": 9893,
+  "sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "outer_folds": 3,
+  "group_assignment_check": "passed"
+}

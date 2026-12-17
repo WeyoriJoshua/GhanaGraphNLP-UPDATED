@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETED_EXPLORATORY_STRUCTURAL",
+  "evaluated_queries": 37080,
+  "groups": 9893,
+  "folds": 3,
+  "macro": {
+    "text_success": 0.4927402604002481,
+    "original_success": 0.4984727125145264,
+    "rewired_success": 0.4935654099687712,
+    "permuted_success": 0.49268030510175465,
+    "lexical_success": 0.5070443853101855,
+    "ablated_success": 0.4927402604002481,
+    "text_mrr": 0.543693700932376,
+    "original_mrr": 0.5498646839513528,
+    "rewired_mrr": 0.5447149735351972,
+    "permuted_mrr": 0.5436818919527375,
+    "lexical_mrr": 0.5564579535812292,
+    "ablated_mrr": 0.543693700932376
+  },
+  "pairs": 18561,
+  "provenance": "Training-derived groups; graph edges reconstructed exclusively from training groups; fusion weights selected on inner data.",
+  "limitations": [
+    "Not an independent untouched test; original research decisions informed by earlier exploratory development.",
+    "Pseudo-rewired negative control is an average of degree-preserving independently rewired graph scores.",
+    "Lexical control is direct char ngram similarity fitted on evaluation candidate texts, label-free but transductive.",
+    "Original graph scores and E5 scores are recomputed; saved query outcomes alone are insufficient for perturbations.",
+    "No independent human linguistic validity or public artifact/license verification."
+  ]
+}

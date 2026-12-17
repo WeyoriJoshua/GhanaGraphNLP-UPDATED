@@ -1,0 +1,18 @@
+comparison,delta,ci95_low,ci95_high,difference_unit,bootstrap_directional_tail_descriptive,bootstrap_replications,unit,claim,holm_adjusted_descriptive_tail
+graph_success - text_success,0.5732452114278278,0.42545001149812506,0.7288316461604187,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_mean_success,0.527919066401761,0.42812446026736517,0.6385529831623729,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - permuted_success,0.5672402833071412,0.4231219148983471,0.7284593159036187,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - lexical_success,-1.284950774383115,-1.5917485363864263,-0.9563617137738474,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_lexical_success - lexical_success,0.5530650487308217,0.420852019684574,0.6942440547449836,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_lexical_success - graph_success,1.838015823113937,1.5421907324406674,2.146860018768011,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+aligned_direct_success - graph_success,8.424046992511332,7.922854705189305,8.915686341035226,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+aligned_direct_char_success - graph_lexical_success,8.41034230894723,7.962711704972817,8.853581238322555,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+aligned_direct_char_success - lexical_success,8.963407357678053,8.512381366985302,9.412427522688517,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+lexical_success - text_success,1.858195985810943,1.5556158799805888,2.1754552069163693,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_mrr - text_mrr,0.006170983018976925,0.005254939139349845,0.007116488945408423,MRR difference,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_lexical_mrr - lexical_mrr,0.005121292595601493,0.004319702994557146,0.0059278117734055625,MRR difference,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_00_success,0.5119567473166221,0.4092176584998873,0.6189969742966382,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_01_success,0.5653987669532126,0.4597847700426656,0.6757848107939062,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_02_success,0.5394317504746708,0.4332059512274221,0.6497244488070216,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_03_success,0.510554063883034,0.40305861761739636,0.623862492439056,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028
+graph_success - rewired_04_success,0.5155088881861724,0.41351367338353884,0.6295181259411741,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value,0.011325782811459028

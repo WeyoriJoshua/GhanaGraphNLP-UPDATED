@@ -1,0 +1,5 @@
+comparison,delta,ci95_low,ci95_high,difference_unit,bootstrap_directional_tail_descriptive,bootstrap_replications,unit,claim
+fusion_success - text_success,0.3914260482666795,0.28331253761821246,0.5043142723377266,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+fusion_success - text_only_success,0.15198073343007046,0.08348515787870985,0.21754554994506864,percentage points,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value
+graph_aware_success - text_only_success,-0.011556985022505765,-0.07235667170144795,0.04566847749908875,percentage points,0.34243837441705527,1500,global group,exploratory; not a confirmatory p-value
+fusion_mrr - text_mrr,0.003925270869176655,0.003284493664937679,0.004564901613764125,MRR difference,0.0006662225183211193,1500,global group,exploratory; not a confirmatory p-value

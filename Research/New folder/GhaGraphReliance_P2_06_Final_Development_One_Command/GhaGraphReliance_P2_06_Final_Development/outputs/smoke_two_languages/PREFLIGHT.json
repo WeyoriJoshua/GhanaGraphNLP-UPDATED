@@ -1,0 +1,23 @@
+{
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "pairs": 90,
+  "global_groups": 89,
+  "languages": [
+    "Ewe",
+    "Ga"
+  ],
+  "graph_alphas": [
+    0.0,
+    0.003,
+    0.01
+  ],
+  "lexical_betas": [
+    0.0,
+    0.003,
+    0.01
+  ],
+  "inductive_lexical": true,
+  "fold_specific_graph": true,
+  "candidate_test_used": false,
+  "backend": "hash-smoke"
+}

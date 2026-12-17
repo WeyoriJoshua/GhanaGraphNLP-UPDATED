@@ -1,0 +1,13 @@
+comparison,delta,ci95_low,ci95_high,difference_unit,bootstrap_directional_tail_descriptive,bootstrap_replications,unit,claim,holm_adjusted_descriptive_tail
+graph_success - text_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - rewired_mean_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - permuted_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - lexical_success,-1.1111111111111112,-2.8986528822055138,0.0,percentage points,0.21568627450980393,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_lexical_success - lexical_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_lexical_success - graph_success,1.1111111111111112,0.0,2.898652882205513,percentage points,0.21568627450980393,50,global group,exploratory; not a confirmatory p-value,1.0
+lexical_success - text_success,1.1111111111111112,0.0,2.898652882205513,percentage points,0.21568627450980393,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_mrr - text_mrr,-0.000209345727276584,-0.0028786451061916392,0.0022401094928406595,MRR difference,0.49019607843137253,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_lexical_mrr - lexical_mrr,-0.000209345727276584,-0.0028786451061916392,0.0022401094928406595,MRR difference,0.49019607843137253,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - rewired_00_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - rewired_01_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0
+graph_success - rewired_02_success,0.0,0.0,0.0,percentage points,1.0,50,global group,exploratory; not a confirmatory p-value,1.0

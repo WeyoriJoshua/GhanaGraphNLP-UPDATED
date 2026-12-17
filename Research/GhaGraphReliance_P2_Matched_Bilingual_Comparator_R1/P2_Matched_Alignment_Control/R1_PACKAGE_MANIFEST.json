@@ -1,0 +1,12 @@
+{
+  "README.md": "6e335b3684af7c6a903fc46827e593f2d9ed1bbb7039b0df1c75434f3ccfcccc",
+  "RUN_FULL.ps1": "1c880886c6caf9e1da64441eba6f9ce5efbe373deab3367c64030c582816d9ea",
+  "RUN_SMOKE.ps1": "b9b009b04e87a737796125c8e17e43f1c0a156a936befb984fd53218255c2f5e",
+  "inputs/previous_p2_05_query_metrics.csv": "9e3712686c27c05d6aa28cf1e5a07007e5dabce286919ca4e241dfef8c6b8657",
+  "inputs/train.csv": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "requirements.txt": "e825b7ed5df6cd8c45bb8a99af61154714f5d72b5ebefc8803e69bbb2b28ea6f",
+  "scripts/alignment_core.py": "c30a77957974f319858ebc2060d3c99f6cbb0ce09ecad9047f21639930ce60eb",
+  "scripts/p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+  "scripts/p2_05_reference.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+  "scripts/run_p2_matched.py": "c04c3f251a53fa8a5dfd71834c90e8d5f0c8a66cfa1f0f07f88a69995495735b"
+}

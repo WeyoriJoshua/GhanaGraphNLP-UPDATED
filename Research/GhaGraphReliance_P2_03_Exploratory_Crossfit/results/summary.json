@@ -1,0 +1,26 @@
+{
+  "scope": "Exploratory cross-fitting on previously inspected validation; NOT train-partition-derived OOF and NOT confirmatory.",
+  "queries": 4155,
+  "groups": 1133,
+  "folds": 5,
+  "model": "StandardScaler + Ridge(alpha=10) predicting per-query incremental Success@1",
+  "decision": "activate fixed graph fusion iff out-of-fold expected delta > 0",
+  "fusion_conditions": [
+    0.005,
+    0.02
+  ],
+  "rerank_top_k": 10,
+  "feature_count_text": 5,
+  "feature_count_graph_aware": 15,
+  "crossfit_group_overlap": 0,
+  "original_e5_macro_s1": 0.4226343152010973,
+  "runtime_seconds": 1.75,
+  "limitations": [
+    "The fixed weights came from previously explored P2_02 validation settings; no independent selection.",
+    "The selector is trained with labels from the historically inspected validation partition, so cross-fitting does not undo prior research-level data reuse.",
+    "No graph is rebuilt per fold; underlying graph was trained on Paper 1 training partition and contains no validation translation edges.",
+    "True train-derived nested out-of-fold graph/text scores and a new protected test remain future work.",
+    "Publisher-observed relevance has not undergone independent linguistic adjudication.",
+    "Rare benefit/harm events can make utility prediction unstable; these are exploratory point estimates."
+  ]
+}

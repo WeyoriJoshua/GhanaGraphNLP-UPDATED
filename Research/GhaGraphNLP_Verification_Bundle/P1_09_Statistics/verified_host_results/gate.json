@@ -1,0 +1,9 @@
+{
+  "stage_status": "PAIRED_VALIDATION_STATISTICS_COMPLETED",
+  "artifact_sha256": {
+    "paired_comparisons.csv": "fa0238e2832d34bb29c248d30a20aa0e06ba0ea141da27abaef7d0cc2f303533",
+    "analysis_report.json": "398422b4dbc28be8f386fd741032e9da24521916245033f85d6b666ad2645213",
+    "task_sample_sizes.csv": "b59640c8441eaef560270ef2ae0ccba0f6994fbce6f48d3f68fd442ea9fe5589",
+    "resource_environment.json": "62efe790ffb2c644e753fda879fd857fead084b8afcf4bc5a08fe4e633cb4956"
+  }
+}

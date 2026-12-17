@@ -1,0 +1,40 @@
+{
+  "status": "SUCCESS",
+  "parameters": {
+    "mode": "audit",
+    "previous": "inputs/previous_e5_oof.csv",
+    "train": "inputs/train.csv",
+    "output": "outputs/audit",
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cuda",
+    "batch_size": 32,
+    "chunk_size": 64,
+    "outer_folds": 3,
+    "inner_folds": 2,
+    "alphas": "0,0.001,0.003,0.005,0.01",
+    "rewires": 3,
+    "bootstrap": 1500,
+    "languages": "",
+    "max_pairs_per_language": 0
+  },
+  "started_utc": "2026-11-10T23:51:57.166099+00:00",
+  "audit": {
+    "mode": "independent audit of previously uploaded E5 predictions",
+    "status": "AUDITED",
+    "n_queries": 37080,
+    "groups": 9893,
+    "tasks": 10,
+    "input_sha256": "8371dcec5d24f0ccb9398f7fd2074b0852279b83ff2726afb484400fe5f0a47f",
+    "macro": {
+      "text_success": 0.4927402604002481,
+      "fusion_success": 0.49665452088291484,
+      "text_only_success": 0.49513471354861416,
+      "graph_aware_success": 0.4950191436983892,
+      "text_mrr": 0.5436937009323759,
+      "fusion_mrr": 0.5476189718015526
+    },
+    "limitations": "No underlying graph scores in this CSV; cannot conduct structural rewiring from summaries alone. Previously chosen alpha remains exploratory."
+  },
+  "completed_utc": "2026-11-10T23:51:58.895090+00:00"
+}

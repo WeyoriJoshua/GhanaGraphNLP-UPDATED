@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-11-10T21:50:41.107484+00:00",
+  "mode": "run",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "parameters": {
+    "train": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphReliance_P2_Consolidated_One_Command\\GhaGraphReliance_P2_Consolidated\\inputs\\train.csv",
+    "output": "outputs\\all_five",
+    "languages": "",
+    "outer_folds": "3",
+    "inner_folds": "2",
+    "max_features": "2000",
+    "alpha": "0.005",
+    "verify_existing": "False"
+  },
+  "preflight": "passed",
+  "experiment": "completed",
+  "results": {
+    "status": "verified",
+    "evaluated_queries": 37080,
+    "languages": [
+      "Ewe",
+      "Fante",
+      "Ga",
+      "Kusaal",
+      "Twi"
+    ],
+    "macro": {
+      "text_success": 0.058553992151983814,
+      "graph_success": 0.006920092014881257,
+      "fusion_success": 0.059475572831198475,
+      "text_only_success": 0.05946038910814959,
+      "graph_aware_success": 0.05946038910814959
+    },
+    "verification": "recomputed query metrics, hashes, group overlap and files",
+    "resource_logs": "available"
+  },
+  "status": "SUCCESS",
+  "elapsed_seconds": 187.97
+}

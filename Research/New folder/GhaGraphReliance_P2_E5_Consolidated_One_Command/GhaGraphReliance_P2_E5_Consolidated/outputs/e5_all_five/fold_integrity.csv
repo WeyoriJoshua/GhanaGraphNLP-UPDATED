@@ -1,0 +1,4 @@
+fold,train_pairs,eval_pairs,train_groups,eval_groups,shared_groups,eval_queries,meta_queries,beneficial,harmful,neutral
+0,12278,6283,6577,3316,0,12557,24523,156,70,24297
+1,12515,6046,6632,3261,0,12083,24997,168,84,24745
+2,12329,6232,6577,3316,0,12440,24640,145,63,24432

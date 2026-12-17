@@ -1,0 +1,15 @@
+{
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "input_rows": 18561,
+  "languages": [
+    "Ewe",
+    "Fante",
+    "Ga",
+    "Kusaal",
+    "Twi"
+  ],
+  "groups": 9893,
+  "backend": "e5",
+  "smoke_test": false,
+  "no_candidate_test_used": true
+}

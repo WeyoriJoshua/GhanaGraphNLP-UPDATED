@@ -1,0 +1,4 @@
+fold,train_pairs,eval_pairs,inner_queries,outer_queries,train_groups,eval_groups,shared_outer_groups,text_alpha,graph_alpha,rewired_mean_alpha,permuted_alpha,lexical_alpha,graph_lexical_alpha,aligned_direct_alpha,aligned_direct_char_alpha,text_beta,graph_beta,rewired_mean_beta,permuted_beta,lexical_beta,graph_lexical_beta,aligned_direct_beta,aligned_direct_char_beta
+0,91,49,182,98,90,48,0,0.0,0.0,0.0,0.0,0.0,0.03,0.003,0.06,0.0,0.0,0.0,0.0,0.06,0.06,0.0,0.06
+1,94,46,188,92,92,46,0,0.0,0.06,0.003,0.0,0.0,0.0,0.06,0.06,0.0,0.0,0.0,0.0,0.06,0.06,0.0,0.06
+2,95,45,190,90,94,44,0,0.0,0.03,0.0,0.0,0.0,0.0,0.03,0.06,0.0,0.0,0.0,0.0,0.06,0.06,0.0,0.06

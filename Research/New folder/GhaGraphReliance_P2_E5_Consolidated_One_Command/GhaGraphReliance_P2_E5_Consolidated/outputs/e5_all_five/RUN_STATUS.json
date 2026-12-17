@@ -1,0 +1,115 @@
+{
+  "experiment": "P2_04_E5_TRAINING_DERIVED_GROUPED_NESTED",
+  "backend": "e5",
+  "model": "intfloat/multilingual-e5-base",
+  "status": "COMPLETED_EXPLORATORY_E5",
+  "args": {
+    "train": "inputs\\train.csv",
+    "output": "outputs\\e5_all_five",
+    "backend": "e5",
+    "model": "intfloat/multilingual-e5-base",
+    "device": "cuda",
+    "batch_size": 32,
+    "chunk_size": 64,
+    "outer_folds": 3,
+    "inner_folds": 2,
+    "alpha": 0.005,
+    "utility_threshold": 0.0,
+    "bootstrap": 500,
+    "languages": "",
+    "max_pairs_per_language": 0
+  },
+  "warnings": [
+    "Previously selected fusion alpha and candidate construction remain exploratory.",
+    "Publisher-observed relevance, not independently linguistically validated.",
+    "No untouched protected test is used."
+  ],
+  "train_pairs": 18561,
+  "evaluated_queries": 37080,
+  "unique_evaluated_groups": 9893,
+  "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "macro": {
+    "text_success": 0.4927402604002481,
+    "graph_success": 0.006586144431872709,
+    "fusion_success": 0.49665452088291484,
+    "text_only_success": 0.49513471354861416,
+    "graph_aware_success": 0.4950191436983892,
+    "text_mrr": 0.543693700932376,
+    "fusion_mrr": 0.5476189718015526,
+    "text_only_mrr": 0.5464039944212822,
+    "graph_aware_mrr": 0.5461481656401105,
+    "text_recall10": 0.6365802480787309,
+    "fusion_recall10": 0.6398718462919895
+  },
+  "graph_vs_text_only_delta_pp": -0.011556985022498356,
+  "folds": [
+    {
+      "fold": 0,
+      "train_pairs": 12278,
+      "eval_pairs": 6283,
+      "train_groups": 6577,
+      "eval_groups": 3316,
+      "shared_groups": 0,
+      "eval_queries": 12557,
+      "meta_queries": 24523,
+      "beneficial": 156,
+      "harmful": 70,
+      "neutral": 24297
+    },
+    {
+      "fold": 1,
+      "train_pairs": 12515,
+      "eval_pairs": 6046,
+      "train_groups": 6632,
+      "eval_groups": 3261,
+      "shared_groups": 0,
+      "eval_queries": 12083,
+      "meta_queries": 24997,
+      "beneficial": 168,
+      "harmful": 84,
+      "neutral": 24745
+    },
+    {
+      "fold": 2,
+      "train_pairs": 12329,
+      "eval_pairs": 6232,
+      "train_groups": 6577,
+      "eval_groups": 3316,
+      "shared_groups": 0,
+      "eval_queries": 12440,
+      "meta_queries": 24640,
+      "beneficial": 145,
+      "harmful": 63,
+      "neutral": 24432
+    }
+  ],
+  "elapsed_seconds": 468.41,
+  "cache_embeddings": 57048,
+  "bootstrap": {
+    "units": "fraction, equal-task macro",
+    "group_count": 9893,
+    "bootstrap_successful": 500,
+    "estimates": {
+      "text_success": {
+        "mean": 0.4927402604002481,
+        "ci95_low": 0.4855716148401666,
+        "ci95_high": 0.5008463137106204
+      },
+      "fusion_success": {
+        "mean": 0.49665452088291484,
+        "ci95_low": 0.48942822283253345,
+        "ci95_high": 0.504932079638758
+      },
+      "text_only_success": {
+        "mean": 0.49513471354861416,
+        "ci95_low": 0.4879249492935649,
+        "ci95_high": 0.5033281816451332
+      },
+      "graph_aware_success": {
+        "mean": 0.4950191436983892,
+        "ci95_low": 0.4881906720932948,
+        "ci95_high": 0.5031433777738155
+      }
+    }
+  }
+}

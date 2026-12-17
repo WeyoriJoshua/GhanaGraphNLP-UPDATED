@@ -1,0 +1,4 @@
+outer_fold,outer_train_pairs,outer_eval_pairs,inner_meta_queries,inner_positive_utility,shared_groups,outer_eval_queries
+0,12209,6352,24394,18,0,12686
+1,12482,6079,24936,20,0,12144
+2,12431,6130,24830,21,0,12250

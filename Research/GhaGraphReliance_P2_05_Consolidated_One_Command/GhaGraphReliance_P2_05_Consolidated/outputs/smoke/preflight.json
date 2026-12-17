@@ -1,0 +1,18 @@
+{
+  "sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "pairs": 36,
+  "groups": 36,
+  "languages": [
+    "Ewe"
+  ],
+  "backend": "hash-smoke",
+  "alpha_grid": [
+    0.0,
+    0.001,
+    0.003,
+    0.005,
+    0.01
+  ],
+  "rewire_replicates": 1,
+  "max_pairs_per_language": 36
+}

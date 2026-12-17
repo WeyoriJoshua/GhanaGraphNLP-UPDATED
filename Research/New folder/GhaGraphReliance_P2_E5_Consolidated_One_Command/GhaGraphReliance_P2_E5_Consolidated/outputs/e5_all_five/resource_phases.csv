@@ -1,0 +1,9 @@
+phase,seconds,rss_start_mib,rss_end_mib,outer
+preflight,0.323,150.02,163.42,
+load_encoder,37.399,163.42,1190.41,
+inner_meta_generation,139.532,1192.62,1768.17,0.0
+outer_evaluation,86.629,1768.17,1827.24,0.0
+inner_meta_generation,65.6,1823.14,1853.76,1.0
+outer_evaluation,36.448,1853.76,1855.96,1.0
+inner_meta_generation,61.711,1848.77,1860.89,2.0
+outer_evaluation,37.091,1860.89,1862.65,2.0

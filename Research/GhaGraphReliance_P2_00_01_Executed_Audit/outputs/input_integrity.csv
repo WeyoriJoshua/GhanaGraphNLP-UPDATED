@@ -1,0 +1,11 @@
+language,direction,queries,candidates,relevance_rows,aligned_methods
+Ewe,en_to_local,316,316,316,7
+Ewe,local_to_en,316,316,316,7
+Fante,en_to_local,300,300,300,7
+Fante,local_to_en,300,300,300,7
+Ga,en_to_local,744,744,744,7
+Ga,local_to_en,744,744,744,7
+Kusaal,en_to_local,306,306,306,7
+Kusaal,local_to_en,306,306,306,7
+Twi,en_to_local,411,412,412,7
+Twi,local_to_en,412,411,412,7

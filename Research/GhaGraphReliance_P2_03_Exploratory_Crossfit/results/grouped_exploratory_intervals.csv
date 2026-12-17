@@ -1,0 +1,9 @@
+alpha,comparison,difference_pp,ci95_low_pp,ci95_high_pp,bootstrap_replications,sampling_unit,scope
+0.005,Text-only selector − E5,0.6727981312720392,0.23193163693331323,1.169465140444435,2000,English-pivot group,"Exploratory, post-selection validation"
+0.005,Graph-aware selector − E5,0.969260645898605,0.49759946090314267,1.4786782989400706,2000,English-pivot group,"Exploratory, post-selection validation"
+0.005,Always fusion − E5,0.07819065517597378,-0.510365107523676,0.6674500726031657,2000,English-pivot group,"Exploratory, post-selection validation"
+0.005,Graph-aware − text-only selector,0.29646251462656564,0.0556850586475688,0.5424120112602687,2000,English-pivot group,"Exploratory, post-selection validation"
+0.02,Text-only selector − E5,-0.08892532554866446,-0.20114025117078682,0.013412555104881882,2000,English-pivot group,"Exploratory, post-selection validation"
+0.02,Graph-aware selector − E5,-0.18800261365441187,-0.4408444176155188,0.045450610570453506,2000,English-pivot group,"Exploratory, post-selection validation"
+0.02,Always fusion − E5,-11.341107509323393,-12.921710502804979,-9.695265648122508,2000,English-pivot group,"Exploratory, post-selection validation"
+0.02,Graph-aware − text-only selector,-0.0990772881057474,-0.3472681844979884,0.13840834750126904,2000,English-pivot group,"Exploratory, post-selection validation"

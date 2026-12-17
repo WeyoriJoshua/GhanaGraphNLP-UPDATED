@@ -1,0 +1,6 @@
+phase,seconds,rss_start_mib,rss_end_mib,fold
+inner_rewire_and_alpha_selection,0.1,170.95,171.71,0.0
+outer_structural_evaluation,0.069,171.71,172.05,0.0
+inner_rewire_and_alpha_selection,0.075,172.08,172.08,1.0
+outer_structural_evaluation,0.075,172.08,172.09,1.0
+nested_structural_controls,0.459,158.98,172.19,

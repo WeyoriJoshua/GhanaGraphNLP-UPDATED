@@ -1,0 +1,8 @@
+comparison,delta,ci95_low,ci95_high,difference_unit,bootstrap_directional_tail_descriptive,bootstrap_replications,unit,claim
+original_success - text_success,0.0,0.0,0.0,percentage points,1.0,25,global group,exploratory; not a confirmatory p-value
+original_success - rewired_success,1.3888888888888888,0.0,3.3333333333333313,percentage points,0.2692307692307692,25,global group,exploratory; not a confirmatory p-value
+original_success - permuted_success,0.0,0.0,0.0,percentage points,1.0,25,global group,exploratory; not a confirmatory p-value
+original_success - lexical_success,0.0,0.0,0.0,percentage points,1.0,25,global group,exploratory; not a confirmatory p-value
+original_success - ablated_success,0.0,0.0,0.0,percentage points,1.0,25,global group,exploratory; not a confirmatory p-value
+original_mrr - text_mrr,0.0,0.0,0.0,MRR difference,1.0,25,global group,exploratory; not a confirmatory p-value
+original_mrr - rewired_mrr,0.007127953674006306,-0.00029411337525372597,0.01775493025493025,MRR difference,0.11538461538461539,25,global group,exploratory; not a confirmatory p-value

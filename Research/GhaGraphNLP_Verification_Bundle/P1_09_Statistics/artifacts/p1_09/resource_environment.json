@@ -1,0 +1,20 @@
+{
+  "wall_seconds": 1.9915261999994982,
+  "cpu_seconds": 2.4375,
+  "peak_process_ram_bytes": 224698368,
+  "memory_method": "psutil sampled current process RSS",
+  "rss_sampling_seconds": 0.1,
+  "python": "3.10.20",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "gpu_used": false,
+  "energy_joules": null,
+  "flops": null,
+  "notes": "CPU analysis only. Sampled RSS may miss brief peaks; fallback OS high-water mark is process lifetime. No encoder inference.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  }
+}

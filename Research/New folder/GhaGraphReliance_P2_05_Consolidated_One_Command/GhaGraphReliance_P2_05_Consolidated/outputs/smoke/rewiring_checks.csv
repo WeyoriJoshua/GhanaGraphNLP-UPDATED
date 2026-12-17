@@ -1,0 +1,13 @@
+scope,fold,inner,language,direction,seed,rewire,edges,accepted_swaps,attempted_swaps,degrees_preserved
+inner,0,0,Ewe,en_to_local,28250906,0,7,63,70,True
+inner,0,0,Ewe,local_to_en,25493074,0,7,58,70,True
+inner,0,1,Ewe,en_to_local,28260906,0,14,124,140,True
+inner,0,1,Ewe,local_to_en,25503074,0,14,132,140,True
+outer,0,-1,Ewe,en_to_local,28250906,0,21,202,210,True
+outer,0,-1,Ewe,local_to_en,25493074,0,21,198,210,True
+inner,1,0,Ewe,en_to_local,28350906,0,7,56,70,True
+inner,1,0,Ewe,local_to_en,25593074,0,7,59,70,True
+inner,1,1,Ewe,en_to_local,28360906,0,8,75,80,True
+inner,1,1,Ewe,local_to_en,25603074,0,8,67,80,True
+outer,1,-1,Ewe,en_to_local,28350906,0,15,137,150,True
+outer,1,-1,Ewe,local_to_en,25593074,0,15,139,150,True

@@ -1,0 +1,13 @@
+{
+  "status": "READ_ONLY_RECHECK",
+  "rows": 37080,
+  "groups": 9893,
+  "tasks": 10,
+  "sha256": "9e3712686c27c05d6aa28cf1e5a07007e5dabce286919ca4e241dfef8c6b8657",
+  "macro_success1": {
+    "text_success": 0.4927402604002481,
+    "original_success": 0.4984727125145264,
+    "lexical_success": 0.5070443853101855
+  },
+  "scope": "Previously executed P2_05; not a fresh E5 run"
+}
