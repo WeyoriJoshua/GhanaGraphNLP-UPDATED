@@ -1,0 +1,11 @@
+language,replicate,edges_changed_pct,binary_degree_preserved,weight_multiset_preserved,weighted_degree_preserved,completed_swaps
+Ewe,0,85.78919769271106,True,True,False,1907
+Ewe,1,86.83796539066597,True,True,False,1907
+Fante,0,86.0180754917597,True,True,False,1881
+Fante,1,85.75225943646996,True,True,False,1881
+Ga,0,86.28378378378379,True,True,False,2960
+Ga,1,86.89189189189189,True,True,False,2960
+Kusaal,0,86.96852567642186,True,True,False,1811
+Kusaal,1,86.36112644947542,True,True,False,1811
+Twi,0,86.31713554987212,True,True,False,2346
+Twi,1,86.23188405797102,True,True,False,2346

@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED",
+  "fold": 2,
+  "config_hash": "72d4da2537a762ebc76de2151ffdd40ca6dab18feee495517011227b276e7c91",
+  "sha256": {
+    "task_metrics.csv": "7eb6118e577a1679fece9e1df2b640c6f037910216271b5129eb1e5aaa0569bc",
+    "query_metrics.csv.gz": "e9ce597a7aed48adcfc54f912766effbed95aa18a11ddc96697713434eccd00a",
+    "inner_beta_selection.csv": "589c2d3f1c07f4d155e32fe7eee31e12e890bf9fad56b10fb49bb07034a3b3aa",
+    "inner_beta_task_scores.csv": "9f9d8a79b18c3b26a8073aab6013aead3d5e63f08a1738e6adc83d1e2ab83b10",
+    "alignment_graph_diagnostics.csv": "58711a3578b3eaa8258af0fe4a84a74f80ca1eb91d03cb2f95edb1f0ad6c4137",
+    "rewiring_diagnostics.csv": "f0656352441376339d2dc9fa2919316495636b7c34d83a201919b271f71c84fd",
+    "estimated_alignment_edges.csv": "85c7d4d3658baa39ce4d4867b05436758a7c3632c413ef39bb727b1eb7faace4",
+    "linguistic_review_predictions_SEPARATE.csv": "76944965cb539b2065ceea58be659bb6cd08cd06725a86856bcb0575d8485763",
+    "partition_manifest.csv": "ae424db4ead4eb51e2ab63940325075d886b6cc62bc51540f15ccfa4b0e4cdce"
+  },
+  "split_stats": {
+    "outer_fit_pairs": 12073,
+    "inner_fit_pairs": 9666,
+    "inner_tune_pairs": 2407,
+    "outer_eval_pairs": 6036,
+    "human_review_pairs": 150,
+    "outer_train_groups": 6497,
+    "inner_fit_groups": 5197,
+    "inner_val_groups": 1300,
+    "outer_eval_groups": 3248,
+    "betas_selected": {
+      "direct": 0.1,
+      "graph3": 0.1,
+      "rewired_0": 0.025,
+      "rewired_1": 0.025
+    },
+    "candidate_protocol": "within-language and direction, aligned parallel pair index; equal-task macro"
+  }
+}

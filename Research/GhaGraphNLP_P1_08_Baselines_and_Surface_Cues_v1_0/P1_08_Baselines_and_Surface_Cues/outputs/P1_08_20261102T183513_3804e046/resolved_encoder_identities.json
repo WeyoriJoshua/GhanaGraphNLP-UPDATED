@@ -1,0 +1,44 @@
+[
+  {
+    "model": "sentence-transformers/LaBSE",
+    "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "prefix": "",
+    "reuse_original": true,
+    "resolved_revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+    "device": "cuda",
+    "status": "LOADED_FROZEN",
+    "parameter_count": 471517440,
+    "trainable_parameters": 0,
+    "checkpoint_logical_bytes": 3787092880
+  },
+  {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "max_seq_length": 128,
+    "batch_size": 8,
+    "prefix": "",
+    "reuse_original": true,
+    "resolved_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "device": "cuda",
+    "status": "LOADED_FROZEN",
+    "parameter_count": 117653760,
+    "trainable_parameters": 0,
+    "checkpoint_logical_bytes": 970254912
+  },
+  {
+    "model": "intfloat/multilingual-e5-base",
+    "revision": null,
+    "max_seq_length": 512,
+    "batch_size": 4,
+    "prefix": "query: ",
+    "reuse_original": false,
+    "resolved_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "device": "cuda",
+    "status": "LOADED_FROZEN",
+    "parameter_count": 278043648,
+    "trainable_parameters": 0,
+    "checkpoint_logical_bytes": 2246777369
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "stage": "P1_09",
+  "partition": "validation",
+  "input_gate_sha256": "6fb31b8daeb1c007d0f13fb61846cb9740c83d5c813ab95a674335c1dee14b8f",
+  "seed": 20261102,
+  "bootstrap": 5000,
+  "permutations": 9999,
+  "family_size": 22,
+  "estimand": "Equal-weight macro average across ten language-direction task means; A minus B.",
+  "bootstrap_method": "Global group resampling with replacement; task denominators recomputed per replicate; percentile 95% intervals are marginal, not simultaneous.",
+  "test_method": "Two-sided paired group sign randomization, fixed task denominators, plus-one Monte Carlo p; Holm correction across all 22 tests.",
+  "limitations": [
+    "Exploratory validation analysis; final candidate-test partition not evaluated.",
+    "Intervals and tests condition on this corpus, candidate pools, model checkpoints and fixed training run; no training-seed uncertainty.",
+    "Capitalization deletion is an unvalidated orthographic proxy, not proper-name masking.",
+    "Statistical significance does not establish linguistic quality or graph utility.",
+    "Inference uses the stored global English-pivot groups, not independently validated semantic-equivalence clusters."
+  ],
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "analysis_code_sha256": "982736f62ab3fc8a11c373dd30fb8a6628827fcb46b6d0ea7d2d02a2fda3b4be",
+  "input_zip_sha256": "e902eba700b06f8028b6c64de0309ae1961d34a70d88fded7af629f3b78d5a98"
+}

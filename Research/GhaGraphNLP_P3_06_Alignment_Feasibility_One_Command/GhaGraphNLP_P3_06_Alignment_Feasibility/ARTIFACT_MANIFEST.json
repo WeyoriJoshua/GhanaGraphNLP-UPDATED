@@ -1,0 +1,124 @@
+{
+  "project": "GhaGraphNLP-P3_06",
+  "build_date": "2026-11-17",
+  "phase": "alignment-feasibility-pilot",
+  "full_pretrained_e5_executed": false,
+  "human_alignment_validation_completed": false,
+  "software_smoke_executed": true,
+  "p3_05_baseline_frozen": true,
+  "preselected_blind_review_samples": 150,
+  "files": {
+    "QA_REPORT.md": {
+      "sha256": "ff0e3b98327e64c23ed70237a21fe9410b15b350a49bd8a86b83297e005bfefb",
+      "bytes": 2692
+    },
+    "README.md": {
+      "sha256": "966447aaee6e0ec1ba307bff1d7c8e44a9a84c92813e8463b7bd123ddcd027d4",
+      "bytes": 7656
+    },
+    "RUN_FULL.ps1": {
+      "sha256": "cbcd6634a92338739970c17f76e2736dd926bbc2d3060e7ffb20423776c32e1c",
+      "bytes": 1079
+    },
+    "RUN_SMOKE.ps1": {
+      "sha256": "a7932c197316222abf76953f1e8071ee91d448ae5eb33cbae5171a5181933031",
+      "bytes": 664
+    },
+    "RUN_VALIDATE.ps1": {
+      "sha256": "d351929ae9c67acee6e78a22b5dcf8d3f67b11c4aa57f07a8671f5302ae1c842",
+      "bytes": 656
+    },
+    "baseline_P3_05/FINAL_STATUS.json": {
+      "sha256": "cc4866d012987beb9d96aa17584bcf7e0722366b407392fbc7609b38598c6a2a",
+      "bytes": 1228
+    },
+    "baseline_P3_05/P3_05_CONFIG.json": {
+      "sha256": "7535b0c1e5206b560405cc483e386b0018be7afa3660a5c8e286562a4721e9df",
+      "bytes": 1240
+    },
+    "baseline_P3_05/RUN_REGISTER.csv": {
+      "sha256": "b5a91dbbdf2853f4aefd1cfd383191c4d7bca51ab1336a43ec06ba241f76b59a",
+      "bytes": 4602
+    },
+    "baseline_P3_05/per_configuration_macro.csv": {
+      "sha256": "d98919d6bf955b4e4a463aa5ad57244c0dd10c7bedb66f099dbc50e2c4c62871",
+      "bytes": 7406
+    },
+    "baseline_P3_05/seed_level_effects.csv": {
+      "sha256": "6cdd47fa76e94e767e4df9e33546dad5075f54885a62a0c7c2b5af100f419821",
+      "bytes": 2711
+    },
+    "decision_gates.csv": {
+      "sha256": "04a1b9b73fd763ceff5552df00d177058a757d8bf652a0f4fe0ed5dbea7cfe26",
+      "bytes": 1006
+    },
+    "docs/P3_06_Linguistic_Alignment_Reviewer_Manual.docx": {
+      "sha256": "9a32d33329762889941af926d62818d74600ce3795e11887f81507888331b717",
+      "bytes": 44043
+    },
+    "docs/P3_06_Research_Protocol.docx": {
+      "sha256": "efc37cd0b406853b05b8169ddd14595feae61fe3f1013b5650b166b4854da25a",
+      "bytes": 46326
+    },
+    "examples/annotation_example/SYNTHETIC_TOKEN_INDEX_EXAMPLE.csv": {
+      "sha256": "5e98c9aa9601312a92b866df8daa1c2daf27052f24d5763af63b29882bd7d937",
+      "bytes": 318
+    },
+    "examples/prepared_review_sample/P3_06_outer00_150_BLIND_review.csv": {
+      "sha256": "07b8c0a780d0e0097ef8c3620e8b2cab3601f0ca8028f8a168c3857e55b04d63",
+      "bytes": 75166
+    },
+    "examples/prepared_review_sample/PROVENANCE.md": {
+      "sha256": "c934a78e2260460d9adf0bd5b730409e5e732619e9b20b963f2c5a45c41e2b59",
+      "bytes": 364
+    },
+    "examples/prepared_review_sample/selected_group_keys.csv": {
+      "sha256": "cfb3bacbebb66ca89e4ede9f9443a4d1db5a1e803bbd994d8b8d583a96ba34f3",
+      "bytes": 20254
+    },
+    "examples/smoke_verification/FINAL_STATUS_SMOKE_ONLY.json": {
+      "sha256": "0aaf83ec7f496c8e6c0c3f656b96f866d99661e96adcf35373c3687f82778caa",
+      "bytes": 1346
+    },
+    "examples/smoke_verification/REVIEW_STATUS_SYNTHETIC_PARTIAL.json": {
+      "sha256": "d40fcb2b57cf98817006c7da9b3d0eefc1ee4ab62ed450092c85f2b6f3e7a3ef",
+      "bytes": 378
+    },
+    "examples/smoke_verification/alignment_graph_diagnostics_SMOKE_ONLY.csv": {
+      "sha256": "66ba85a03b06ce765d08e109c06ff906ab86537d113534e65b10be9d1214b929",
+      "bytes": 3158
+    },
+    "examples/smoke_verification/macro_success1_SMOKE_ONLY.csv": {
+      "sha256": "ebafb96aa52388961bb7a2a50fbe2e87a1f8274e7933e046b44b303568c6c8fc",
+      "bytes": 362
+    },
+    "examples/smoke_verification/paired_group_bootstrap_SMOKE_ONLY.csv": {
+      "sha256": "10a6ba019e01574337b160af33e0022ea65fc236a68226de2a87ac9d8744e5b8",
+      "bytes": 906
+    },
+    "inputs/train.csv": {
+      "sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+      "bytes": 6486326
+    },
+    "requirements.txt": {
+      "sha256": "803c8147d28e20d3ae0ae3ce3f05b3e41caa127db617f1f822bb5b21f478747e",
+      "bytes": 223
+    },
+    "scripts/alignment_core.py": {
+      "sha256": "ee29afc2b89e1b69999f6a947362cf44628b5960819f29f0e5de430c212c8417",
+      "bytes": 8658
+    },
+    "scripts/evaluate_linguistic_review.py": {
+      "sha256": "5cb777489c03975d6e1f900356ab106b35593898a51383dc2dd7a5f1ce3469bb",
+      "bytes": 5336
+    },
+    "scripts/run_p3_06.py": {
+      "sha256": "468f6dd226ba90ff56f56c494f2e644a02218b7a48b8326e7ce58e20863c8c6f",
+      "bytes": 23349
+    },
+    "tests/test_core.py": {
+      "sha256": "fae22fb5413143874b2fb902fd1180567f8d72375d450d9d1d7d4529abfd0345",
+      "bytes": 2972
+    }
+  }
+}

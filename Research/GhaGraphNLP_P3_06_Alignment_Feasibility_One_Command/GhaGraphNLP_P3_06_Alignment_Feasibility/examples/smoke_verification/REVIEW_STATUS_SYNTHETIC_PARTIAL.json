@@ -1,0 +1,10 @@
+{
+  "status": "PARTIAL_REVIEW_ANALYSIS",
+  "annotation_pairs": 2,
+  "pairs_with_two_reviewers": 2,
+  "total_sampled_pairs": 20,
+  "all_pairs_reviewed": false,
+  "two_reviewers_for_every_pair": false,
+  "mean_sure_link_jaccard": 1.0,
+  "limitations": "Mean sentence-level AER is descriptive. Consider micro-aggregated AER and adjudicated sure/possible sets before publication."
+}

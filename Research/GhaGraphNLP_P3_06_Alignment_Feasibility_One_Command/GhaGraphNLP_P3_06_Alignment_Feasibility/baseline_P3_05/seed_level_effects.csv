@@ -1,0 +1,27 @@
+contrast,comparison,seed_mean_pp,seed_sd_pp,n_seeds
+gate_open_posthoc_vs_learned,gate_open_posthoc minus gated_rgcn,0.1570226536897766,0.048628764548662426,3
+gated_vs_capacity,gated_rgcn minus capacity_mlp,-0.4928146368912545,0.060613031368729524,3
+gated_vs_fixedhalf,gated_rgcn minus fixedhalf_rgcn,0.08053537726871603,0.04666414482098414,3
+gated_vs_rgcn,gated_rgcn minus rgcn,-0.32581248185846107,0.1769170537112271,3
+original_vs_cross_removed,capacity_mlp original minus cross_removed,0.0,0.0,3
+original_vs_cross_removed,fixedhalf_rgcn original minus cross_removed,0.0011113795824012193,0.005762234300980725,3
+original_vs_cross_removed,gated_rgcn original minus cross_removed,-0.012468896140098024,0.02140979684019224,3
+original_vs_cross_removed,rgcn original minus cross_removed,0.012944206462258594,0.009755462459524088,3
+original_vs_cross_removed,sage original minus cross_removed,-0.015523738576672294,0.008641360191224228,3
+original_vs_no_edges,capacity_mlp original minus no_edges,0.0,0.0,3
+original_vs_no_edges,fixedhalf_rgcn original minus no_edges,0.02787594954899392,0.005670431872568822,3
+original_vs_no_edges,gated_rgcn original minus no_edges,0.02698579012199841,0.03219204263462285,3
+original_vs_no_edges,rgcn original minus no_edges,0.04316423304412123,0.02520893014101163,3
+original_vs_no_edges,sage original minus no_edges,0.012607974248096983,0.020141458030891304,3
+original_vs_typed_rewired_rep0,capacity_mlp original minus typed_rewired_rep0,0.0,0.0,3
+original_vs_typed_rewired_rep0,fixedhalf_rgcn original minus typed_rewired_rep0,0.0019112274669415466,0.013441055535630296,3
+original_vs_typed_rewired_rep0,gated_rgcn original minus typed_rewired_rep0,-0.0013806985294297532,0.030237542490250707,3
+original_vs_typed_rewired_rep0,rgcn original minus typed_rewired_rep0,-0.004353189780976582,0.015820342656888687,3
+original_vs_typed_rewired_rep0,sage original minus typed_rewired_rep0,-0.007667353338925945,0.0021050246480825464,3
+original_vs_typed_rewired_rep1,capacity_mlp original minus typed_rewired_rep1,0.0,0.0,3
+original_vs_typed_rewired_rep1,fixedhalf_rgcn original minus typed_rewired_rep1,-0.00029412256633641723,0.017279761450567324,3
+original_vs_typed_rewired_rep1,gated_rgcn original minus typed_rewired_rep1,0.0022840941857346655,0.027594303635546113,3
+original_vs_typed_rewired_rep1,rgcn original minus typed_rewired_rep1,0.0029413887476912137,0.001473311176380751,3
+original_vs_typed_rewired_rep1,sage original minus typed_rewired_rep1,-0.002518062333949536,0.013443862585604843,3
+rgcn_vs_capacity,rgcn minus capacity_mlp,-0.1670021550327935,0.15649363464419888,3
+sage_vs_capacity,sage minus capacity_mlp,-0.168772149970978,0.17307155540583055,3

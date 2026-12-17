@@ -1,0 +1,82 @@
+{
+  "zip_integrity": "PASS",
+  "source_file_sha256": "4f3da1b8ec2e9ebd8d979f365aa509c0380c3f9f4129a2d9594452238a914852",
+  "archive_entries": 43,
+  "e5_config_match": true,
+  "full_pairs": 18561,
+  "unique_pairs": 18561,
+  "unique_groups": 9893,
+  "role_counts": {
+    "alignment_fit": 11922,
+    "retrieval_eval": 6187,
+    "linguistic_review_group_excluded": 302,
+    "linguistic_review_selected": 150
+  },
+  "completed_outer_folds": 1,
+  "expected_outer_folds": 1,
+  "review_annotation_rows": 150,
+  "reviewer_entries_completed": 0,
+  "all_reported_sha256_matched": true,
+  "distinct_languages": [
+    "Ewe",
+    "Fante",
+    "Ga",
+    "Kusaal",
+    "Twi"
+  ],
+  "group_overlap_fit_eval": 0,
+  "group_overlap_fit_review": 0,
+  "group_overlap_eval_review": 0,
+  "group_excluded_mates_with_review_groups": 302,
+  "review_pairs_match_manifest": true,
+  "review_template_match_pairs": true,
+  "review_predictions_match_pairs": true,
+  "review_per_language": {
+    "Ewe": 30,
+    "Kusaal": 30,
+    "Twi": 30,
+    "Fante": 30,
+    "Ga": 30
+  },
+  "edges_count": 10905,
+  "edges_by_language": {
+    "Ewe": 1907,
+    "Fante": 1881,
+    "Ga": 2960,
+    "Kusaal": 1811,
+    "Twi": 2346
+  },
+  "nonfinite_edge_weights": 0,
+  "query_metric_rows": 111366,
+  "task_metric_rows": 90,
+  "methods": [
+    "e5_plus_direct",
+    "e5_plus_graph3",
+    "e5_plus_rewired_0",
+    "e5_plus_rewired_1",
+    "frozen_e5",
+    "lexical_direct",
+    "lexical_graph3",
+    "lexical_rewired_0",
+    "lexical_rewired_1"
+  ],
+  "query_pairs": 12374,
+  "query_unique_groups": 3298,
+  "query_duplicates_method_direction": 0,
+  "query_manifest_eval_match": true,
+  "nan_metric_rows": 0,
+  "out_of_range_metric_rows": 0,
+  "methods_count_per_query": {
+    "9": 12374
+  },
+  "task_recomputed_all_matched": true,
+  "max_task_metric_abs_error": 6.995042378665772e-08,
+  "max_macro_abs_error": 8.326672684688674e-17,
+  "max_paired_point_estimate_diff_pp": 0.0,
+  "rewire_edges_changed_min_pct": 85.75225943646996,
+  "rewire_edges_changed_max_pct": 86.96852567642186,
+  "rewiring_binary_degree_checks_reported_pass": true,
+  "baseline_source_sha_matches_config": true,
+  "baseline_record_manifest_count": 4,
+  "frozen_baseline_bytes_in_archive": false
+}

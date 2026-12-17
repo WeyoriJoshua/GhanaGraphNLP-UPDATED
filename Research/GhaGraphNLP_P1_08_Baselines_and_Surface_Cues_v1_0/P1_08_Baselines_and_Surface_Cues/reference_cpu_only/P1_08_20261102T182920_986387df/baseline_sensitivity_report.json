@@ -1,0 +1,31 @@
+{
+  "protocol": "P1_08_v1.0",
+  "partition": "validation",
+  "neural_training_performed": false,
+  "candidate_test_evaluated": false,
+  "config_sha256": "792f52c47f51f0afef1771857ffaa3319c6b9193d3d1a23d5d12024594f7c188",
+  "code_sha256": "3d0fbe302272e1bd2a863c4c024f438c33c16ae4e5314ddf4f6d30e180319d6f",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "input_baseline_gate_sha256": "ab3628a1468eed314038403df37b21cba0a720f66173c17331fbc23fbfe94e8b",
+  "encoder_status": "NOT_RUN_CPU_REFERENCE_ONLY",
+  "new_encoder": "intfloat/multilingual-e5-base",
+  "new_encoder_prefix": "query: on queries AND candidates for symmetric bitext retrieval",
+  "regimes": [
+    "original",
+    "numerals_removed",
+    "capitalization_proxy_removed"
+  ],
+  "tfidf_fit_policy": "One original training-only vocabulary fixed for all perturbations; no vocabulary refit on held-out or perturbed validation text.",
+  "statistical_status": "Descriptive paired metric differences; no new significance claim. Formal cluster tests can follow after checking the completed neural outputs.",
+  "limitations": [
+    "Capitalization deletion is an unvalidated orthographic proxy, not named-entity recognition. First detected word is retained; later uppercase-initial words across all languages are removed.",
+    "Deleting text can remove essential meaning and collapse candidate strings. IDs, candidate counts and original qrels remain fixed; collisions and empty strings are reported. This is a counterfactual diagnostic, not a new adjudicated bilingual corpus.",
+    "Numeral removal deletes Unicode decimal sequences and common numeric separators; other number words or forms may remain.",
+    "Tokenizer subword ratio, unknown counts and truncation are not proof of language competence or training exposure.",
+    "Old LaBSE/MiniLM original metrics are reused only with the exact recorded revisions and max lengths. Their original resource costs are not remeasured here.",
+    "E5 advertised multilingual support does not verify exposure to every Ghanaian study language; coverage evidence is recorded separately.",
+    "Model-specific sequence limits remain unequal; do not attribute gaps solely to model architecture.",
+    "Warm measurements are whole-workload latency with one warmup and three measured repeats; sampled RAM may miss transient peaks.",
+    "Energy and FLOPs are unmeasured; independent linguistic review and final test evaluation remain pending."
+  ]
+}

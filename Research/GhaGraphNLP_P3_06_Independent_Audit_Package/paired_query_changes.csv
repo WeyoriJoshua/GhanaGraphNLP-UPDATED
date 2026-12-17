@@ -1,0 +1,6 @@
+comparison,query_weighted_difference_pp,equal_task_macro_difference_pp,queries_improved,queries_regressed,queries_unchanged
+e5_plus_graph3 minus e5_plus_direct,-2.6264748666558915,-2.5980709324563107,140,465,11769
+e5_plus_graph3 minus frozen_e5,6.053014385000808,6.238236746739469,1058,309,11007
+e5_plus_graph3 minus e5_plus_rewired_0,7.119767253919508,7.525414952072304,1143,262,10969
+e5_plus_graph3 minus e5_plus_rewired_1,7.636980766122516,8.104854212298093,1193,248,10933
+e5_plus_direct minus frozen_e5,8.6794892516567,8.836307679195778,1300,226,10848

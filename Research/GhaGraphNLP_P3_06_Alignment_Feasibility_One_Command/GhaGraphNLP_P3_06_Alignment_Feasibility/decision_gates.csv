@@ -1,0 +1,7 @@
+Gate,Prerequisite,Prespecified_condition,Current_state
+Data integrity,Full run exact dataset hash and disjoint groups,Pass all fail-closed assertions,Software smoke passed; full E5 pending
+Human review coverage,Two independent reviewers per reviewed sentence,At least 25 of 30 per language for preliminary judgement; 30 of 30 preferred,NOT STARTED
+Human link quality,Independent blinded labels plus adjudication,Provisional macro precision >= 0.70 and AER <= 0.35 and no per-language precision < 0.55,NOT STARTED
+Graph utility,Direct lexical compared against graph using same W,e5_plus_graph3 minus e5_plus_direct >= 0.25 percentage points in exploratory pilot,NOT STARTED - full E5 pending
+Topology specificity,Original graph versus two exact degree-preserving rewires,Original exceeds both rewires in mean macro Success@1,NOT STARTED - full E5 pending
+Confirmatory research,All previous feasibility gates have supporting evidence,Separate pre-registered GNN study and protected evaluation,NOT AUTHORIZED

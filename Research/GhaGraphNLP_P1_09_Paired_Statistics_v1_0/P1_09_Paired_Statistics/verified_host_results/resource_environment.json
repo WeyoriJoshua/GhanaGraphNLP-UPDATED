@@ -1,0 +1,20 @@
+{
+  "wall_seconds": 2.045238335000249,
+  "cpu_seconds": 2.04608512,
+  "peak_process_ram_bytes": 257249280,
+  "memory_method": "OS process lifetime RSS high-water mark; includes interpreter startup and earlier work in this process",
+  "rss_sampling_seconds": 0.1,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "gpu_used": false,
+  "energy_joules": null,
+  "flops": null,
+  "notes": "CPU analysis only. Sampled RSS may miss brief peaks; fallback OS high-water mark is process lifetime. No encoder inference.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": null
+  }
+}

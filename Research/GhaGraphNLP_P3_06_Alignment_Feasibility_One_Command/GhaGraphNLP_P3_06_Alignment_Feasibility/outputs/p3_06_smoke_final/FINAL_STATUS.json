@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETED_COMPUTATIONAL_FEASIBILITY_AWAITING_HUMAN_REVIEW",
+  "backend": "hash",
+  "software_smoke_only": true,
+  "completed_outer_folds": 1,
+  "expected_outer_folds": 1,
+  "results": [
+    {
+      "fold": 0,
+      "status": "COMPLETE",
+      "eval_queries": 400,
+      "macro_success1": {
+        "lexical_direct": 0.13038231063888134,
+        "e5_plus_direct": 0.12205821573781524,
+        "e5_plus_graph3": 0.11377515892534666,
+        "lexical_graph3": 0.10189599372953566,
+        "frozen_e5": 0.07969319652673845,
+        "e5_plus_rewired_0": 0.07478775917449258,
+        "e5_plus_rewired_1": 0.07192428278160443,
+        "lexical_rewired_0": 0.04480556989943723,
+        "lexical_rewired_1": 0.02429384341149047
+      }
+    }
+  ],
+  "baseline_immutable": true,
+  "linguistic_review_completed": false,
+  "publication_claims_allowed": false,
+  "elapsed_seconds": 1.1720000000004802,
+  "limitations": [
+    "Automated IBM1 hypotheses are not gold alignments",
+    "Pilot performs fixed-weight graph diffusion, not a trainable GNN",
+    "No protected evaluation; one fold by default",
+    "No human language review until separate annotations collected",
+    "Uncalibrated edge confidence; no superiority claims without held-out validation",
+    "Bootstrap conditional on pilot partition; multiple comparisons exploratory"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "effect_recomputation": "22/22 passed within 1e-12",
+  "output_hashes": "all passed",
+  "input_artifact_hashes": 115,
+  "inference_scope": "Exploratory validation; no independent experiment replication"
+}

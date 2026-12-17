@@ -1,0 +1,1 @@
+Prepared BEFORE E5 execution using original train.csv, P3_05 GroupKFold(n_splits=3) fold 0, review_split(seed=20261117, review-per-lang=30). Review items are selected from outer TRAIN, with their groups entirely excluded from alignment fitting. Do not share outside approved reviewers without verifying corpus rights. This is BLIND: no model suggestions included.

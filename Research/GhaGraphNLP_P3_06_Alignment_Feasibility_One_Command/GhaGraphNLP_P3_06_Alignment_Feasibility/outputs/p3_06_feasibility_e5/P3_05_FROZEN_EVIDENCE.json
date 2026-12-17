@@ -1,0 +1,10 @@
+{
+  "baseline_file_hashes": {
+    "FINAL_STATUS.json": "cc4866d012987beb9d96aa17584bcf7e0722366b407392fbc7609b38598c6a2a",
+    "P3_05_CONFIG.json": "7535b0c1e5206b560405cc483e386b0018be7afa3660a5c8e286562a4721e9df",
+    "per_configuration_macro.csv": "d98919d6bf955b4e4a463aa5ad57244c0dd10c7bedb66f099dbc50e2c4c62871",
+    "seed_level_effects.csv": "6cdd47fa76e94e767e4df9e33546dad5075f54885a62a0c7c2b5af100f419821"
+  },
+  "baseline_input_sha": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "pilot_comparability": "Historical context only; pilot linguistic-review holdout reduces alignment fit and may change candidate protocol."
+}

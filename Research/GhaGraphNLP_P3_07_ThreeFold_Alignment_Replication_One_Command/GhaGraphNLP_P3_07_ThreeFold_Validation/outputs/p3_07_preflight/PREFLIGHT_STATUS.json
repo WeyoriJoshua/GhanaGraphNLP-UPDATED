@@ -1,0 +1,66 @@
+{
+  "status": "PASSED",
+  "original_pairs": 18561,
+  "review_pairs": 150,
+  "review_groups": 148,
+  "excluded_review_group_members": 452,
+  "computational_pairs": 18109,
+  "unique_eval_pairs": 18109,
+  "folds": [
+    {
+      "fold": 0,
+      "outer_train_pairs": 12072,
+      "inner_fit_pairs": 9580,
+      "inner_tune_pairs": 2492,
+      "outer_eval_pairs": 6037,
+      "outer_eval_groups": 3249,
+      "eval_Ewe": 897,
+      "eval_Fante": 933,
+      "eval_Ga": 2191,
+      "eval_Kusaal": 926,
+      "eval_Twi": 1090
+    },
+    {
+      "fold": 1,
+      "outer_train_pairs": 12073,
+      "inner_fit_pairs": 9594,
+      "inner_tune_pairs": 2479,
+      "outer_eval_pairs": 6036,
+      "outer_eval_groups": 3248,
+      "eval_Ewe": 884,
+      "eval_Fante": 899,
+      "eval_Ga": 2158,
+      "eval_Kusaal": 904,
+      "eval_Twi": 1191
+    },
+    {
+      "fold": 2,
+      "outer_train_pairs": 12073,
+      "inner_fit_pairs": 9666,
+      "inner_tune_pairs": 2407,
+      "outer_eval_pairs": 6036,
+      "outer_eval_groups": 3248,
+      "eval_Ewe": 921,
+      "eval_Fante": 921,
+      "eval_Ga": 2153,
+      "eval_Kusaal": 913,
+      "eval_Twi": 1128
+    }
+  ],
+  "dataset_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "historical_baseline_sha256": {
+    "P3_05": {
+      "FINAL_STATUS.json": "cc4866d012987beb9d96aa17584bcf7e0722366b407392fbc7609b38598c6a2a",
+      "P3_05_CONFIG.json": "7535b0c1e5206b560405cc483e386b0018be7afa3660a5c8e286562a4721e9df",
+      "per_configuration_macro.csv": "d98919d6bf955b4e4a463aa5ad57244c0dd10c7bedb66f099dbc50e2c4c62871",
+      "seed_level_effects.csv": "6cdd47fa76e94e767e4df9e33546dad5075f54885a62a0c7c2b5af100f419821"
+    },
+    "P3_06": {
+      "FINAL_STATUS.json": "f49cf200ae74067ab3e85dd622b5773fe58717897fba26b9412fd4b969eceeb6",
+      "P3_06_CONFIG.json": "41720722c6446d77adc5d20e48e5d535032830065e673c0d0f74945cb5958a0e",
+      "macro_success1.csv": "dec759d92746949288c721010c41c373cc36236c38ec1facd74d475ff3d2e067",
+      "paired_group_bootstrap.csv": "f31b5db953d1d84d3a3810bef73671e85520a5db99f7be3cc86079fde0e89ea5"
+    }
+  },
+  "info": "No E5, no alignment training, no retrieval evaluation performed."
+}

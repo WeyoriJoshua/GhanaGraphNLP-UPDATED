@@ -1,0 +1,35 @@
+{
+  "config_hash": "de08c935c48552ad24696757299a3c67129734ff4d73dc60f14aea152d5ede76",
+  "parameters": {
+    "baseline_dir": "baseline_P3_05",
+    "backend": "hash",
+    "model": "intfloat/multilingual-e5-base",
+    "hash_dim": 256,
+    "eval_folds": 1,
+    "max_pairs_per_language": 120,
+    "max_vocab": 150,
+    "max_tokens": 12,
+    "ibm_iters": 2,
+    "min_support": 1,
+    "min_link_score": 0.0,
+    "top_k": 6,
+    "diffusion_topk": 12,
+    "beta": 0.1,
+    "rewire_replicates": 2,
+    "rewire_seed": 8118,
+    "review_per_lang": 4,
+    "review_seed": 20261117,
+    "bootstrap": 50,
+    "input_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "baseline_sha256": {
+      "FINAL_STATUS.json": "cc4866d012987beb9d96aa17584bcf7e0722366b407392fbc7609b38598c6a2a",
+      "P3_05_CONFIG.json": "7535b0c1e5206b560405cc483e386b0018be7afa3660a5c8e286562a4721e9df",
+      "per_configuration_macro.csv": "d98919d6bf955b4e4a463aa5ad57244c0dd10c7bedb66f099dbc50e2c4c62871",
+      "seed_level_effects.csv": "6cdd47fa76e94e767e4df9e33546dad5075f54885a62a0c7c2b5af100f419821"
+    },
+    "runner_sha256": "468f6dd226ba90ff56f56c494f2e644a02218b7a48b8326e7ce58e20863c8c6f",
+    "alignment_core_sha256": "ee29afc2b89e1b69999f6a947362cf44628b5960819f29f0e5de430c212c8417",
+    "annotation_evaluator_sha256": "5cb777489c03975d6e1f900356ab106b35593898a51383dc2dd7a5f1ce3469bb"
+  },
+  "baseline_reviewed": true
+}

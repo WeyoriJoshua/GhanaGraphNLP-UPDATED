@@ -1,0 +1,7 @@
+method_a,method_b,difference_pp,ci95_low_pp,ci95_high_pp,bootstrap_reps,n_groups,n_queries,ci_scope
+e5_plus_direct,frozen_e5,8.836307679195778,8.10316817492726,9.565119510898526,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"
+e5_plus_graph3,e5_plus_direct,-2.5980709324563107,-3.018787386653578,-2.176976740226574,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"
+e5_plus_graph3,frozen_e5,6.238236746739469,5.543851828297312,6.900613850641026,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"
+e5_plus_graph3,e5_plus_rewired_0,7.525414952072304,6.857872778603431,8.212090575852757,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"
+e5_plus_graph3,e5_plus_rewired_1,8.104854212298093,7.389778446679762,8.830531335872388,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"
+lexical_direct,lexical_graph3,7.024084907446751,6.338521360686252,7.744294313862218,2500,3298,12374,"Exploratory, conditional on P3_06 one-fold evaluation and fixed hyperparameters"

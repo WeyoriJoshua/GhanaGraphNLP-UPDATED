@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.1,<3
+scipy>=1.11
+scikit-learn>=1.4
+# For full pretrained E5 if cached vectors are unavailable:
+sentence-transformers>=3.2,<6
+# CUDA-enabled torch if using E5 on GPU; install from official selector.

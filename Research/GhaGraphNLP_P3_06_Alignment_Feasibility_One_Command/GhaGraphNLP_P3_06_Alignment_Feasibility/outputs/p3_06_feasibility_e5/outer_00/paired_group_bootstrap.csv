@@ -1,0 +1,5 @@
+method_a,method_b,difference_pp,ci95_low_pp,ci95_high_pp,n_groups,n_queries,bootstrap_reps,ci_scope
+e5_plus_graph3,e5_plus_direct,-2.5980709324563107,-3.0283143051086503,-2.1956771559085597,3298,12374,300,conditional on this pilot fold and fixed learned lexicon; not an independent protected-test inference
+e5_plus_graph3,frozen_e5,6.238236746739469,5.545414606804858,6.934219762330621,3298,12374,300,conditional on this pilot fold and fixed learned lexicon; not an independent protected-test inference
+e5_plus_graph3,e5_plus_rewired_0,7.525414952072304,6.791088841245017,8.236542632884277,3298,12374,300,conditional on this pilot fold and fixed learned lexicon; not an independent protected-test inference
+e5_plus_graph3,e5_plus_rewired_1,8.104854212298093,7.388847604212538,8.910856873374652,3298,12374,300,conditional on this pilot fold and fixed learned lexicon; not an independent protected-test inference

@@ -1,0 +1,4 @@
+fold,outer_train_pairs,inner_fit_pairs,inner_tune_pairs,outer_eval_pairs,outer_eval_groups,eval_Ewe,eval_Fante,eval_Ga,eval_Kusaal,eval_Twi
+0,12072,9580,2492,6037,3249,897,933,2191,926,1090
+1,12073,9594,2479,6036,3248,884,899,2158,904,1191
+2,12073,9666,2407,6036,3248,921,921,2153,913,1128

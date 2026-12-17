@@ -1,0 +1,3 @@
+model,regime,success@1_difference_from_original,success@5_difference_from_original,success@10_difference_from_original,recall@10_difference_from_original,mrr_difference_from_original,ndcg@10_difference_from_original
+character_tfidf,capitalization_proxy_removed,-0.14114219698157124,-0.1416372249292866,-0.1390458430205148,-0.1390458430205148,-0.14002130564210385,-0.1407850144997901
+character_tfidf,numerals_removed,-0.009107473422514223,-0.01159894125443367,-0.012873562632692237,-0.012873562632692237,-0.010320366603740083,-0.011140277300681511

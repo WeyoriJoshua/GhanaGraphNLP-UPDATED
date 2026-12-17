@@ -1,0 +1,11 @@
+language,direction,n_queries,n_groups
+Ewe,en_to_local,316,316
+Ewe,local_to_en,316,316
+Fante,en_to_local,300,300
+Fante,local_to_en,300,300
+Ga,en_to_local,744,744
+Ga,local_to_en,744,744
+Kusaal,en_to_local,306,306
+Kusaal,local_to_en,306,306
+Twi,en_to_local,411,411
+Twi,local_to_en,412,411

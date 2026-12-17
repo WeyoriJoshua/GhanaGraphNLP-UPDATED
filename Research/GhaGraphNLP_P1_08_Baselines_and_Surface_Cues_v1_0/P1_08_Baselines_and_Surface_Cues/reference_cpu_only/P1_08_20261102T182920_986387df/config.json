@@ -1,0 +1,36 @@
+{
+  "protocol": "P1_08_v1.0",
+  "run_neural": false,
+  "regimes": [
+    "original",
+    "numerals_removed",
+    "capitalization_proxy_removed"
+  ],
+  "save_scores": true,
+  "encoders": [
+    {
+      "model": "sentence-transformers/LaBSE",
+      "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+      "max_seq_length": 256,
+      "batch_size": 8,
+      "prefix": "",
+      "reuse_original": true
+    },
+    {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "max_seq_length": 128,
+      "batch_size": 8,
+      "prefix": "",
+      "reuse_original": true
+    },
+    {
+      "model": "intfloat/multilingual-e5-base",
+      "revision": null,
+      "max_seq_length": 512,
+      "batch_size": 4,
+      "prefix": "query: ",
+      "reuse_original": false
+    }
+  ]
+}
