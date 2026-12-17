@@ -1,0 +1,41 @@
+{
+  "stage": "COMPLETED_DIAGNOSTIC_ONLY",
+  "dataset": "flores",
+  "revision": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+  "audit_status_sha256": "07f35f1492e441a3537aba2dc745e39736d50660493e7b7196ba4a8e85c5781f",
+  "training_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "benchmark_status_sha256": "1f16971a976e4063c389435a12d64be2276a4e61f8b6ec1caae21ae67275ecc6",
+  "candidate_test_scored": false,
+  "external_fitting": false,
+  "publication_ready": false,
+  "semantic_human_review": false,
+  "device": "cuda",
+  "python": "3.11.9",
+  "script_sha256": "780bc1168ec138dbe61f34aba99ac462ba59bcd4c66f4f6659b45ad12a69354a",
+  "helper_sha256": {
+    "core.py": "4626fd32d11143b6281508d09dd5645fa25f932f6529fe35dfb567e6e04a5429",
+    "p1_rev02a_reconstruct.py": "b59c1f137be7c390d1f974687683814df2a38b5ddf8ce4a591eaea5a2aa9a366",
+    "p1_rev02c_benchmark.py": "278b672696aaa9a2ce836eded4f14b6ff7589b65625eb96d5a085e8451b9193a"
+  },
+  "method_count": 14,
+  "evaluated_records": 110208,
+  "bootstrap_replicates": 1000,
+  "output_hashes": {
+    "coverage.csv": "603d18ee7b9a1fcbf85dae27a67f878cf93cd5757dc377db433d86c98a0848a4",
+    "embedding_geometry.csv": "48cf20666ceb2b0ddb24ef53f7f4acaa8e4d90378ed34f05915149f07ca30a08",
+    "generalisation_gaps.csv": "9051f00aca4fd56fa1a6fe6b08aba56560c7f409d76fbb17e428653b8c251ec5",
+    "macro_metrics.csv": "7134f84600740f0e1ceda88ab9943acce7d0fcd35e96a48d3bab1d8366ff5c04",
+    "operator_diagnostics.csv": "88664459e70f580983b4b26ba925f2e85c50ac42bd239db060e283b045123998",
+    "paired_contrasts.csv": "b42f1c028a64b75534c9c90efbf0337c6a12b6c40117393c6f22e2a812297bbc",
+    "query_metrics.csv": "05db6bc8296edf416da32b9d98d36a3c739951b8476640fd327c1424654f7187",
+    "scores/conservative_sensitivity_Ewe_en_to_local.npz": "ba0e26fbe46385c945a56e156ab4eaf21f56a6ca11a3f35cebb8a2cc94dfb2db",
+    "scores/conservative_sensitivity_Ewe_local_to_en.npz": "04089a5ef58c823c103fd83ec4b9e039fd5b346c52dbffec8a3bfa84532b5cba",
+    "scores/conservative_sensitivity_Twi_en_to_local.npz": "5101b3cfbc902ec9c362527d624c2c7cca210614789f8e6d85571fb4788d51e4",
+    "scores/conservative_sensitivity_Twi_local_to_en.npz": "ecff16870820cc821ebfeaf2cfb97d75703c579077247d96f9b5e59619507d16",
+    "scores/exact_screened_Ewe_en_to_local.npz": "a510cc0d5c063cfca4099770d55aab11950b59392d5382aa040f48709d6ec245",
+    "scores/exact_screened_Ewe_local_to_en.npz": "fc5cc941c9b4554848fe96096f79651df8bcbb9b09b1eceae00acbec04166d44",
+    "scores/exact_screened_Twi_en_to_local.npz": "d53a9fd0f1d122919d35d68c07a701e7e86a3b67075b1127447c9609099a46ec",
+    "scores/exact_screened_Twi_local_to_en.npz": "e4f65ccd623d7821a681c6ef14e2b50927e20c141eb411834ded7ca49e13dc7d",
+    "task_metrics.csv": "df9dbd2e1b92273acbaae19c2fdbaf1b8f7fa1f24a6057da597ecc762a40fc36"
+  }
+}

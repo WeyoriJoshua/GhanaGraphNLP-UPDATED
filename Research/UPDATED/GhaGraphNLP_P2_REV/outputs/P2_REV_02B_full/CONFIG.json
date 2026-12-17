@@ -1,0 +1,34 @@
+{
+  "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+  "backend": "e5",
+  "batch_size": 32,
+  "chunk_size": 48,
+  "device": "cuda",
+  "engine_sha256": "a6524bd0d7f22a979a03673fb7d7653ef9da01b8d14d82a80424a3c7195a16ba",
+  "groups": 9893,
+  "model": "intfloat/multilingual-e5-base",
+  "pairs": 18561,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "rewires": 5,
+  "scope": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "smoke_groups_per_language": 60,
+  "sources": {
+    "alignment_core.py": "c30a77957974f319858ebc2060d3c99f6cbb0ce09ecad9047f21639930ce60eb",
+    "p2_04_reference.py": "c6649159832f2719fe0083461a3a5ce04fd12a778fc97a3ab526c44af2299942",
+    "p2_05_reference.py": "86302f15ea786b4e13b8fe1522d791df080f6b767444370eef06a88702bf6c22",
+    "run_p2_matched.py": "c04c3f251a53fa8a5dfd71834c90e8d5f0c8a66cfa1f0f07f88a69995495735b"
+  },
+  "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "versions": {
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.11.0+cu126",
+    "transformers": "5.22.2"
+  }
+}

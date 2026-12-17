@@ -1,0 +1,32 @@
+{
+  "execution": "COMPLETED",
+  "publication_ready": false,
+  "diagnostic_only": true,
+  "data_gate": "BLOCKED",
+  "candidate_test_scored": false,
+  "training_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "audit_signature": "af7c1a7dffadcc4a947b41ed94988385f33a7e35e691cb31213406a8aaa6e526",
+  "embedding_sha256": "3539e6a67f120a6921a72b6dc1a2ac919cbf4e0801c6a58b7f4809b28524b39a",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "script_sha256": "b59c1f137be7c390d1f974687683814df2a38b5ddf8ce4a591eaea5a2aa9a366",
+  "core_sha256": "4626fd32d11143b6281508d09dd5645fa25f932f6529fe35dfb567e6e04a5429",
+  "tokenization": "case and punctuation preserving whitespace split on audit-canonical text",
+  "em_initialization": "uniform full target vocabulary, first update simplified algebraically",
+  "output_hashes": {
+    "macro_metrics.csv": "d8d43328d9532d550bb0cc1904a0daa130f90625780bb6c6b94c09da8d8beb6e",
+    "operator_diagnostics.csv": "276084a7bbef3f6503338c3103e436c0c42c5c1a404a4f24e922414a6bbdfc2b",
+    "query_metrics.csv": "91e609bd3dae6c20d8cfd31e9dec5bd5d1c29220c3a19d5e3d4852dbc81c8ad7",
+    "scores\\Ewe_en_to_local.npz": "2f01d334b8dc2e5bfafce91791af045885e9c510b4cb7d8a271b1d42d248260a",
+    "scores\\Ewe_local_to_en.npz": "86d68ce7cdf5119fd2a57e41c4ed02e244e52986caac5a069dfa20e1c4dd4661",
+    "scores\\Fante_en_to_local.npz": "b52d50575f490a01c01a3aded4ab26cb69d1088e31d5c106934b78095480a515",
+    "scores\\Fante_local_to_en.npz": "b2524ed7644cdff2cb613ab244d140a9603ca58ee638af56dfabc90a615f0bbf",
+    "scores\\Ga_en_to_local.npz": "669f4cd7faf8466cff74131497bced743370fa464c1b01b4ef03b4f6e2e14686",
+    "scores\\Ga_local_to_en.npz": "7756b115cf55c6aa57f699f293b85517ec1216c49ffece693ac87c7523719437",
+    "scores\\Kusaal_en_to_local.npz": "e2139a50d074370eea4dacb9208f149d959a9ac9947a9ae06cfa418e9e7b5a35",
+    "scores\\Kusaal_local_to_en.npz": "01cac0cd4490464d4cc449b3584f96f3354f2ea03b6536982947ef8c299f4814",
+    "scores\\Twi_en_to_local.npz": "ddffee55bfc31e0f1b262da7b607c99bd30db55057c377641cf81501dc039d07",
+    "scores\\Twi_local_to_en.npz": "f879419ee439204d06bb023258e8c1d639995d1132abdcbd2c90284fa0d10a84",
+    "task_metrics.csv": "04262ba2a6c6e27eeb716d6882c82ba8cbb6f11e67edf4fb72dc195fe9fdf613"
+  }
+}

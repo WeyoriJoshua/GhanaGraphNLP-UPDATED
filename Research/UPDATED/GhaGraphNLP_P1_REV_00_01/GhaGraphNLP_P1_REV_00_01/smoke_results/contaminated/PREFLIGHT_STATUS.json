@@ -1,0 +1,87 @@
+{
+  "execution": "COMPLETED",
+  "signature": "912a460089edbc9070f4a56987043097fd8b493c0477e1a85ce6b5c7f6169992",
+  "data_gate": "BLOCKED",
+  "historical_evidence_gate": "BLOCKED",
+  "synthetic": true,
+  "semantic_screening": "NOT_RUN",
+  "publication_ready": false,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5"
+  },
+  "summary": {
+    "pairs": 30,
+    "count_mismatches": [],
+    "invalid_rows": 0,
+    "duplicate_pairs": 0,
+    "cross_partition_components": 1,
+    "exact_overlap_keys": 4,
+    "near_duplicate_flags": 0,
+    "unresolved_flags": 0,
+    "semantic_screening": "NOT_RUN",
+    "screening_coverage": [
+      {
+        "scope": "English",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 4
+      },
+      {
+        "scope": "Ewe",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Fante",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Ga",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Kusaal",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Twi",
+        "status": "SCREENED",
+        "texts": 6,
+        "zero_char_vectors": 0
+      }
+    ],
+    "validation_queries": 20,
+    "validation_candidates": 20,
+    "validation_qrels": 20,
+    "candidate_test_scored": false,
+    "notes": "Audit-only; no automatic split changes. Thresholds are candidate-generation heuristics, not proof of semantic disjointness."
+  },
+  "output_hashes": {
+    "partition_counts.csv": "17eba00711d1a581056507f127775867a9bb38e68d252fc88be256cdfce70c50",
+    "historical_evidence_registry.csv": "873fad0b641f0fbc621a71b17c19568533326c43a3ace1e31eb9dfa8bf890a89",
+    "near_duplicate_flags.csv": "04d397ae6db009dc294a7ce34950069a922541b0b217b3f428ef7455a0c3ec7e",
+    "proposed_groups.csv": "507687b3251a4a91714f6ad9e75e67fe5dec1cee3320f61d0fd5e85ac3e2c9d0",
+    "validation_qrels.csv": "f97ca51e95c8c2ace4cd453db14d579ddd719a299db450a90ea54c1ee30fffae",
+    "invalid_rows.csv": "fa455cb0ac4d7b500c43273c05f576bbfa48ef5ffa7eb2bbe2f11a7e543c5423",
+    "exact_overlap.csv": "d5b5c3b58901f106cf30b3fdd249d27ba58abf04f41f4f046b4d05ccec10a709",
+    "duplicate_pairs.csv": "58ee1d23d9187f15cadf1c7e0d2ca7c2dc2729e405f0c12d4084919af68b6ce3",
+    "validation_queries.csv": "333dd266911e715a739c04c444e097311479816eaf82548c044931c2f4235e5a",
+    "historical_audit_summary.json": "a7b20d29c903da3b56e1cb9d9b414f0eb20f33cb68c7f1fc2b2b5d244ce672c5",
+    "dataset_audit.json": "f2c302a907b8002fcfb1b7222ac4184748b04adc74262e83538ca64472ad5f94",
+    "cross_partition_components.csv": "17c2607f8b129369e740400cfcd52025931e55bd9ffb50edb6c60d3660807780",
+    "input_hashes.json": "648c672fa91ffbb0ddde5b0dd0d3a9ed9d2b429d49f589ec4ba05e4869ec2c7e",
+    "validation_provenance.csv": "f8cdbaa21271203bdccbac6b52a7589cec49852786624d4a3a9501eadbd662ea",
+    "validation_candidates.csv": "a3f07c2a1c7a43e73f73185ed2def21447c3094eda300444a69d1f8f7e8f51fe",
+    "text_inventory.csv": "0a9b98df1c93cd1a3b71073dbe7530687c07e0b5a06fb27eb80656675f17c2b4",
+    "manuscript_direction_audit.csv": "66736def52e592476401865b7645b6725a187f2b108fc33dcac2ed5ea5b49507"
+  }
+}

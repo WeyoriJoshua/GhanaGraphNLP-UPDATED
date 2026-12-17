@@ -1,0 +1,88 @@
+{
+  "alignment": {
+    "alignment_definition": "symmetric square-root IBM1 posteriors filtered by support and mutual top-k; provisional hypotheses, not gold alignment",
+    "candidate_links": 2017,
+    "edge_score_is_calibrated_probability": false,
+    "english_covered_nodes": 1009,
+    "english_vocab": 1961,
+    "fit_pairs_used": 1879,
+    "retained_links": 1910,
+    "target_covered_nodes": 928,
+    "target_vocab": 1651
+  },
+  "candidates": 963,
+  "chunks": {
+    "chunk_000000_000048.npz": "96ca3c27f0c5df4bad5c5334dc4f951d56b59547c760c8ae3b5337cfcf9514ff",
+    "chunk_000048_000096.npz": "40475649a5c95258859a8681c0e3c7769d7f8dad271f702f205e383a6e2dc5bc",
+    "chunk_000096_000144.npz": "eedb352b255dbb130ef23bf4dde33e504acb5696f0271b0eaed768760bec9c11",
+    "chunk_000144_000192.npz": "53c995809f35a1f8747f5772b3114709ad973738f1d16cb4a51cf9209c4c69c8",
+    "chunk_000192_000240.npz": "d9735d6eb2599d689deb2452ac4cd7731eec3d74d603250636ffa60bdf29b89f",
+    "chunk_000240_000288.npz": "4f810b05900d463e601a6c76982e4aa183369481791e734f487bb41cf19ee1d9",
+    "chunk_000288_000336.npz": "41887acb07b6f220a48211344300c222664ce225716f1b73d5eb47a91d6b29b7",
+    "chunk_000336_000384.npz": "a1d0b2f2eb2b7061cff2290ac8d30b8efd1e7e3c53c7fe40ddf7757ae8d1c9a7",
+    "chunk_000384_000432.npz": "dc2849263aa38b3b2f664f68e892562049a0f8426d7b6b13848ea121b6289a60",
+    "chunk_000432_000480.npz": "540eaa7eac3d8f1a333ee6e91c49b0baeda78fc87ad91dff0eb88655c21ede8d",
+    "chunk_000480_000528.npz": "467bbdac1536e302d0aaf0caedf71c122053e99d5806859371a3022e2a44a633",
+    "chunk_000528_000576.npz": "7d3253118385c8fab5cc3e886e7018dcb1811b05c80fb33ef4e6dbfdbe1446fb",
+    "chunk_000576_000624.npz": "78fb0b5cdb087785430ae6e59d340d48c2a0c7a3f8dced86917de4d778d2b993",
+    "chunk_000624_000672.npz": "6f111fc2f5c585564998d2da8774325ce4d158b1f2bcd577185301ad513b3f73",
+    "chunk_000672_000720.npz": "6338494871a163536b424e906bbc2b362aea43153378233574957ea695038acd",
+    "chunk_000720_000768.npz": "663ae5a643d9d3b42cdb66f3a044a8736dd3e4a9a116309bbd41705d480b5f8f",
+    "chunk_000768_000816.npz": "1d183b18f091047591a147cae58367a5f9a7bc6e7a4fd6a8842fe17029e9c85f",
+    "chunk_000816_000864.npz": "d1748dfc9deb1833abb3831c3b698086723240ef56f491c002be975a1ebee8a9",
+    "chunk_000864_000912.npz": "1cb644e1f568005104bba1507064658c0bbba73b466aa14c71f0c7694aad6617",
+    "chunk_000912_000960.npz": "3675cb038690c634459a8f91cdec22663cd79bdd659951a5675b1b665b3d6abc",
+    "chunk_000960_000963.npz": "df1c8abad840c97987558d0d45f2b2a8014a598bc3ea76d632703b0b7508f570"
+  },
+  "fit_pairs": 1879,
+  "flat_fused_top1_disagreements": 0,
+  "flat_nnz": 445590,
+  "flat_normalized_max_abs": 0.0,
+  "flat_raw_max_abs": 0.0,
+  "flat_raw_top1_disagreements": 0,
+  "inventory_sha256": "f329cb8fd5800922d446a66c1f0985b5cec9aceb1df55471d21a3dd734ba5dc4",
+  "nonzero_graph_scores": 925346,
+  "queries": 963,
+  "rewires": [
+    {
+      "accepted_swaps": 18782,
+      "attempted_swaps": 18790,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 1.0,
+      "edges": 1879,
+      "seed": 36641333
+    },
+    {
+      "accepted_swaps": 18783,
+      "attempted_swaps": 18790,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 1.0,
+      "edges": 1879,
+      "seed": 36642342
+    },
+    {
+      "accepted_swaps": 18782,
+      "attempted_swaps": 18790,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 1.0,
+      "edges": 1879,
+      "seed": 36643351
+    },
+    {
+      "accepted_swaps": 18781,
+      "attempted_swaps": 18790,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 0.9989356040447046,
+      "edges": 1879,
+      "seed": 36644360
+    },
+    {
+      "accepted_swaps": 18780,
+      "attempted_swaps": 18790,
+      "degrees_preserved": true,
+      "edge_fraction_changed": 1.0,
+      "edges": 1879,
+      "seed": 36645369
+    }
+  ]
+}

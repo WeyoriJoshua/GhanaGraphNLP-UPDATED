@@ -1,0 +1,20 @@
+{
+  "execution": "COMPLETED_DIAGNOSTIC_ONLY",
+  "publication_ready": false,
+  "data_gate": "BLOCKED",
+  "candidate_test_scored": false,
+  "realizations_per_language": 30,
+  "training_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "audit_signature": "af7c1a7dffadcc4a947b41ed94988385f33a7e35e691cb31213406a8aaa6e526",
+  "reconstruction_status_sha256": "3c94ed3ce0b3194d670475537c8e14b9ed84a3fbd3df8eb39fc0b67a83cc2d27",
+  "script_sha256": "df022e42931c0299c6890ba4fd36e2d2bfe2f91ae2fd2d70c6f5127f100136af",
+  "core_sha256": "4626fd32d11143b6281508d09dd5645fa25f932f6529fe35dfb567e6e04a5429",
+  "reconstruction_script_sha256": "b59c1f137be7c390d1f974687683814df2a38b5ddf8ce4a591eaea5a2aa9a366",
+  "output_hashes": {
+    "authentic_checks.csv": "6c121330ec390361543a76eabefaa9ab581546ec972a8c9be7ebd71251516f3f",
+    "macro_metrics.csv": "91fb424b07fda7550a1d72ac288410de0f2bb0a85c698f192a661d486e4d1716",
+    "query_contrasts.csv": "d8c1516d6d919c85335b5b98e7acc3972e691a5ae5b8fb84a16816d3f662723c",
+    "rewiring_diagnostics.csv": "2d23a5ec8394d8fa4f90caf9a66ccf374109cb71a92318d77c9d65388f74ba80",
+    "task_metrics.csv": "108f9ef567b46f4d64201676738b3c2d8baf92eb8e7762831bf74b5ffd0f6ba1"
+  }
+}

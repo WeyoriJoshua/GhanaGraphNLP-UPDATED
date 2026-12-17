@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "diagnostic_override": false,
+  "publication_ready": false,
+  "score_sha256": "dff8652c284a6a635179678a3fe9469274833b8c79983c8adc03ab431f311593",
+  "manifest_signature": "282482a83d28acfface01a4eb14b28ec4a96346e8f93c09eed4a1025274c7cc1",
+  "metrics_scale": "fraction",
+  "note": "Score provenance and training-only fitting not verified by evaluator."
+}

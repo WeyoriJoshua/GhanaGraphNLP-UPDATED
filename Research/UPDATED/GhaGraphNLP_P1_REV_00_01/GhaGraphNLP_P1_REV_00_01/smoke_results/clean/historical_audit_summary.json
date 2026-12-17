@@ -1,0 +1,16 @@
+{
+  "direction_rows": 10,
+  "direction_mismatches": 10,
+  "missing_methods": [
+    "lexical_em",
+    "binary_idf_graph",
+    "aggregate_table",
+    "direct_binary_idf",
+    "e5",
+    "labse",
+    "char_tfidf",
+    "minilm",
+    "e5_csls"
+  ],
+  "note": "No automatic relabelling or experimental verification."
+}

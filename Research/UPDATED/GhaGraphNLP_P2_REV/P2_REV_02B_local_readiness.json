@@ -1,0 +1,920 @@
+{
+  "scope": "READINESS_ONLY_NO_RETRIEVAL_EXPERIMENT",
+  "archive_sha256": "371fa44ac2bbadc5ab9a7c69f4fea995f02d52a7cf18ca21e9d4bad9d6571002",
+  "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "engine_sha256": "a6524bd0d7f22a979a03673fb7d7653ef9da01b8d14d82a80424a3c7195a16ba",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu126",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.22.2",
+    "huggingface-hub": "2.4.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "gpu": {
+    "torch_cuda_build": "12.6",
+    "cuda_available": true,
+    "devices": [
+      {
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "memory_bytes": 6441926656
+      }
+    ]
+  },
+  "snapshots": [
+    {
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "refs": [
+        "main"
+      ],
+      "snapshot_path": "C:\\Users\\Admin\\.cache\\huggingface\\hub\\models--intfloat--multilingual-e5-base\\snapshots\\d128750597153bb5987e10b1c3493a34e5a4502a",
+      "size_bytes": 5322810412,
+      "file_count": 17
+    }
+  ],
+  "cache_main_ref": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "selected_snapshot": {
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "refs": [
+      "main"
+    ],
+    "snapshot_path": "C:\\Users\\Admin\\.cache\\huggingface\\hub\\models--intfloat--multilingual-e5-base\\snapshots\\d128750597153bb5987e10b1c3493a34e5a4502a",
+    "size_bytes": 5322810412,
+    "file_count": 17,
+    "file_sha256": {
+      ".eval_results/ArguAna.yaml": "b895847eff3a3c0108713d8c50f1ba993267fdeb81c80804258febe201723a3a",
+      ".gitattributes": "312a78ec7da89bec73d75fa3dcc2f19f2c75abc18189812f18f49f9ac525a5f2",
+      "1_Pooling/config.json": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+      "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+      "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "modules.json": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+      "onnx/config.json": "4c27930e59106027abab56f7531c1fa6b14bbf31e8229ec36d68affa4e869bcd",
+      "onnx/model.onnx": "84a4d426f7e87a6bf5bf195f0bae2c4a7d15f675b23ca96f42fab8326d7a77aa",
+      "onnx/model_O4.onnx": "f60256a833caee5c75a3903e589116752ee016ca7bc16f9b96e4db09984c5703",
+      "onnx/model_qint8_avx512_vnni.onnx": "2523551878658b305550d8759443822dbfda9ed9c8012ef2c354ba2c5b9de503",
+      "onnx/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "onnx/special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "onnx/tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "onnx/tokenizer_config.json": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15",
+      "openvino/openvino_model.bin": "116c03a2814daff8b5dd1894edef0405cffa552b6df71f7dd933a451c8aa0ea4",
+      "openvino/openvino_model.xml": "78fe22227275852cdda83bcbce44e7658d2075cb96453504b46eddd58c59d660",
+      "pytorch_model.bin": "f061cb7641880f52895cbacab7c4ab39b0844e2e6b73794f2798de460d9fa418",
+      "README.md": "9d129cb0b912b55c7b5378f976a9c35ae4796c80466b659ad63930d8ca090fca",
+      "sentence_bert_config.json": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "tokenizer_config.json": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15"
+    },
+    "cpu_probe": {
+      "shape": [
+        2,
+        768
+      ],
+      "finite": true,
+      "unit_norm": true
+    }
+  },
+  "historical_checkpoint_revision": "UNKNOWN; current cached commit does not prove historical identity",
+  "storage": {
+    "candidate_cells": 158819492,
+    "all_query_rows": 111240,
+    "outer_query_rows": 37080,
+    "chunks": 2358,
+    "raw_float32_bytes": 8893891552,
+    "recommended_free_bytes": 13264848088,
+    "free_bytes": 59643076608,
+    "disk_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P2_REV\\outputs",
+    "note": "Uncompressed score-array payload plus 25% and 2 GiB headroom; excludes model download; actual compressed size and peak RAM may differ."
+  },
+  "tasks": [
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 894,
+      "candidates": 892,
+      "cells": 797448
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 892,
+      "candidates": 894,
+      "cells": 797448
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 909,
+      "candidates": 909,
+      "cells": 826281
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 909,
+      "candidates": 909,
+      "cells": 826281
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2182,
+      "candidates": 2179,
+      "cells": 4754578
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2179,
+      "candidates": 2182,
+      "cells": 4754578
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 901,
+      "candidates": 900,
+      "cells": 810900
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 900,
+      "candidates": 901,
+      "cells": 810900
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1142,
+      "candidates": 1135,
+      "cells": 1296170
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1135,
+      "candidates": 1142,
+      "cells": 1296170
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 946,
+      "candidates": 944,
+      "cells": 893024
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 944,
+      "candidates": 946,
+      "cells": 893024
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 976,
+      "candidates": 975,
+      "cells": 951600
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 975,
+      "candidates": 976,
+      "cells": 951600
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2140,
+      "candidates": 2137,
+      "cells": 4573180
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2137,
+      "candidates": 2140,
+      "cells": 4573180
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 978,
+      "candidates": 977,
+      "cells": 955506
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 977,
+      "candidates": 978,
+      "cells": 955506
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1206,
+      "candidates": 1201,
+      "cells": 1448406
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1201,
+      "candidates": 1206,
+      "cells": 1448406
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 963,
+      "candidates": 963,
+      "cells": 927369
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 963,
+      "candidates": 963,
+      "cells": 927369
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 969,
+      "candidates": 969,
+      "cells": 938961
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 969,
+      "candidates": 969,
+      "cells": 938961
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2264,
+      "candidates": 2263,
+      "cells": 5123432
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2263,
+      "candidates": 2264,
+      "cells": 5123432
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 963,
+      "candidates": 963,
+      "cells": 927369
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 963,
+      "candidates": 963,
+      "cells": 927369
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1120,
+      "candidates": 1120,
+      "cells": 1254400
+    },
+    {
+      "outer_fold": 0,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1120,
+      "candidates": 1120,
+      "cells": 1254400
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 961,
+      "candidates": 958,
+      "cells": 920638
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 958,
+      "candidates": 961,
+      "cells": 920638
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 957,
+      "candidates": 957,
+      "cells": 915849
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 957,
+      "candidates": 957,
+      "cells": 915849
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2233,
+      "candidates": 2231,
+      "cells": 4981823
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2231,
+      "candidates": 2233,
+      "cells": 4981823
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 952,
+      "candidates": 952,
+      "cells": 906304
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 952,
+      "candidates": 952,
+      "cells": 906304
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1146,
+      "candidates": 1141,
+      "cells": 1307586
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1141,
+      "candidates": 1146,
+      "cells": 1307586
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 930,
+      "candidates": 929,
+      "cells": 863970
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 929,
+      "candidates": 930,
+      "cells": 863970
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 971,
+      "candidates": 970,
+      "cells": 941870
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 970,
+      "candidates": 971,
+      "cells": 941870
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2239,
+      "candidates": 2236,
+      "cells": 5006404
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2236,
+      "candidates": 2239,
+      "cells": 5006404
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 970,
+      "candidates": 968,
+      "cells": 938960
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 968,
+      "candidates": 970,
+      "cells": 938960
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1150,
+      "candidates": 1146,
+      "cells": 1317900
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1146,
+      "candidates": 1150,
+      "cells": 1317900
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 912,
+      "candidates": 912,
+      "cells": 831744
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 912,
+      "candidates": 912,
+      "cells": 831744
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 926,
+      "candidates": 926,
+      "cells": 857476
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 926,
+      "candidates": 926,
+      "cells": 857476
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2114,
+      "candidates": 2112,
+      "cells": 4464768
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2112,
+      "candidates": 2114,
+      "cells": 4464768
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 920,
+      "candidates": 920,
+      "cells": 846400
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 920,
+      "candidates": 920,
+      "cells": 846400
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1172,
+      "candidates": 1169,
+      "cells": 1370068
+    },
+    {
+      "outer_fold": 1,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1169,
+      "candidates": 1172,
+      "cells": 1370068
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 948,
+      "candidates": 948,
+      "cells": 898704
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 948,
+      "candidates": 948,
+      "cells": 898704
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 944,
+      "candidates": 944,
+      "cells": 891136
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 944,
+      "candidates": 944,
+      "cells": 891136
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2192,
+      "candidates": 2191,
+      "cells": 4802672
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2191,
+      "candidates": 2192,
+      "cells": 4802672
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 937,
+      "candidates": 937,
+      "cells": 877969
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 937,
+      "candidates": 937,
+      "cells": 877969
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1150,
+      "candidates": 1149,
+      "cells": 1321350
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 0,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1149,
+      "candidates": 1150,
+      "cells": 1321350
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 927,
+      "candidates": 927,
+      "cells": 859329
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 927,
+      "candidates": 927,
+      "cells": 859329
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 951,
+      "candidates": 951,
+      "cells": 904401
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 951,
+      "candidates": 951,
+      "cells": 904401
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2186,
+      "candidates": 2184,
+      "cells": 4774224
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2184,
+      "candidates": 2186,
+      "cells": 4774224
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 946,
+      "candidates": 946,
+      "cells": 894916
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 946,
+      "candidates": 946,
+      "cells": 894916
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1142,
+      "candidates": 1140,
+      "cells": 1301880
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": 1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1140,
+      "candidates": 1142,
+      "cells": 1301880
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "en_to_local",
+      "queries": 928,
+      "candidates": 924,
+      "cells": 857472
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Ewe",
+      "direction": "local_to_en",
+      "queries": 924,
+      "candidates": 928,
+      "cells": 857472
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "en_to_local",
+      "queries": 959,
+      "candidates": 958,
+      "cells": 918722
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Fante",
+      "direction": "local_to_en",
+      "queries": 958,
+      "candidates": 959,
+      "cells": 918722
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "en_to_local",
+      "queries": 2208,
+      "candidates": 2204,
+      "cells": 4866432
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Ga",
+      "direction": "local_to_en",
+      "queries": 2204,
+      "candidates": 2208,
+      "cells": 4866432
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "en_to_local",
+      "queries": 959,
+      "candidates": 957,
+      "cells": 917763
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Kusaal",
+      "direction": "local_to_en",
+      "queries": 957,
+      "candidates": 959,
+      "cells": 917763
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "en_to_local",
+      "queries": 1176,
+      "candidates": 1167,
+      "cells": 1372392
+    },
+    {
+      "outer_fold": 2,
+      "inner_fold": -1,
+      "language": "Twi",
+      "direction": "local_to_en",
+      "queries": 1167,
+      "candidates": 1176,
+      "cells": 1372392
+    }
+  ],
+  "checks": {
+    "archive_and_training_identity": true,
+    "all_nine_partition_checks": true,
+    "full_task_inventory": true,
+    "disk_budget": true,
+    "dependencies_present": true,
+    "cuda_available": true,
+    "single_selected_snapshot": true,
+    "local_model_probe": true
+  },
+  "errors": [],
+  "ready_for_review": true
+}

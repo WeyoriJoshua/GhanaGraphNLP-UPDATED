@@ -1,0 +1,87 @@
+{
+  "execution": "COMPLETED",
+  "signature": "af7c1a7dffadcc4a947b41ed94988385f33a7e35e691cb31213406a8aaa6e526",
+  "data_gate": "BLOCKED",
+  "historical_evidence_gate": "BLOCKED",
+  "synthetic": false,
+  "semantic_screening": "SCREENED_EXTERNAL_EMBEDDINGS",
+  "publication_ready": false,
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6"
+  },
+  "summary": {
+    "pairs": 22882,
+    "count_mismatches": [],
+    "invalid_rows": 0,
+    "duplicate_pairs": 0,
+    "cross_partition_components": 0,
+    "exact_overlap_keys": 0,
+    "near_duplicate_flags": 880917,
+    "unresolved_flags": 880917,
+    "semantic_screening": "SCREENED_EXTERNAL_EMBEDDINGS",
+    "screening_coverage": [
+      {
+        "scope": "English",
+        "status": "SCREENED",
+        "texts": 12370,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Ewe",
+        "status": "SCREENED",
+        "texts": 3456,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Fante",
+        "status": "SCREENED",
+        "texts": 3490,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Ga",
+        "status": "SCREENED",
+        "texts": 8117,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Kusaal",
+        "status": "SCREENED",
+        "texts": 3490,
+        "zero_char_vectors": 0
+      },
+      {
+        "scope": "Twi",
+        "status": "SCREENED",
+        "texts": 4289,
+        "zero_char_vectors": 0
+      }
+    ],
+    "validation_queries": 4155,
+    "validation_candidates": 4155,
+    "validation_qrels": 4156,
+    "candidate_test_scored": false,
+    "notes": "Audit-only; no automatic split changes. Thresholds are candidate-generation heuristics, not proof of semantic disjointness."
+  },
+  "output_hashes": {
+    "cross_partition_components.csv": "4a0ccd4dcbbfcefdffbc0674466fd3682f369d1028b61505405cabc238784704",
+    "dataset_audit.json": "648d614967a93c145987cb3807994c0c8bf28b662956f72448de691c19d93e3a",
+    "duplicate_pairs.csv": "58ee1d23d9187f15cadf1c7e0d2ca7c2dc2729e405f0c12d4084919af68b6ce3",
+    "exact_overlap.csv": "35fdba880b7cccc1ddbb861a32d085d942355ce1424eac0ab0afaffe269678f1",
+    "historical_audit_summary.json": "4fd0e695a7389b153cf10f719c644a5261f7cb200de410cadd08266b51a9b7e1",
+    "historical_evidence_registry.csv": "873fad0b641f0fbc621a71b17c19568533326c43a3ace1e31eb9dfa8bf890a89",
+    "input_hashes.json": "6d1c24e4468b42daade16ccc29388c011b46d1c13e41cfdedc60c0465160d48b",
+    "invalid_rows.csv": "fa455cb0ac4d7b500c43273c05f576bbfa48ef5ffa7eb2bbe2f11a7e543c5423",
+    "manuscript_direction_audit.csv": "66736def52e592476401865b7645b6725a187f2b108fc33dcac2ed5ea5b49507",
+    "near_duplicate_flags.csv": "493fdde764b29e5a110883030a4522e44c8c5061851ac006de89ca28974a2293",
+    "partition_counts.csv": "3f39bb0de35054f606869068851a8977327cf5bade1aa008e72465fa037ddaef",
+    "proposed_groups.csv": "5279951b34fb52349bd46cf0cec7f99605253900e08dce5d70d4d5bd092769e9",
+    "text_inventory.csv": "6f6b19acfbbba8a463278e2f2ff3771fc615841e316685b4812821f6a49b2ee6",
+    "validation_candidates.csv": "4aab1955425d09d2a37f009e25df94c0f05b0e463613d5e06e10194274ac2ac8",
+    "validation_provenance.csv": "2fcb6935f1da5183e975cbca4434e4a7441977905d92f97073667aef192cf4b1",
+    "validation_qrels.csv": "ad5af7eb6067fd7836fb0ed97aafe762f26ed6daf368e639a6349811a2839d99",
+    "validation_queries.csv": "52f09c80e04507d767311801422939a8e7a600bd616ff4f874c235f0bed035a6"
+  }
+}

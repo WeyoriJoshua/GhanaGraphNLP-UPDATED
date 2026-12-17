@@ -1,0 +1,38 @@
+test,rows,max_error,status
+reconstruction.audit_signature -> audit.signature,1,0.0,PASS
+structure.audit_signature -> audit.signature,1,0.0,PASS
+benchmark.audit_signature -> audit.signature,1,0.0,PASS
+resources.audit_signature -> audit.signature,1,0.0,PASS
+structure.training_sha256 -> reconstruction.training_sha256,1,0.0,PASS
+benchmark.training_sha256 -> reconstruction.training_sha256,1,0.0,PASS
+resources.training_sha256 -> reconstruction.training_sha256,1,0.0,PASS
+external.training_sha256 -> reconstruction.training_sha256,1,0.0,PASS
+structure.reconstruction_status_sha256 -> reconstruction.manifest SHA256,1,0.0,PASS
+benchmark.reconstruction_status_sha256 -> reconstruction.manifest SHA256,1,0.0,PASS
+benchmark.structure_status_sha256 -> structure.manifest SHA256,1,0.0,PASS
+resources.benchmark_status_sha256 -> benchmark.manifest SHA256,1,0.0,PASS
+external.benchmark_status_sha256 -> benchmark.manifest SHA256,1,0.0,PASS
+external.audit_status_sha256 -> external_audit.manifest SHA256,1,0.0,PASS
+external_audit.source_status_sha256 -> external_acquisition.manifest SHA256,1,0.0,PASS
+external_audit.benchmark_status_sha256 -> benchmark.manifest SHA256,1,0.0,PASS
+external_audit.internal_audit_signature -> audit.signature,1,0.0,PASS
+geometry.embedding_sha256 -> reconstruction.embedding_sha256,1,0.0,PASS
+resources.embedding_sha256 -> reconstruction.embedding_sha256,1,0.0,PASS
+external.revision -> external_acquisition.revision,1,0.0,PASS
+external.revision -> external_audit.revision,1,0.0,PASS
+statistical source archives,2,0.0,PASS
+task False,140,2.220446049250313e-16,PASS
+macro False,14,2.220446049250313e-16,PASS
+graph-flat False,4155,0.0,PASS
+task True,112,2.220446049250313e-16,PASS
+macro True,28,2.220446049250313e-16,PASS
+graph-flat True,7872,0.0,PASS
+reconstruction reuse,41550,0.0,PASS
+internal publisher top1 qrels,58170,0.0,PASS
+external gaps,112,1.6653345369377348e-16,PASS
+internal bootstrap contrasts,15,1.942890293094024e-16,PASS
+external bootstrap contrasts,8,9.020562075079397e-17,PASS
+stress task,360,2.220446049250313e-16,PASS
+stress macro,36,2.220446049250313e-16,PASS
+candidate pool macro,84,1.6653345369377348e-16,PASS
+latency summaries,870,9.989231664064846e-14,PASS

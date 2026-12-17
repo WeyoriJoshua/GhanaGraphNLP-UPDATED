@@ -1,0 +1,10 @@
+method,reported_s1_pp,reported_mrr,computed_s1_pp,computed_mrr,rows,tasks,sha256,status,note
+lexical_em,69.12,0.7553,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+binary_idf_graph,40.29,0.4947,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+aggregate_table,35.77,0.4498,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+direct_binary_idf,13.93,0.164,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+e5,42.26,0.49,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+labse,34.47,0.4135,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+char_tfidf,24.42,0.2769,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+minilm,9.88,0.1356,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied
+e5_csls,54.22,0.5898,,,,,,MISSING_ARTIFACT,No mapped historical query CSV supplied

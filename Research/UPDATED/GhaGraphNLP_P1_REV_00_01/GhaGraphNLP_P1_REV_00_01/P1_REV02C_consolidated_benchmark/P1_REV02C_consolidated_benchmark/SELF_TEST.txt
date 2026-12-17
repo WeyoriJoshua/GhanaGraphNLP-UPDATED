@@ -1,0 +1,2 @@
+SELF_TEST_PASSED
+Synthetic tests executed against original core.py; no full corpus or GPU run.

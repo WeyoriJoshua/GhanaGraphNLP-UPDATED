@@ -1,0 +1,16 @@
+language,partition,actual,expected
+Ewe,train,2803,2803
+Ewe,validation,316,316
+Ewe,candidate_test,341,341
+Fante,train,2854,2854
+Fante,validation,300,300
+Fante,candidate_test,337,337
+Ga,train,6589,6589
+Ga,validation,744,744
+Ga,candidate_test,797,797
+Kusaal,train,2842,2842
+Kusaal,validation,306,306
+Kusaal,candidate_test,344,344
+Twi,train,3473,3473
+Twi,validation,412,412
+Twi,candidate_test,424,424

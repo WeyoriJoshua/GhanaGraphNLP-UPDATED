@@ -1,0 +1,11 @@
+# P1_REV02B — Weighted alignment structural control
+Diagnostic only; original data gate remains blocked. No test retrieval. Requires the original project scripts core.py and p1_rev02a_reconstruct.py and locally retained P1_REV02A output (including all ten score matrices). NumPy and SciPy are already installed for 02A. Copy p1_rev02b_structure.py into main scripts directory, run from main project root:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/p1_rev02b_structure.py --self-test
+.\.venv\Scripts\python.exe scripts/p1_rev02b_structure.py --allow-blocked-diagnostic
+```
+
+Uses original training and audit fingerprint, verifies all recorded 02A file hashes and script hashes, and requires reconstructed authentic graph score agreement within 1e-10 plus identical top-1 IDs and metrics. Each language uses 30 independent seeded runs of simple bipartite edge swaps, ten accepted swaps per original edge, preserving row/column degrees exactly; the same rewired adjacency is transposed for reverse retrieval. Containment, vocabularies, IDF and validation candidate sets stay fixed. Reports zero-translation-edge deterministic tie baseline, not random ranking expectation. Seed labels 1–30 index realizations; actual PRNG seeds are in diagnostics. No claim of uniform sampling of degree-constrained graphs or null mixing proof. No model tuning. No significance claim. Controls are prospective design choices, not replication of exact historical random seeds or a separate proof of graphical storage benefit.
+
+Outputs: STATUS.json, macro_metrics.csv (original, translation_removed, 30 realization rows), task_metrics.csv (320 rows), rewiring_diagnostics.csv (150 rows), query_contrasts.csv (4155 paired query summaries across realizations), authentic_checks.csv (10 rows). Keep all for downstream grouped inference. Script refuses an existing output directory; for failed runs use --output with a fresh name. No corpus text or score matrices exported by this step; IDs and results can still be sensitive. Synthetic self-test checks degree invariants, multi-positive and tie-aware evaluator agreement with core.metrics; full corpus has not been executed in the assistant environment. No need to upload the large 02A score archive; retain locally.

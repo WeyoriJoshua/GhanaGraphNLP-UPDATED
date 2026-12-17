@@ -1,0 +1,13 @@
+test_accepted_links (test_core.Tests.test_accepted_links) ... ok
+test_character_flag (test_core.Tests.test_character_flag) ... ok
+test_global_group (test_core.Tests.test_global_group) ... ok
+test_invalid_scores (test_core.Tests.test_invalid_scores) ... ok
+test_metrics (test_core.Tests.test_metrics) ... ok
+test_multirelevance (test_core.Tests.test_multirelevance) ... ok
+test_normalisation (test_core.Tests.test_normalisation) ... ok
+test_tie_order (test_core.Tests.test_tie_order) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.690s
+
+OK

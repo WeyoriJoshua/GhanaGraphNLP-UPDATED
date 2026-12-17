@@ -1,0 +1,2 @@
+method,tasks,success_at_1,success_at_5,success_at_10,recall_at_10,reciprocal_rank,ndcg_at_10,tie_adjusted_success_at_1
+synthetic_oracle,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0

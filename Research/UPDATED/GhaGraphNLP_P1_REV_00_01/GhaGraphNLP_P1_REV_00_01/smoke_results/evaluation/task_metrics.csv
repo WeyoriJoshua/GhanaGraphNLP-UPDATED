@@ -1,0 +1,11 @@
+method,task,queries,success_at_1,success_at_5,success_at_10,recall_at_10,reciprocal_rank,ndcg_at_10,tie_adjusted_success_at_1
+synthetic_oracle,Ewe_en_to_local,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Ewe_local_to_en,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Fante_en_to_local,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Fante_local_to_en,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Ga_en_to_local,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Ga_local_to_en,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Kusaal_en_to_local,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Kusaal_local_to_en,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Twi_en_to_local,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+synthetic_oracle,Twi_local_to_en,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0

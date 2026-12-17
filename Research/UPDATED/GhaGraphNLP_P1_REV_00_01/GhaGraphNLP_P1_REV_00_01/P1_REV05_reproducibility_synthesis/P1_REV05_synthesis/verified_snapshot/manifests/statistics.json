@@ -1,0 +1,13 @@
+{
+  "source_benchmark_sha256": "3def916e1b581240e04cd34d9f6606b8529a3e34771467c9412c565cdb5df4eb",
+  "source_initial_audit_sha256": "7641561189b5d51c7f890608188214d1af31e7b85c10aafae655cb6e680e8ae0",
+  "queries": 4155,
+  "groups": 1133,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261208,
+  "sample_seed": 20261209,
+  "sample_queries": 381,
+  "review_items": 662,
+  "all_top1_qrels_checked": 58170,
+  "status": "DIAGNOSTIC_ONLY_HUMAN_JUDGMENTS_PENDING"
+}

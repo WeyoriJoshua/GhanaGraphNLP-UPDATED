@@ -1,0 +1,13 @@
+id,area,finding,evidence,claim_boundary
+C01,Corpus,"22,882 pairs; zero detected exact cross-partition keys",partition_counts.csv; audit manifest,Reported audit; not semantic independence
+C02,Equivalence,"4,155 internal and 7,872 external identical recorded graph/flat outcomes",operator_internal.csv; operator_external.csv; numerical_verification.csv,Ranks and predictions checked; full scores not regenerated
+C03,Alignment intervention,Authentic 40.29% vs rewired mean 0.314% S@1,rewiring_macro.csv,Conditional alignment dependence; not graph-specific superiority
+C04,Internal benchmark,EM 69.12%; graph 40.29% S@1,internal_macro.csv,"Publisher labels, validation only"
+C05,Efficiency,81.44% smaller graph array payload; flattened faster on measured hardware,efficiency_storage.csv; efficiency_latency.csv,Not complete serialized graph size
+C06,External reversal,EM 76.26% to 23.34%; E5 87.45%; graph 4.00%,external_gaps_macro.csv,Two languages; candidate/domain/variety/pretraining confounded
+C07,CSLS,External 92.34% S@1,external_macro.csv; external_contrasts.csv,Transductive
+C08,Robustness,Surface stress tests,robustness_macro.csv; robustness_changed_only.csv,"Fixed publisher labels, not semantic robustness"
+C09,Geometry,Scope-dependent concentration and effective rank,geometry_internal.csv; external_geometry.csv,"Descriptive, not causal"
+C10,Semantic integrity,No clearance,annotation_status.csv; audit manifest,Blocked
+C11,Human relevance,No adjudicated retrieval result,annotation_status.csv,Blocked
+C12,Rights and coverage,Nsanku not evaluated; redistribution unresolved,external_acquisition manifest,Blocked for broad claims
