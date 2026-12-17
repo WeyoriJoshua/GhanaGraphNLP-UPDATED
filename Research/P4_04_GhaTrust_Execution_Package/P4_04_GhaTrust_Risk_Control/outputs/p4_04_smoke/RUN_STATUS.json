@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P4_04",
+  "scope": "GROUPED DEVELOPMENT, NOT EXTERNAL TEST",
+  "input": "inputs/crossfit_query_confidence.csv",
+  "evidence_rows": 296640,
+  "analyzed_rows": 74160,
+  "methods": [
+    "aligned_direct_char",
+    "text"
+  ],
+  "tasks": 10,
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "global_groups": 9893,
+  "risk_targets": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "risk_unit": "Any accepted query error within an accepted group",
+  "threshold": "Strictly greater than calibration-learned raw margin",
+  "bound": "One-sided Clopper-Pearson with Bonferroni over searched cutoffs; depends on independent exchangeable accepted groups and transfer across folds; NOT a validated deployment guarantee",
+  "notes": [
+    "Historical model selection uses these development folds; results remain exploratory",
+    "Group-level any-error risk differs from query-level conditional error risk",
+    "Thresholds are specific to language and retrieval direction; candidate pools can shift",
+    "Missing accepted cases means undefined conditional risk, not zero",
+    "No evidence of exchangeability under real-world distribution shift"
+  ]
+}
