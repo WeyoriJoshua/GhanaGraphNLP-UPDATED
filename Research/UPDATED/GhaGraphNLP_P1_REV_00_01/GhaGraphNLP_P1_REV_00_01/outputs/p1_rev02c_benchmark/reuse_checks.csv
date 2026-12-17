@@ -1,0 +1,11 @@
+task,verified_prior_queries,max_metric_error,seconds
+Ewe_en_to_local,3160,0.0,1.088465200009523
+Ewe_local_to_en,3160,0.0,1.0185363000055077
+Fante_en_to_local,3000,0.0,0.9244184000126552
+Fante_local_to_en,3000,0.0,0.954338600000483
+Ga_en_to_local,7440,0.0,5.007659499999136
+Ga_local_to_en,7440,0.0,5.064497700004722
+Kusaal_en_to_local,3060,0.0,0.9533690999960527
+Kusaal_local_to_en,3060,0.0,0.9527813000022434
+Twi_en_to_local,4110,0.0,1.731353199997102
+Twi_local_to_en,4120,0.0,1.7025011000077939

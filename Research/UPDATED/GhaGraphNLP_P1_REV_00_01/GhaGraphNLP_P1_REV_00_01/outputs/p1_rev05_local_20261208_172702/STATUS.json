@@ -1,0 +1,10 @@
+{
+  "stage": "LOCAL_HASH_CHECKS_PASSED",
+  "publication_ready": false,
+  "counts": {
+    "MATCH": 140
+  },
+  "scope": "Byte integrity only, not score regeneration or semantic clearance",
+  "snapshot_status_sha256": "9ffc2b8b1a53c5e2c50744bd597467634b05ba17c708dd8af7b968715660cc0f",
+  "output_sha256": "71698e9bdd3523e7c5c17b69351d1616a241647e6938f554ddf9501594dd485d"
+}

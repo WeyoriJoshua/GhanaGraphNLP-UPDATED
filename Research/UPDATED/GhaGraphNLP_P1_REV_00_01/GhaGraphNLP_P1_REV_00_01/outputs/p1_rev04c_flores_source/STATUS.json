@@ -1,0 +1,31 @@
+{
+  "stage": "ACQUIRED",
+  "dataset": "flores",
+  "revision": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+  "source": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+  "permission_note": "User confirmed acceptance of dataset access conditions; CC BY-SA 4.0; no public raw redistribution",
+  "source_files": {
+    "eng": {
+      "path": "devtest/eng_Latn.jsonl",
+      "sha256": "afa116a2ffb7de95aa320c11c229301d76a8108cba3125744c10304ffaa128bd"
+    },
+    "ewe": {
+      "path": "devtest/ewe_Latn.jsonl",
+      "sha256": "dd7f310436a2ae636b5a57fe64276e41451753c8f38386b02f77a31130b04b62"
+    },
+    "twi": {
+      "path": "devtest/twi_Latn_akua1239.jsonl",
+      "sha256": "81d9597aa89339828f1b743c15779726ea0af9b2450dc94a5d0a66344f343a42"
+    }
+  },
+  "counts": {
+    "Ewe": 1012,
+    "Twi": 1012
+  },
+  "output_hashes": {
+    "external_pairs.csv": "6281d215855375d21aca6241fd299827150937683479143dea6da3334d1c214b",
+    "raw/eng.jsonl": "afa116a2ffb7de95aa320c11c229301d76a8108cba3125744c10304ffaa128bd",
+    "raw/ewe.jsonl": "dd7f310436a2ae636b5a57fe64276e41451753c8f38386b02f77a31130b04b62",
+    "raw/twi.jsonl": "81d9597aa89339828f1b743c15779726ea0af9b2450dc94a5d0a66344f343a42"
+  }
+}

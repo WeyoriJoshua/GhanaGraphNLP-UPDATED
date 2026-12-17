@@ -1,0 +1,11 @@
+task,max_abs_error,identical_top1
+Ewe_en_to_local,0.0,True
+Ewe_local_to_en,0.0,True
+Fante_en_to_local,0.0,True
+Fante_local_to_en,0.0,True
+Ga_en_to_local,0.0,True
+Ga_local_to_en,0.0,True
+Kusaal_en_to_local,0.0,True
+Kusaal_local_to_en,0.0,True
+Twi_en_to_local,0.0,True
+Twi_local_to_en,0.0,True

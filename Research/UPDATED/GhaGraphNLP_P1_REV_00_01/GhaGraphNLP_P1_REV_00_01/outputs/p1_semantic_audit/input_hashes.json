@@ -1,0 +1,11 @@
+{
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\configs\\local.semantic.json": "a454884807a6682c60a731260bfab08793082d355ba6a4d81fb3355c6feae0d4",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\inputs\\train.csv": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\inputs\\validation.csv": "92486c2296becffd973ea9f9caec4f9921410c449b4aad074c4e837335bfae96",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\inputs\\candidate_test.csv": "096d53a7b7aa2553691fa0e90bae4ca1e21b27cb582cc4405a3b741b160be827",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\configs\\manuscript_tables.json": "e8c30123cc2a438b730dfc0906e78b143531a4ae2d5d4a8960585cef7939e3c0",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\scripts\\p1_rev00_01.py": "f6725819d358e12dc2c50ee9a212ca72d72b367b4140d47bfd17439c3c7f9bab",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\scripts\\core.py": "4626fd32d11143b6281508d09dd5645fa25f932f6529fe35dfb567e6e04a5429",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\outputs\\p1_semantic_embeddings\\semantic_embeddings.npz": "3539e6a67f120a6921a72b6dc1a2ac919cbf4e0801c6a58b7f4809b28524b39a",
+  "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\outputs\\p1_semantic_embeddings\\semantic_manifest.json": "1231028cf85316b23bbecbb0dba90d09e68374461d0507cd2379764d313d60be"
+}

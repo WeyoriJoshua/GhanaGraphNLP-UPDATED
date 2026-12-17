@@ -1,0 +1,23 @@
+{
+  "stage": "AUDITED_DIAGNOSTIC_ONLY",
+  "dataset": "flores",
+  "revision": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+  "source_status_sha256": "27914498c69c7976be65124b7d34d289b5b3166f2acb5c629fa1fc856b248d94",
+  "internal_audit_signature": "af7c1a7dffadcc4a947b41ed94988385f33a7e35e691cb31213406a8aaa6e526",
+  "benchmark_status_sha256": "1f16971a976e4063c389435a12d64be2276a4e61f8b6ec1caae21ae67275ecc6",
+  "embedding_manifest_sha256": "1231028cf85316b23bbecbb0dba90d09e68374461d0507cd2379764d313d60be",
+  "exact_policy": "identity, punctuation and digit-masked; entire external component excluded",
+  "semantic_threshold": 0.95,
+  "char_threshold": 0.9,
+  "semantic_human_review": false,
+  "publication_ready": false,
+  "script_sha256": "780bc1168ec138dbe61f34aba99ac462ba59bcd4c66f4f6659b45ad12a69354a",
+  "output_hashes": {
+    "audit_summary.csv": "82c7ddd65f8ff0d9780b46f916dd03c2534259b8a116697dafb06c360346a3e7",
+    "conservative_sensitivity.csv": "70901e6bef67d4a576c357207be00fa0e5646ed6eb098dd4d19cb56379a395e6",
+    "exact_screened.csv": "6281d215855375d21aca6241fd299827150937683479143dea6da3334d1c214b",
+    "external_e5.npz": "452c1c21c97a7e36adc42155d06c287ae0027c5a210960163fa159a493c04a8f",
+    "external_groups.csv": "aac6f08139939bda7078819649f11449f35c3f9b1d2ccce7c841058b299971d2",
+    "text_screen.csv": "267cf14a5900fa5dc5c54da2fd7103e125dec22a469b34531836ffd7dbbf93db"
+  }
+}

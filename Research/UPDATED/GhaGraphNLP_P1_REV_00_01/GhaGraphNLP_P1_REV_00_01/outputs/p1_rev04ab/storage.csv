@@ -1,0 +1,91 @@
+task,method,operator_array_bytes,candidate_array_bytes,query_array_bytes,note
+Ewe_en_to_local,binary_idf_graph,1281904,64220,57284,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_en_to_local,flattened_binary_idf,7524628,64220,57284,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_en_to_local,aggregate_table,7524628,64220,57284,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_en_to_local,lexical_em,7524628,64220,57284,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_en_to_local,char_tfidf,800000,637180,705164,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_local_to_en,binary_idf_graph,1275304,57284,64220,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_local_to_en,flattened_binary_idf,7518028,57284,64220,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_local_to_en,aggregate_table,7518028,57284,64220,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_local_to_en,lexical_em,7518028,57284,64220,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_local_to_en,char_tfidf,800000,705164,637180,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_en_to_local,binary_idf_graph,1287960,57328,54436,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_en_to_local,flattened_binary_idf,7623420,57328,54436,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_en_to_local,aggregate_table,7623420,57328,54436,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_en_to_local,lexical_em,7623420,57328,54436,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_en_to_local,char_tfidf,800000,607300,667140,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_local_to_en,binary_idf_graph,1284348,54436,57328,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_local_to_en,flattened_binary_idf,7619808,54436,57328,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_local_to_en,aggregate_table,7619808,54436,57328,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_local_to_en,lexical_em,7619808,54436,57328,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Fante_local_to_en,char_tfidf,800000,667140,607300,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_en_to_local,binary_idf_graph,2335964,118492,109480,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_en_to_local,flattened_binary_idf,9988316,118492,109480,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_en_to_local,aggregate_table,9988316,118492,109480,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_en_to_local,lexical_em,9988316,118492,109480,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_en_to_local,char_tfidf,800000,1173692,1298004,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_local_to_en,binary_idf_graph,2331340,109480,118492,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_local_to_en,flattened_binary_idf,9983692,109480,118492,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_local_to_en,aggregate_table,9983692,109480,118492,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_local_to_en,lexical_em,9983692,109480,118492,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ga_local_to_en,char_tfidf,800000,1298004,1173692,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_en_to_local,binary_idf_graph,1271940,56992,55312,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_en_to_local,flattened_binary_idf,7479364,56992,55312,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_en_to_local,aggregate_table,7479364,56992,55312,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_en_to_local,lexical_em,7479364,56992,55312,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_en_to_local,char_tfidf,800000,584124,681348,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_local_to_en,binary_idf_graph,1268848,55312,56992,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_local_to_en,flattened_binary_idf,7476272,55312,56992,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_local_to_en,aggregate_table,7476272,55312,56992,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_local_to_en,lexical_em,7476272,55312,56992,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Kusaal_local_to_en,char_tfidf,800000,681348,584124,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_en_to_local,binary_idf_graph,1625796,84680,74932,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_en_to_local,flattened_binary_idf,9390976,84680,74932,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_en_to_local,aggregate_table,9390976,84680,74932,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_en_to_local,lexical_em,9390976,84680,74932,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_en_to_local,char_tfidf,800000,834220,863896,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_local_to_en,binary_idf_graph,1625280,74932,84680,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_local_to_en,flattened_binary_idf,9390460,74932,84680,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_local_to_en,aggregate_table,9390460,74932,84680,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_local_to_en,lexical_em,9390460,74932,84680,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Twi_local_to_en,char_tfidf,800000,863896,834220,"Array payload only; excludes vocabularies, Python overhead and shared objects"
+Ewe_en_to_local,e5_reused_cosine,0,1941504,1941504,Float64 cached vectors; model weights reported separately
+Ewe_en_to_local,e5_csls,0,1941504,1941504,Shares E5 vectors; temporary full score and density arrays excluded
+Ewe_local_to_en,e5_reused_cosine,0,1941504,1941504,Float64 cached vectors; model weights reported separately
+Ewe_local_to_en,e5_csls,0,1941504,1941504,Shares E5 vectors; temporary full score and density arrays excluded
+Fante_en_to_local,e5_reused_cosine,0,1843200,1843200,Float64 cached vectors; model weights reported separately
+Fante_en_to_local,e5_csls,0,1843200,1843200,Shares E5 vectors; temporary full score and density arrays excluded
+Fante_local_to_en,e5_reused_cosine,0,1843200,1843200,Float64 cached vectors; model weights reported separately
+Fante_local_to_en,e5_csls,0,1843200,1843200,Shares E5 vectors; temporary full score and density arrays excluded
+Ga_en_to_local,e5_reused_cosine,0,4571136,4571136,Float64 cached vectors; model weights reported separately
+Ga_en_to_local,e5_csls,0,4571136,4571136,Shares E5 vectors; temporary full score and density arrays excluded
+Ga_local_to_en,e5_reused_cosine,0,4571136,4571136,Float64 cached vectors; model weights reported separately
+Ga_local_to_en,e5_csls,0,4571136,4571136,Shares E5 vectors; temporary full score and density arrays excluded
+Kusaal_en_to_local,e5_reused_cosine,0,1880064,1880064,Float64 cached vectors; model weights reported separately
+Kusaal_en_to_local,e5_csls,0,1880064,1880064,Shares E5 vectors; temporary full score and density arrays excluded
+Kusaal_local_to_en,e5_reused_cosine,0,1880064,1880064,Float64 cached vectors; model weights reported separately
+Kusaal_local_to_en,e5_csls,0,1880064,1880064,Shares E5 vectors; temporary full score and density arrays excluded
+Twi_en_to_local,e5_reused_cosine,0,2531328,2525184,Float64 cached vectors; model weights reported separately
+Twi_en_to_local,e5_csls,0,2531328,2525184,Shares E5 vectors; temporary full score and density arrays excluded
+Twi_local_to_en,e5_reused_cosine,0,2525184,2531328,Float64 cached vectors; model weights reported separately
+Twi_local_to_en,e5_csls,0,2525184,2531328,Shares E5 vectors; temporary full score and density arrays excluded
+Ewe_en_to_local,labse,0,1941504,1941504,Float64 cached vectors; model weights reported separately
+Ewe_local_to_en,labse,0,1941504,1941504,Float64 cached vectors; model weights reported separately
+Fante_en_to_local,labse,0,1843200,1843200,Float64 cached vectors; model weights reported separately
+Fante_local_to_en,labse,0,1843200,1843200,Float64 cached vectors; model weights reported separately
+Ga_en_to_local,labse,0,4571136,4571136,Float64 cached vectors; model weights reported separately
+Ga_local_to_en,labse,0,4571136,4571136,Float64 cached vectors; model weights reported separately
+Kusaal_en_to_local,labse,0,1880064,1880064,Float64 cached vectors; model weights reported separately
+Kusaal_local_to_en,labse,0,1880064,1880064,Float64 cached vectors; model weights reported separately
+Twi_en_to_local,labse,0,2531328,2525184,Float64 cached vectors; model weights reported separately
+Twi_local_to_en,labse,0,2525184,2531328,Float64 cached vectors; model weights reported separately
+Ewe_en_to_local,minilm,0,970752,970752,Float64 cached vectors; model weights reported separately
+Ewe_local_to_en,minilm,0,970752,970752,Float64 cached vectors; model weights reported separately
+Fante_en_to_local,minilm,0,921600,921600,Float64 cached vectors; model weights reported separately
+Fante_local_to_en,minilm,0,921600,921600,Float64 cached vectors; model weights reported separately
+Ga_en_to_local,minilm,0,2285568,2285568,Float64 cached vectors; model weights reported separately
+Ga_local_to_en,minilm,0,2285568,2285568,Float64 cached vectors; model weights reported separately
+Kusaal_en_to_local,minilm,0,940032,940032,Float64 cached vectors; model weights reported separately
+Kusaal_local_to_en,minilm,0,940032,940032,Float64 cached vectors; model weights reported separately
+Twi_en_to_local,minilm,0,1265664,1262592,Float64 cached vectors; model weights reported separately
+Twi_local_to_en,minilm,0,1262592,1265664,Float64 cached vectors; model weights reported separately

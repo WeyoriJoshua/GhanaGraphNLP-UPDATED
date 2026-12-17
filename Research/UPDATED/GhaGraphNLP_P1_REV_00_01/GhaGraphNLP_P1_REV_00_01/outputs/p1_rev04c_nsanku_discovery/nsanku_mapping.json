@@ -1,0 +1,61 @@
+{
+  "revision": "ccb1df61b6506e1452b9695cdcfaed263d3db5c4",
+  "permission_note": "",
+  "languages": {
+    "Ewe": {
+      "path": "input/ewe-eng.csv",
+      "english_column": "",
+      "local_column": "",
+      "id_column": "",
+      "document_column": "",
+      "variety": "",
+      "candidate_paths": [
+        "input/ewe-eng.csv"
+      ]
+    },
+    "Fante": {
+      "path": "input/fat-eng.csv",
+      "english_column": "",
+      "local_column": "",
+      "id_column": "",
+      "document_column": "",
+      "variety": "",
+      "candidate_paths": [
+        "input/fat-eng.csv"
+      ]
+    },
+    "Ga": {
+      "path": "input/gaa-eng.csv",
+      "english_column": "",
+      "local_column": "",
+      "id_column": "",
+      "document_column": "",
+      "variety": "",
+      "candidate_paths": [
+        "input/gaa-eng.csv"
+      ]
+    },
+    "Kusaal": {
+      "path": "input/kus-eng.csv",
+      "english_column": "",
+      "local_column": "",
+      "id_column": "",
+      "document_column": "",
+      "variety": "",
+      "candidate_paths": [
+        "input/kus-eng.csv"
+      ]
+    },
+    "Twi": {
+      "path": "input/twi-eng.csv",
+      "english_column": "",
+      "local_column": "",
+      "id_column": "",
+      "document_column": "",
+      "variety": "",
+      "candidate_paths": [
+        "input/twi-eng.csv"
+      ]
+    }
+  }
+}

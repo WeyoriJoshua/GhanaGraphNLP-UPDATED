@@ -1,0 +1,9 @@
+cohort,task,queries,candidates,evaluated
+exact_screened,Ewe_en_to_local,1012,1012,True
+exact_screened,Ewe_local_to_en,1012,1012,True
+exact_screened,Twi_en_to_local,1012,1012,True
+exact_screened,Twi_local_to_en,1012,1012,True
+conservative_sensitivity,Ewe_en_to_local,956,956,True
+conservative_sensitivity,Ewe_local_to_en,956,956,True
+conservative_sensitivity,Twi_en_to_local,956,956,True
+conservative_sensitivity,Twi_local_to_en,956,956,True

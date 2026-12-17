@@ -1,0 +1,104 @@
+{
+  "execution": "COMPLETED_DIAGNOSTIC_ONLY",
+  "publication_ready": false,
+  "data_gate": "BLOCKED",
+  "candidate_test_scored": false,
+  "annotations_used": false,
+  "external_evaluation": false,
+  "seed": 20261208,
+  "training_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "benchmark_status_sha256": "1f16971a976e4063c389435a12d64be2276a4e61f8b6ec1caae21ae67275ecc6",
+  "audit_signature": "af7c1a7dffadcc4a947b41ed94988385f33a7e35e691cb31213406a8aaa6e526",
+  "embedding_sha256": "3539e6a67f120a6921a72b6dc1a2ac919cbf4e0801c6a58b7f4809b28524b39a",
+  "script_sha256": "e3e87189473b0c56d134bd18afddf81bd1c504cde2685bd9f3ee9da0e526923f",
+  "helper_hashes": {
+    "core.py": "4626fd32d11143b6281508d09dd5645fa25f932f6529fe35dfb567e6e04a5429",
+    "p1_rev02a_reconstruct.py": "b59c1f137be7c390d1f974687683814df2a38b5ddf8ce4a591eaea5a2aa9a366",
+    "p1_rev02c_benchmark.py": "278b672696aaa9a2ce836eded4f14b6ff7589b65625eb96d5a085e8451b9193a"
+  },
+  "cpu_threads": 1,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\.venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\.venv\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\UPDATED\\GhaGraphNLP_P1_REV_00_01\\GhaGraphNLP_P1_REV_00_01\\.venv\\Lib\\site-packages\\torch\\lib\\libiompstubs5md.dll",
+      "version": null
+    }
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 20,
+  "physical_cpus": 14,
+  "ram_bytes": 34070847488,
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.14.0+cu126",
+  "cuda_batch_size": 8,
+  "live_neural": true,
+  "output_hashes": {
+    "baseline_accuracy.csv": "0fa79952ba57ebf12304436b127844741b613648b3450d7d4eb4023f32322442",
+    "candidate_pool_macro.csv": "3ab9a1737d59a02770fec29efcabe41340a4d028adfec4236127655f61e822bb",
+    "candidate_pool_stress.csv": "56aa5ff3c25c5e4df28c7caf6986c215f8b5ac3b8dff3ba5fe375332f969073b",
+    "construction.csv": "e3fe07c51cf01bb2a034d43fe94e6b7e3dd93699ab81819d4fb1960a2d22a33b",
+    "latency_raw.csv": "b1539ec47cc9aca8140bed45b374b9b3384a95babe9b341656a5b68d41ef86eb",
+    "latency_summary.csv": "5c126b8fcea9b56a4403368b2f2123d4b270b4f2d393ec57ec2d0768be060d72",
+    "neural_profile.csv": "5904801340f9c26b51bae275fe68b2c5441cc1b64ec84bb2ba5784cc7e627d81",
+    "query_stress.csv": "60354c730e12839baf29c4f1bac9eb2cfc9a2c3bf050fdec3bdec5ffa6c6b0ae",
+    "query_stress_macro.csv": "bd68278aac952b2575662a574d7f88fe931d1080d8a37e5012289e602a9be4af",
+    "query_stress_task.csv": "15de0241479828036740f4031aa1b9106c8f888c1ee5c741f7dee27cb92a08c8",
+    "retrieval_memory.csv": "56db4e812f00e1ee0f08297d24f91d8a60ce00d1308124cbc955f12c89007c4c",
+    "score_checks.csv": "4c7f836de0c07d94974d23d909962c773dd9b6d2328c8da72624fa8d8a6cbe11",
+    "storage.csv": "f34b1e84e0d723087cb909daf342dd299f157829d554245767d54ca169ec9db6"
+  },
+  "limitations": [
+    "Validation only; unresolved semantic overlap.",
+    "Sampled process RSS; not isolated method peak or GPU total device use.",
+    "CPU cached scoring and CUDA query encoding plus CPU scoring reported separately.",
+    "Perturbations may change meaning; publisher labels held fixed.",
+    "Pool subsampling conditional on all observed positives retained; not external evaluation.",
+    "CSLS is transductive full-query batch; no online query latency.",
+    "Storage is array payload, not complete on-disk model or graph size.",
+    "Live encoding drift reported, not assumed exactly identical."
+  ]
+}
