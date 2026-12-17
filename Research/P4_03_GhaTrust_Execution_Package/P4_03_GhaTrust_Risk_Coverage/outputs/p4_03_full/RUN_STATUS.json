@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P4_03",
+  "scope": "GROUPED DEVELOPMENT OOF, NOT INDEPENDENT TEST",
+  "input_evidence": "inputs/P4_02_confidence_evidence.csv",
+  "evidence_rows": 296640,
+  "queries": 37080,
+  "tasks": 10,
+  "outer_folds": 3,
+  "groups": 9893,
+  "methods": [
+    "text",
+    "graph",
+    "rewired_mean",
+    "permuted",
+    "lexical",
+    "graph_lexical",
+    "aligned_direct",
+    "aligned_direct_char"
+  ],
+  "bootstrap_reps": 200,
+  "confidence": "margin; isotonic cross-fold diagnostic (not formal guarantee)",
+  "averaging": "fold-specific rankings, weighted across folds within each task, equal-macro over 10 tasks",
+  "limitations": [
+    "Query-level correctness is retrieval Success@1, not externally annotated confidence.",
+    "Development-only: models and methods were refined using earlier exploration.",
+    "Crossfold calibration is descriptive; folds already inform the development study.",
+    "Candidate pools vary by fold/task; raw margins are ranked only within fold/task.",
+    "Bootstrap respects group clustering within task but does not constitute an independent test.",
+    "Fixed crossfold margin threshold targets acceptance only; no risk guarantee.",
+    "Isotonic model can produce ties; threshold ties are rejected."
+  ]
+}
