@@ -1,0 +1,133 @@
+{
+  "project": "GhaGraphNLP 2.0",
+  "protocol_version": "P1_00_v1",
+  "required_documents": [
+    {
+      "role": "master_blueprint",
+      "path": "docs/GhaGraphNLP_2_Master_Blueprint.docx",
+      "sha256": "4515b6ccfbf5bdb1b2f020d6b912bb65aa40ac0ca88560fb394bcd94a641b83c"
+    },
+    {
+      "role": "project_instructions",
+      "path": "docs/GhaGraphNLP_2_Master_Blueprint.docx",
+      "sha256": "4515b6ccfbf5bdb1b2f020d6b912bb65aa40ac0ca88560fb394bcd94a641b83c"
+    }
+  ],
+  "sources": [
+    {
+      "language": "Ewe",
+      "path": "data/raw/Public%20-%20Ewe_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Fante",
+      "path": "data/raw/Public%20-%20Fante_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Ga",
+      "path": "data/raw/Public-%20GA_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Kusaal",
+      "path": "data/raw/Public%20-%20Kusaal_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    },
+    {
+      "language": "Twi",
+      "path": "data/raw/Public%20-%20Twi%5BTwi-En%5D_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "label",
+      "target_column": "text",
+      "provenance": {
+        "origin": "",
+        "release": "",
+        "retrieved_on": "",
+        "license": "",
+        "permission_evidence": ""
+      },
+      "review": {
+        "reviewer": "",
+        "source_sha256": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9",
+        "schema_confirmed": false,
+        "alignment_confirmed": false,
+        "issues_resolved": false,
+        "notes": ""
+      }
+    }
+  ]
+}

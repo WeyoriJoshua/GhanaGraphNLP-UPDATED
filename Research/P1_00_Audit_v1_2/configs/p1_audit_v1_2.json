@@ -1,0 +1,84 @@
+{
+  "project": "GhaGraphNLP 2.0",
+  "protocol_version": "P1_00_v1.2",
+  "required_documents": [
+    {
+      "role": "master_blueprint",
+      "path": "docs/GhaGraphNLP_2_Master_Blueprint.docx",
+      "sha256": "4515b6ccfbf5bdb1b2f020d6b912bb65aa40ac0ca88560fb394bcd94a641b83c"
+    },
+    {
+      "role": "project_instructions",
+      "path": "docs/GhaGraphNLP_2_Master_Blueprint.docx",
+      "sha256": "4515b6ccfbf5bdb1b2f020d6b912bb65aa40ac0ca88560fb394bcd94a641b83c"
+    }
+  ],
+  "sources": [
+    {
+      "language": "Ewe",
+      "path": "data/raw/Public%20-%20Ewe_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "expected_sha256": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+      "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/EWE_ENGLISH_PARALLEL_TEXT"
+    },
+    {
+      "language": "Fante",
+      "path": "data/raw/Public%20-%20Fante_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "expected_sha256": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+      "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/FANTE_ENGLISH_PARALLEL_TEXT"
+    },
+    {
+      "language": "Ga",
+      "path": "data/raw/Public-%20GA_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "expected_sha256": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+      "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/GA_ENGLISH_PARALLEL_TEXT"
+    },
+    {
+      "language": "Kusaal",
+      "path": "data/raw/Public%20-%20Kusaal_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "text",
+      "target_column": "label",
+      "expected_sha256": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+      "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/KUSAAL_ENGLISH_PARALLEL_TEXT"
+    },
+    {
+      "language": "Twi",
+      "path": "data/raw/Public%20-%20Twi%5BTwi-En%5D_70.csv",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "english_column": "label",
+      "target_column": "text",
+      "expected_sha256": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9",
+      "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/TWI_ENGLISH_PARALLEL_TEXT"
+    }
+  ],
+  "policy": {
+    "validation_basis": "publisher_documentation",
+    "independent_linguistic_review": "not_performed",
+    "publisher_evidence_url": "https://arxiv.org/abs/2603.13793v2",
+    "publisher_evidence_scope": "Corpus-level human professional translation and annotation claim; not a certification of each uploaded record. Paper corpus size differs from this snapshot.",
+    "source_download_date": null,
+    "repository_revision": null,
+    "license_status": "unresolved",
+    "policy_date": "2026-11-01",
+    "missing_pairs": "quarantine",
+    "exact_duplicates": "merge_only_in_derived_view_keep_membership",
+    "unicode": "NFC_and_whitespace_preserve_diacritics",
+    "control_characters": "remove_only_U009D_with_ledger",
+    "alternative_fields": "preserve_for_review_do_not_promote",
+    "ambiguity": "retain_as_candidate_multi_positive_edges_pending_review"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "language": "Ewe",
+    "rows": 3488,
+    "sha256": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+    "english_column": "text",
+    "target_column": "label"
+  },
+  {
+    "language": "Fante",
+    "rows": 3500,
+    "sha256": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+    "english_column": "text",
+    "target_column": "label"
+  },
+  {
+    "language": "Kusaal",
+    "rows": 3499,
+    "sha256": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+    "english_column": "text",
+    "target_column": "label"
+  },
+  {
+    "language": "Twi",
+    "rows": 4322,
+    "sha256": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9",
+    "english_column": "label",
+    "target_column": "text"
+  },
+  {
+    "language": "Ga",
+    "rows": 8155,
+    "sha256": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+    "english_column": "text",
+    "target_column": "label"
+  }
+]

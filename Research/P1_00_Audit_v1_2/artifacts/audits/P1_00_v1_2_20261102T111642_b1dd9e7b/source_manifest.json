@@ -1,0 +1,42 @@
+[
+  {
+    "language": "Ewe",
+    "filename": "Public%20-%20Ewe_70.csv",
+    "sha256": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+    "expected_sha256": "858bdaa94bd493ae13845ea60c1f5f21ba84f230118036f6acaf67a9469fbc6f",
+    "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/EWE_ENGLISH_PARALLEL_TEXT",
+    "source_binding": "user-supplied download; upstream revision and byte matching not independently confirmed"
+  },
+  {
+    "language": "Fante",
+    "filename": "Public%20-%20Fante_70.csv",
+    "sha256": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+    "expected_sha256": "2821cfefb1ce5bacb093eec591a8575ebb467f30ca1dec33b0ffc8dbb7629085",
+    "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/FANTE_ENGLISH_PARALLEL_TEXT",
+    "source_binding": "user-supplied download; upstream revision and byte matching not independently confirmed"
+  },
+  {
+    "language": "Ga",
+    "filename": "Public-%20GA_70.csv",
+    "sha256": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+    "expected_sha256": "6153c29b6bcfce7ac43473fcc877e278454da76031c7a337315b6e348b6f54f6",
+    "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/GA_ENGLISH_PARALLEL_TEXT",
+    "source_binding": "user-supplied download; upstream revision and byte matching not independently confirmed"
+  },
+  {
+    "language": "Kusaal",
+    "filename": "Public%20-%20Kusaal_70.csv",
+    "sha256": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+    "expected_sha256": "d47438e026a92a5c6654289f112e034a2fdca2921725059ff4736640b02ecd26",
+    "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/KUSAAL_ENGLISH_PARALLEL_TEXT",
+    "source_binding": "user-supplied download; upstream revision and byte matching not independently confirmed"
+  },
+  {
+    "language": "Twi",
+    "filename": "Public%20-%20Twi%5BTwi-En%5D_70.csv",
+    "sha256": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9",
+    "expected_sha256": "c0104e4741071e1529124a880fd60ddccf33798e6fd31a95b5d00c2a80f5baa9",
+    "origin_candidate": "https://huggingface.co/datasets/Ghana-NLP/TWI_ENGLISH_PARALLEL_TEXT",
+    "source_binding": "user-supplied download; upstream revision and byte matching not independently confirmed"
+  }
+]

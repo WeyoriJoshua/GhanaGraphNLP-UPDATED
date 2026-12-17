@@ -1,0 +1,13 @@
+﻿check,split_a,split_b,overlap_count
+overlap_group,train,validation,0
+overlap_group,train,test_candidate,0
+overlap_group,validation,test_candidate,0
+english_global,train,validation,0
+english_global,train,test_candidate,0
+english_global,validation,test_candidate,0
+target_language_scoped,train,validation,0
+target_language_scoped,train,test_candidate,0
+target_language_scoped,validation,test_candidate,0
+pair_id,train,validation,0
+pair_id,train,test_candidate,0
+pair_id,validation,test_candidate,0
