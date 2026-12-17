@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P4_05",
+  "source": "P4_03 query evidence + P4_04 fixed thresholds",
+  "input_rows": 11204,
+  "policy_rows": 48,
+  "unique_groups": 2795,
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "aligned_direct_char",
+    "text"
+  ],
+  "violations": 0,
+  "no_accept": 0,
+  "margin_noise_is_distribution_shift": false,
+  "bootstrap_reps": 10,
+  "noise_reps": 2,
+  "guarantees": "NONE: retrospective exploratory development; no independent deployment calibration"
+}

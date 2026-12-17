@@ -1,0 +1,14 @@
+{
+  "status": "VALIDATION_SCREENING_COMPLETED_NO_GUARANTEE",
+  "method_tasks": 80,
+  "zero_accept_tasks": 31,
+  "input_evidence_sha256": "d4725e5b9b54d6954caddcc6a030442cc206297b86ebf688ded648c47a88984d",
+  "locked_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "test_evaluation_authorized": false,
+  "limitations": [
+    "Calibration and reporting both use validation labels: optimistic descriptive coverage/risk",
+    "No independent test has been evaluated",
+    "Clopper-Pearson assumptions for selected group risk unverified",
+    "Group membership shared by distinct queries and candidate pools can affect exchangeability"
+  ]
+}

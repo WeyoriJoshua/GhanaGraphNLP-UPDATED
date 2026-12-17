@@ -1,0 +1,53 @@
+{
+  "stage": "P4_06B",
+  "scope": "TRAIN_AND_VALIDATION_ONLY",
+  "candidate_test_opened": false,
+  "historical_freeze_authorization": "BLOCKED",
+  "test_evaluation_authorized": false,
+  "checks": {
+    "train_validation_intersection": {
+      "pair_ids": 0,
+      "overlap_groups": 0,
+      "normalized_english": 0,
+      "language_scoped_targets": 0,
+      "punctuation_english": 0,
+      "punctuation_target": 0
+    },
+    "historical_audit": {
+      "split_structure_status": "PASS",
+      "freeze_status": "BLOCKED",
+      "training_authorized": false,
+      "benchmark_release_status": "BLOCKED"
+    }
+  },
+  "files": {
+    "train": {
+      "sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+      "pairs": 18561,
+      "groups": 9893,
+      "languages": {
+        "Ewe": 2803,
+        "Fante": 2854,
+        "Ga": 6589,
+        "Kusaal": 2842,
+        "Twi": 3473
+      },
+      "matches_expected": true
+    },
+    "validation": {
+      "sha256": "92486c2296becffd973ea9f9caec4f9921410c449b4aad074c4e837335bfae96",
+      "pairs": 2078,
+      "groups": 1133,
+      "languages": {
+        "Ewe": 316,
+        "Fante": 300,
+        "Ga": 744,
+        "Kusaal": 306,
+        "Twi": 412
+      },
+      "matches_expected": true
+    }
+  },
+  "errors": [],
+  "status": "PREPARED_BLOCKED"
+}

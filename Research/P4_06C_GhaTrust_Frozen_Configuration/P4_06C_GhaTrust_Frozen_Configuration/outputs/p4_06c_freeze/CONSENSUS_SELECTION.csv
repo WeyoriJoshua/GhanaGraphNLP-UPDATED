@@ -1,0 +1,9 @@
+method,graph_alpha,lexical_beta,selected_folds,selected_from
+text,0.0,0.0,3,three development inner selections
+graph,0.01,0.0,3,three development inner selections
+rewired_mean,0.01,0.0,2,three development inner selections
+permuted,0.0,0.0,2,three development inner selections
+lexical,0.0,0.03,3,three development inner selections
+graph_lexical,0.01,0.03,3,three development inner selections
+aligned_direct,0.06,0.0,3,three development inner selections
+aligned_direct_char,0.06,0.03,3,three development inner selections

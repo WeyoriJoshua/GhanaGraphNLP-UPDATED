@@ -1,0 +1,12 @@
+{
+  "stage": "P4_06G.1",
+  "status": "EVIDENCE_CLOSURE_IN_PROGRESS_TEST_BLOCKED",
+  "test_evaluation_authorized": false,
+  "authorization_decision": "NOT_AUTHORIZED",
+  "frozen_policy_sha256": "8780ef80627ae8ab108f6398464e604a8b8944024081ae757a0ec5be103d6492",
+  "gates_pending_human_closure": 5,
+  "gates_with_evidence_and_named_reviewer": 0,
+  "original_governance_status": "EVIDENCE_AUDITED_TEST_BLOCKED",
+  "format_or_integrity_errors": [],
+  "note": "This audit never grants dataset rights, ethical approval, statistical risk guarantees or test access."
+}

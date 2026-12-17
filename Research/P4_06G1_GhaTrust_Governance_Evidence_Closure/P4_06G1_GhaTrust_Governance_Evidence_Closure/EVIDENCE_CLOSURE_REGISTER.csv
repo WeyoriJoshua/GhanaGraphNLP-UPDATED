@@ -1,0 +1,6 @@
+﻿gate,current_status,responsible_role,required_evidence,existing_finding,submitted_evidence_path,reviewer_name_role,review_date_utc,review_decision,review_notes
+Historical runtime test exposure,UNRESOLVED,Research lead / independent auditor,"Historical run configurations, access logs, notebooks, manual-inspection declaration; all split versions",No affirmative flags in keyword report; no definitive runtime audit,,,,PENDING,
+Source provenance and licensing,UNRESOLVED,Dataset steward / rights reviewer,"Original source URLs, capture dates, license text by source and permission for research, derivatives and redistribution",Not provided,,,,PENDING,
+Linguistic relevance assessment,UNRESOLVED,Qualified Ewe/Fante/Ga/Kusaal/Twi reviewers,"Blind bilingual assessment protocol, sampled judgments, disagreement resolution, documented limits",Not provided,,,,PENDING,
+Domain/document/semantic leakage,UNRESOLVED,Dataset auditor,"Source document identifiers, authors/domains, near-duplicate review restricted to metadata and approved partitions",Exact/punctuation checks passed only,,,,PENDING,
+Institutional/owner authorization,UNRESOLVED,Authorized researcher / data custodian,"Written approval with role, scope, date, evidence references and legal/ethics review where applicable",Not provided,,,,PENDING,

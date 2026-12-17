@@ -1,0 +1,38 @@
+{
+  "status": "NOT_AUTHORIZED",
+  "test_evaluation_authorized": false,
+  "checklist": [
+    {
+      "item": "Train/validation structural checks",
+      "status": "PASSED_P4_06B"
+    },
+    {
+      "item": "Frozen E5/tokenizer weights available",
+      "status": "VERIFIED_LOCAL_CURRENT_REVISION"
+    },
+    {
+      "item": "Validation policy replay",
+      "status": "PASSED_80_OF_80"
+    },
+    {
+      "item": "Candidate-test historical exposure",
+      "status": "DOCUMENTED_EVIDENCE_NOT_FORMAL_CLEARANCE"
+    },
+    {
+      "item": "Source and license authorization",
+      "status": "OPEN"
+    },
+    {
+      "item": "Linguistic relevance and provenance",
+      "status": "OPEN"
+    },
+    {
+      "item": "Prospective test independence",
+      "status": "UNESTABLISHED"
+    },
+    {
+      "item": "Formal risk guarantee",
+      "status": "NOT_CLAIMED"
+    }
+  ]
+}

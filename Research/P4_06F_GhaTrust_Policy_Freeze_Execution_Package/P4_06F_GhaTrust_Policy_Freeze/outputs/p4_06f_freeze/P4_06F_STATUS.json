@@ -1,0 +1,10 @@
+{
+  "status": "POLICY_FROZEN_TEST_BLOCKED",
+  "policies": 80,
+  "screening_passed": 49,
+  "abstain_all": 31,
+  "evidence_rows": 33240,
+  "test_evaluation_authorized": false,
+  "manifest_sha256": "30d7a854de3bdaf91ff69a778d78118439a52377c20fea4ba0bddb43d919c6c9",
+  "errors": []
+}

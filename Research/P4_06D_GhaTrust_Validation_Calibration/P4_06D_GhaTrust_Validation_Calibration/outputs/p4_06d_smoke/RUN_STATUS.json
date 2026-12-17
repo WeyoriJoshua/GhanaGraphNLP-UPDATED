@@ -1,0 +1,14 @@
+{
+  "status": "SMOKE_ONLY_NOT_SCIENTIFIC",
+  "backend": "hash-smoke",
+  "rows": 960,
+  "queries": 120,
+  "tasks": 10,
+  "methods": 8,
+  "test_evaluation_authorized": false,
+  "input_train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+  "input_validation_sha256": "92486c2296becffd973ea9f9caec4f9921410c449b4aad074c4e837335bfae96",
+  "encoder_revision": "HASH_SMOKE",
+  "historical_revision_equivalence": "UNVERIFIED",
+  "evidence_file": "outputs\\p4_06d_smoke\\SMOKE_NOT_FOR_CALIBRATION.csv"
+}

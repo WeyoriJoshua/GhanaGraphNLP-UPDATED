@@ -1,0 +1,125 @@
+{
+  "protocol": "P1_01_v1.1",
+  "created_utc": "2026-11-02T11:47:18.385455+00:00",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.39",
+  "input_gate_sha256": "5805db52fdf9085eec0de86eb3caed1819fa04fe23d77affff0d584631b4b87a",
+  "input_artifacts_verified": 10,
+  "config_sha256": "3a345285bb52c6088d931a5746258eede9369e30637503cf5bc89862e4e33ff8",
+  "code_sha256": "71b14d88406ecf50fbdc2de65d63bf3e5e98bc1c302dc9f0ef03721c4205c610",
+  "pairs": 22882,
+  "groups": 12229,
+  "seed": 20261102,
+  "ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test_candidate": 0.1
+  },
+  "partition_pairs": {
+    "train": 18561,
+    "validation": 2078,
+    "test_candidate": 2243
+  },
+  "leakage_checks": [
+    {
+      "check": "overlap_group",
+      "split_a": "train",
+      "split_b": "validation",
+      "overlap_count": 0
+    },
+    {
+      "check": "overlap_group",
+      "split_a": "train",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "overlap_group",
+      "split_a": "validation",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "english_global",
+      "split_a": "train",
+      "split_b": "validation",
+      "overlap_count": 0
+    },
+    {
+      "check": "english_global",
+      "split_a": "train",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "english_global",
+      "split_a": "validation",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "target_language_scoped",
+      "split_a": "train",
+      "split_b": "validation",
+      "overlap_count": 0
+    },
+    {
+      "check": "target_language_scoped",
+      "split_a": "train",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "target_language_scoped",
+      "split_a": "validation",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "pair_id",
+      "split_a": "train",
+      "split_b": "validation",
+      "overlap_count": 0
+    },
+    {
+      "check": "pair_id",
+      "split_a": "train",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "pair_id",
+      "split_a": "validation",
+      "split_b": "test_candidate",
+      "overlap_count": 0
+    },
+    {
+      "check": "english_punctuation_global",
+      "split_a": "all",
+      "split_b": "all",
+      "overlap_count": 0
+    },
+    {
+      "check": "target_punctuation_language",
+      "split_a": "all",
+      "split_b": "all",
+      "overlap_count": 0
+    }
+  ],
+  "balance_warnings": [],
+  "punctuation_collision_review_groups": 0,
+  "grouping_policy": "exact plus punctuation fingerprints; text unchanged",
+  "pre_grouping_components": 12302,
+  "split_structure_status": "PASS",
+  "freeze_status": "BLOCKED",
+  "training_authorized": false,
+  "benchmark_release_status": "BLOCKED",
+  "limitations": [
+    "Exact normalized overlap is zero only for the implemented global-English/language-target scope.",
+    "Punctuation variants are grouped together, not errors or accepted semantic equivalents. Semantic, document, author and domain leakage remain unverified.",
+    "Previously used corpus: new random seed does not create an untouched test set.",
+    "Test_candidate must not be described as protected or prospective until exposure inventory and freeze decision.",
+    "Publisher links supply observed relevance; absent links do not establish translation nonrelevance.",
+    "Licence, linguistic review and extra-field adjudication remain outstanding.",
+    "Full within-language split candidate pool is specified; do not substitute easier sampled pools without a separate protocol."
+  ]
+}

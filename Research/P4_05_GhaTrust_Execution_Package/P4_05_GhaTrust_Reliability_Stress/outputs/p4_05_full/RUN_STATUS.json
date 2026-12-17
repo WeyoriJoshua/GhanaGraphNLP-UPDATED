@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETED_EXPLORATORY_P4_05",
+  "source": "P4_03 query evidence + P4_04 fixed thresholds",
+  "input_rows": 296640,
+  "policy_rows": 960,
+  "unique_groups": 9893,
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "aligned_direct",
+    "aligned_direct_char",
+    "graph",
+    "graph_lexical",
+    "lexical",
+    "permuted",
+    "rewired_mean",
+    "text"
+  ],
+  "violations": 14,
+  "no_accept": 88,
+  "margin_noise_is_distribution_shift": false,
+  "bootstrap_reps": 100,
+  "noise_reps": 20,
+  "guarantees": "NONE: retrospective exploratory development; no independent deployment calibration"
+}

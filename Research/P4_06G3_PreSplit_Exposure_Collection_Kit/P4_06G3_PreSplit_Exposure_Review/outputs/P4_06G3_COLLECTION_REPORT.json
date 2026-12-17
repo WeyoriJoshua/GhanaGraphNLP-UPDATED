@@ -1,0 +1,197 @@
+{
+  "status": "PRE_SPLIT_COLLECTION_NOT_TEST_AUTHORIZATION",
+  "collected": 21,
+  "total": 21,
+  "test_candidate_opened": false,
+  "records": [
+    {
+      "id": 1,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\README.md",
+      "category": "research_notes",
+      "expected_sha256": "5672a253d2191fabdfb01715c404f2f936477d5a85701e9657c28aa901787ce1",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "001_README.md",
+      "actual_sha256": "5672a253d2191fabdfb01715c404f2f936477d5a85701e9657c28aa901787ce1"
+    },
+    {
+      "id": 2,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\tests\\test_audit.py",
+      "category": "source_script",
+      "expected_sha256": "723fb511f344212e2c447a6e039e18fa7d9b5ca5298400a1e5bb51cf02848378",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "002_test_audit.py",
+      "actual_sha256": "723fb511f344212e2c447a6e039e18fa7d9b5ca5298400a1e5bb51cf02848378"
+    },
+    {
+      "id": 3,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\src\\provenance_audit.py",
+      "category": "source_script",
+      "expected_sha256": "915c3c380c71851a0b9cd9b05be36ae76491b06512504bd84ca88b35fa7ba024",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "003_provenance_audit.py",
+      "actual_sha256": "915c3c380c71851a0b9cd9b05be36ae76491b06512504bd84ca88b35fa7ba024"
+    },
+    {
+      "id": 4,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\configs\\p1_audit.json",
+      "category": "configuration",
+      "expected_sha256": "ae5d0c4f987b8da5a3cbe9b8ea06d5398576b2dc75b8c5426641a997ac1a3e13",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "004_p1_audit.json",
+      "actual_sha256": "ae5d0c4f987b8da5a3cbe9b8ea06d5398576b2dc75b8c5426641a997ac1a3e13"
+    },
+    {
+      "id": 5,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\docs\\P1_00_Audit_Notes.md",
+      "category": "research_notes",
+      "expected_sha256": "fea0c4dbea8881d8680f26cceee9e64945fc9184dbcf155d8aa9e51d6614d865",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "005_P1_00_Audit_Notes.md",
+      "actual_sha256": "fea0c4dbea8881d8680f26cceee9e64945fc9184dbcf155d8aa9e51d6614d865"
+    },
+    {
+      "id": 6,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\docs\\historical_source_manifest.json",
+      "category": "historical_manifest",
+      "expected_sha256": "ac840ce7f65774ad25c564045c9d1e2858373cc02d36db7ed3eb4b7d8595beb2",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "006_historical_source_manifest.json",
+      "actual_sha256": "ac840ce7f65774ad25c564045c9d1e2858373cc02d36db7ed3eb4b7d8595beb2"
+    },
+    {
+      "id": 7,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\artifacts\\audits\\P1_00_20261101T140018_db677be1\\gate.json",
+      "category": "gate",
+      "expected_sha256": "08827c4875e2b837780852616a1b3f7c2265b4d4b3c081608d42f2d7bf08a107",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "007_gate.json",
+      "actual_sha256": "08827c4875e2b837780852616a1b3f7c2265b4d4b3c081608d42f2d7bf08a107"
+    },
+    {
+      "id": 8,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP2_Phase1_Infrastructure\\GhaGraphNLP2\\artifacts\\audits\\P1_00_20261101T140018_db677be1\\audit_report.json",
+      "category": "audit_report",
+      "expected_sha256": "f6dd643538c46aa437a1b7448bf4db2135eb92172d180844e88c416a757b61ce",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "008_audit_report.json",
+      "actual_sha256": "f6dd643538c46aa437a1b7448bf4db2135eb92172d180844e88c416a757b61ce"
+    },
+    {
+      "id": 9,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\configs\\p1_audit.json",
+      "category": "configuration",
+      "expected_sha256": "8796b3a6418869eeacfb6b00d5341b92f75f9ac67ee31accf63a2fc16bf7aaf3",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "009_p1_audit.json",
+      "actual_sha256": "8796b3a6418869eeacfb6b00d5341b92f75f9ac67ee31accf63a2fc16bf7aaf3"
+    },
+    {
+      "id": 10,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142345_d2864ad1\\audit_report.json",
+      "category": "audit_report",
+      "expected_sha256": "38a68d620c66e7dd96e342f1c6352752904c920070b3bb8e7e6527e4baab80d9",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "010_audit_report.json",
+      "actual_sha256": "38a68d620c66e7dd96e342f1c6352752904c920070b3bb8e7e6527e4baab80d9"
+    },
+    {
+      "id": 11,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142345_d2864ad1\\gate.json",
+      "category": "gate",
+      "expected_sha256": "59274ef1c6478ac7af21da778e96438386972cfa0c393e7ede7d2363c0869d3a",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "011_gate.json",
+      "actual_sha256": "59274ef1c6478ac7af21da778e96438386972cfa0c393e7ede7d2363c0869d3a"
+    },
+    {
+      "id": 12,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142349_0cf45531\\audit_report.json",
+      "category": "audit_report",
+      "expected_sha256": "310480fe32e49967a5ba159f5b6ca74a953b198c5764a211b79e09b07e0f53db",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "012_audit_report.json",
+      "actual_sha256": "310480fe32e49967a5ba159f5b6ca74a953b198c5764a211b79e09b07e0f53db"
+    },
+    {
+      "id": 13,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142349_0cf45531\\gate.json",
+      "category": "gate",
+      "expected_sha256": "0e2d809ad161129c77b90fe3be6a36b0428f71db5aecbcf07563d83b9851f47b",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "013_gate.json",
+      "actual_sha256": "0e2d809ad161129c77b90fe3be6a36b0428f71db5aecbcf07563d83b9851f47b"
+    },
+    {
+      "id": 14,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142419_5d6b8526\\audit_report.json",
+      "category": "audit_report",
+      "expected_sha256": "848053a97316fa9db8b4550c1b72bfd81574b724960e1245e505ae312aa1c908",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "014_audit_report.json",
+      "actual_sha256": "848053a97316fa9db8b4550c1b72bfd81574b724960e1245e505ae312aa1c908"
+    },
+    {
+      "id": 15,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\artifacts\\audits\\P1_00_20261101T142419_5d6b8526\\gate.json",
+      "category": "gate",
+      "expected_sha256": "7517fb6ae0f5c859337ee7bc5fd198484cb7a284d1a8e9610ca28917884dd07d",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "015_gate.json",
+      "actual_sha256": "7517fb6ae0f5c859337ee7bc5fd198484cb7a284d1a8e9610ca28917884dd07d"
+    },
+    {
+      "id": 16,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\README.md",
+      "category": "research_notes",
+      "expected_sha256": "7226ff4421088618114b959ce75e3b79e0c9d650fb2504309f61d395d4e5b5ae",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "016_README.md",
+      "actual_sha256": "7226ff4421088618114b959ce75e3b79e0c9d650fb2504309f61d395d4e5b5ae"
+    },
+    {
+      "id": 17,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\src\\provenance_audit.py",
+      "category": "source_script",
+      "expected_sha256": "915c3c380c71851a0b9cd9b05be36ae76491b06512504bd84ca88b35fa7ba024",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "017_provenance_audit.py",
+      "actual_sha256": "915c3c380c71851a0b9cd9b05be36ae76491b06512504bd84ca88b35fa7ba024"
+    },
+    {
+      "id": 18,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\configs\\p1_audit.json",
+      "category": "configuration",
+      "expected_sha256": "344d429254f7031e11345522175c0ace0f3a0b8ab725a23966f7fca6fc5eda83",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "018_p1_audit.json",
+      "actual_sha256": "344d429254f7031e11345522175c0ace0f3a0b8ab725a23966f7fca6fc5eda83"
+    },
+    {
+      "id": 19,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\docs\\source_summary.json",
+      "category": "research_notes",
+      "expected_sha256": "3dae7d59872b727463b3abeab43f2fcca757d56904d6233ec3f789c6dbf8c877",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "019_source_summary.json",
+      "actual_sha256": "3dae7d59872b727463b3abeab43f2fcca757d56904d6233ec3f789c6dbf8c877"
+    },
+    {
+      "id": 20,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\artifacts\\audits\\P1_00_20261101T144554_aa94ec30\\gate.json",
+      "category": "gate",
+      "expected_sha256": "b3e421bbf8f142ac1c3ebfc8f8b799c823e2dff398a33aac759e184fecd99517",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "020_gate.json",
+      "actual_sha256": "b3e421bbf8f142ac1c3ebfc8f8b799c823e2dff398a33aac759e184fecd99517"
+    },
+    {
+      "id": 21,
+      "original_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\P1_00_Fresh_Source_Audit_v1_1\\P1_00_Fresh_Source_Audit\\artifacts\\audits\\P1_00_20261101T144958_77ab8426\\gate.json",
+      "category": "gate",
+      "expected_sha256": "71cf16a07b39928265ed906a8f06a1ecd0de702a405fa69ba5e8d39ce6e36d64",
+      "status": "VERIFIED_COLLECTED",
+      "archive_name": "021_gate.json",
+      "actual_sha256": "71cf16a07b39928265ed906a8f06a1ecd0de702a405fa69ba5e8d39ce6e36d64"
+    }
+  ]
+}

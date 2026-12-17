@@ -1,0 +1,128 @@
+{
+  "stage": "P4_06F",
+  "status": "POLICY_FROZEN_TEST_BLOCKED",
+  "claim_scope": "RETROSPECTIVE VALIDATION SCREENING ONLY; NO RISK GUARANTEE",
+  "model_id": "intfloat/multilingual-e5-base",
+  "pinned_encoder_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "historical_encoder_equivalence": "UNVERIFIED",
+  "data": {
+    "train_pairs": 18561,
+    "validation_pairs": 2078,
+    "unique_validation_queries": 4155,
+    "validation_evidence_rows": 33240,
+    "train_sha256": "e66315039fe1ff897b4d0869aeb689fd649198cbbe8f69f6081eb5f3b84723e5",
+    "validation_sha256": "92486c2296becffd973ea9f9caec4f9921410c449b4aad074c4e837335bfae96"
+  },
+  "methods": {
+    "text": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "graph": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "rewired_mean": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.0,
+      "selected_folds": 2,
+      "selected_from": "three development inner selections"
+    },
+    "permuted": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.0,
+      "selected_folds": 2,
+      "selected_from": "three development inner selections"
+    },
+    "lexical": {
+      "graph_alpha": 0.0,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "graph_lexical": {
+      "graph_alpha": 0.01,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "aligned_direct": {
+      "graph_alpha": 0.06,
+      "lexical_beta": 0.0,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    },
+    "aligned_direct_char": {
+      "graph_alpha": 0.06,
+      "lexical_beta": 0.03,
+      "selected_folds": 3,
+      "selected_from": "three development inner selections"
+    }
+  },
+  "primary_method": "aligned_direct_char",
+  "primary_comparator": "text",
+  "target_group_any_error": 0.1,
+  "nominal_alpha": 0.05,
+  "policy_acceptance_rule": "strictly margin > threshold",
+  "policy_source": "VALIDATION_SCREENING_THRESHOLDS.csv; embedded input SHA256",
+  "calibration_method": "Validation only; strict margin > threshold; group-any-accepted-error Clopper-Pearson upper bound, Bonferroni over candidate thresholds per method-language-direction. Exploratory only, not a formal guarantee.",
+  "n_policies": 80,
+  "screening_passed": 49,
+  "abstain_all": 31,
+  "primary_language_coverage": [
+    {
+      "language": "Ewe",
+      "accepted": 606,
+      "queries": 632,
+      "coverage": 0.9588607594936709
+    },
+    {
+      "language": "Fante",
+      "accepted": 408,
+      "queries": 600,
+      "coverage": 0.68
+    },
+    {
+      "language": "Ga",
+      "accepted": 0,
+      "queries": 1488,
+      "coverage": 0.0
+    },
+    {
+      "language": "Kusaal",
+      "accepted": 74,
+      "queries": 612,
+      "coverage": 0.12091503267973856
+    },
+    {
+      "language": "Twi",
+      "accepted": 649,
+      "queries": 823,
+      "coverage": 0.7885783718104495
+    }
+  ],
+  "test_candidate_opened": false,
+  "test_evaluation_authorized": false,
+  "authorization_status": "BLOCKED_PENDING_DOCUMENTED_GOVERNANCE_AND_HISTORICAL_EXPOSURE_APPROVAL",
+  "unresolved": [
+    "dataset licensing and provenance approval",
+    "linguistic relevance validation",
+    "historical exposure attestation and revised split gate",
+    "prospective exchangeability/independence not established",
+    "historical encoder revision equivalence unverified"
+  ],
+  "input_sha256": {
+    "P4_06C_LOCK.json": "85896f15fbd5c190a70b2f50e96d44a45b4d3ee2e95f5a064a5c7a3bd6e163dd",
+    "CONSENSUS_SELECTION.csv": "56e1100c0c56c94a8888b40397794979525b7256dc943403a4e959c3ccb4bedb",
+    "CALIBRATION_STATUS.json": "70fa4a72d51d7f25dc6eff184f2bd0340e19a984dc442cac03c31b79e511c8c4",
+    "RUN_STATUS(5).json": "d13b7deb0ee8851dce5f174b301d050320a9485b199ae912ac67e299e174c86e",
+    "VALIDATION_SCREENING_THRESHOLDS.csv": "8b925b3881ebe0ca1ec55bd5a01fa2eef0bef14f10e6feab29874baf4c8adb15",
+    "validation_confidence_evidence.csv": "d4725e5b9b54d6954caddcc6a030442cc206297b86ebf688ded648c47a88984d"
+  },
+  "replay_sha256": "e6a851f411b17657640bd018364dcf53eac27c758a0dd825fae73c89051688cc",
+  "manifest_sha256_pre_digest": "f251dce59f03b7babdd25693bdbe149fe6bf8c3bc3f780258b3881dda51607d2"
+}

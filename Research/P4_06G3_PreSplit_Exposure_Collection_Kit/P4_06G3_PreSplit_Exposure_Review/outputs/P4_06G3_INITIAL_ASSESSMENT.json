@@ -1,0 +1,16 @@
+{
+  "stage": "P4_06G.3",
+  "status": "PRE_SPLIT_RECORDS_IDENTIFIED_AWAITING_CONTENT",
+  "pre_split_inventory_entries": 21,
+  "categories": {
+    "gate": 6,
+    "research_notes": 4,
+    "audit_report": 4,
+    "source_script": 3,
+    "configuration": 3,
+    "historical_manifest": 1
+  },
+  "structural_split_integrity": "PASS_RECORDED",
+  "historical_exposure": "UNRESOLVED",
+  "test_evaluation_authorized": false
+}
