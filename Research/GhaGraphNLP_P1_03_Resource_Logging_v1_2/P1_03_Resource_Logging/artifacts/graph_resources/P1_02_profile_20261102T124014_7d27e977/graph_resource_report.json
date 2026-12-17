@@ -1,0 +1,9 @@
+{
+  "graph_output_directory": "C:\\Users\\Admin\\OneDrive\\Desktop\\PhD\\GhaGraphNLP_P1_03_Resource_Logging_v1_2\\P1_03_Resource_Logging\\artifacts\\graphs\\P1_02_20261102T124018_68a187cf",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "graph_report_sha256": "e81551559b2b2a329661771c326b9d5f3b14cef5e85ffcd7db822a28e6f87095",
+  "phase_scope": "checksum validation plus graph construction plus output serialization; original implementation includes all three",
+  "repeat_policy": "single fresh construction; no latency percentile claimed",
+  "graph_artifact_bytes": 92759388,
+  "model_training_performed": false
+}

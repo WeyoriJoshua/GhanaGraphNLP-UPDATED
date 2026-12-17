@@ -1,0 +1,10 @@
+{
+  "graph_construction_status": "PASS",
+  "training_authorized": false,
+  "artifact_sha256": {
+    "graph_report.json": "e81551559b2b2a329661771c326b9d5f3b14cef5e85ffcd7db822a28e6f87095",
+    "train_edges.csv": "dc73c14cb608a20ea6c2e6fd82e6ea831626d07d34ebdbc1cccb41c0aa0aa7cb",
+    "train_nodes.csv": "220ed0b948652bc98604a4712eb218d16b7a64c5690aec694c6e972ff24e5cac",
+    "translation_membership.csv": "e222f8ae7885c9e63233e35c6c7518b280be4fb1f11c6918b4c3a71682452cd2"
+  }
+}

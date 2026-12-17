@@ -1,0 +1,27 @@
+{
+  "protocol": "P1_02_v0.1",
+  "purpose": "exploratory_training_partition_graph_construction",
+  "input_split_gate_sha256": "6a370061a8b0c0b6732ca46fe66dd49e9476a9e6f7a8ee915472ab43fe27f43c",
+  "input_split_manifest_sha256": "0d0a1055a1f7d371c85c569ba307fc663dbde369b9bd399634761e9709ee8b08",
+  "code_sha256": "1b634d931c66a1847e28dbebb84788102a5c51adc7901fcee1483363e67141ba",
+  "training_pairs": 18561,
+  "nodes": 97764,
+  "edges": 500650,
+  "node_types": {
+    "sentence": 28533,
+    "language": 6,
+    "surface_token": 69225
+  },
+  "relations": {
+    "contains_surface_token": 453556,
+    "belongs_to": 28533,
+    "translation": 18561
+  },
+  "heldout_sentence_nodes": 0,
+  "checks_status": "PASS",
+  "model_training_performed": false,
+  "training_authorized": false,
+  "scope": "No full-corpus graph is built. No validation/test translation edges are used. This is an exploratory graph, not a frozen benchmark or evidence of model effectiveness.",
+  "tokens": "Whitespace-delimited surface tokens, preserving punctuation/case; not linguistic word segmentation. No co-occurrence/PPMI relation yet.",
+  "edge_semantics": "Directed translation en->local, sentence->language belongs_to, sentence->surface_token contains with occurrence weight. No reverse edges implicit."
+}

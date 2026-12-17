@@ -1,0 +1,39 @@
+{
+  "protocol": "P1_03_v1.1_frozen",
+  "partition": "validation",
+  "batch_size": 64,
+  "bootstrap_iterations": 1000,
+  "seed": 20261102,
+  "tfidf": {
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 2,
+    "max_features": 200000,
+    "lowercase": false,
+    "sublinear_tf": true
+  },
+  "encoders": [
+    {
+      "model_id": "sentence-transformers/LaBSE",
+      "enabled": true,
+      "revision": null,
+      "local_path": null,
+      "allow_download": true,
+      "batch_size": 8,
+      "max_seq_length": 256
+    },
+    {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "enabled": true,
+      "revision": null,
+      "local_path": null,
+      "allow_download": true,
+      "batch_size": 8,
+      "max_seq_length": 128
+    }
+  ],
+  "device_policy": "cuda_if_available_else_cpu"
+}

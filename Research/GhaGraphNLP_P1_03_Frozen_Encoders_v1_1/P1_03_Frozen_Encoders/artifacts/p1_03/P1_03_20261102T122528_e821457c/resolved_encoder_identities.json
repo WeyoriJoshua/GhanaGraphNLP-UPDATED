@@ -1,0 +1,20 @@
+[
+  {
+    "model": "sentence-transformers/LaBSE",
+    "status": "LOADED_FROZEN",
+    "max_seq_length": 256,
+    "torch": "2.5.1+cu121",
+    "device": "cuda",
+    "storage_device": "cpu_between_encoding_tasks",
+    "resolved_revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+  },
+  {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "status": "LOADED_FROZEN",
+    "max_seq_length": 128,
+    "torch": "2.5.1+cu121",
+    "device": "cuda",
+    "storage_device": "cpu_between_encoding_tasks",
+    "resolved_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  }
+]
